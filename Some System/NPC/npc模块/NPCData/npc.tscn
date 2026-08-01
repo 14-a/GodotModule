@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://14slaqf0tdk0"]
+
+[ext_resource type="Script" uid="uid://u7f6kb8rpika" path="res://NPCData/npc.gd" id="1_ncvsw"]
+[ext_resource type="Resource" uid="uid://g5b4b1vsrqj3" path="res://NPCData/npc.tres" id="2_kvgn5"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_d8fr4"]
+radial_segments = 8
+rings = 1
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_d8fr4"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_d8fr4"]
+radius = 3.183818
+
+[node name="NPC" type="CharacterBody3D" unique_id=2100180564]
+script = ExtResource("1_ncvsw")
+npc_data = ExtResource("2_kvgn5")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1495881484]
+mesh = SubResource("CapsuleMesh_d8fr4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=123512251]
+shape = SubResource("CapsuleShape3D_d8fr4")
+
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1924410396]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=868017693]
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=657502945]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=549916431]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1411021949]
+shape = SubResource("SphereShape3D_d8fr4")
+
+[node name="Node3D" type="Node3D" parent="." unique_id=1873023031]

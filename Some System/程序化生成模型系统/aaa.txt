@@ -1,0 +1,53 @@
+直楼梯：
+楼梯的阶数
+Order 
+单个台阶的长度
+StepLength
+台阶的宽度
+StepWidth
+相邻台阶之间的高度差
+heightDifference
+
+直线栏杆 :
+栏杆起点（局部坐标）
+start_point
+栏杆终点（局部坐标）
+end_point
+立柱间距
+pillar_spacing
+立柱高度
+pillar_height
+立柱半径（圆柱）
+pillar_radius
+横杆垂直厚度（Y方向）
+rail_thickness
+横杆横向深度（Z方向，栏杆侧面）
+rail_depth
+横杆距立柱底部的高度偏移数组（例如上下两根：[0.2, 1.8]）
+rail_offsets: Array[float]
+立柱材质
+pillar_material: Material:
+横杆材质
+rail_material: Material
+
+树:
+随机种子
+random_seed: int
+树干高度
+trunk_height: float
+树干根部半径
+trunk_radius: float
+最大递归深度（树枝层级，0 = 只有主干）
+max_levels: int
+树枝偏离父枝的角度（度）
+branch_angle: float
+子枝长度递减系数
+length_decay: float
+子枝半径递减系数
+radius_decay: float
+树枝圆柱截面分段数
+branch_segments: int
+叶子大小
+leaf_size: float
+
+请利用以上模块对这个程序化生成城市的模块进行扩展

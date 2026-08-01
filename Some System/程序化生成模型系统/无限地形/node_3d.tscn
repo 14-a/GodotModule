@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://eb1aehjhgfn"]
+
+[ext_resource type="Script" uid="uid://dfbhm6204am4o" path="res://无限地形/node_3d.gd" id="1_2bre4"]
+
+[node name="Node3D" type="Node3D" unique_id=7143056]
+script = ExtResource("1_2bre4")

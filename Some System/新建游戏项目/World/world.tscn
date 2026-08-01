@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bf738cbte240"]
+
+[ext_resource type="PackedScene" uid="uid://ccqlvicfg44ji" path="res://Player/player.tscn" id="1_62w18"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_d8fr4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_62w18"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_8a836"]
+sky_material = SubResource("ProceduralSkyMaterial_62w18")
+
+[sub_resource type="Environment" id="Environment_j8job"]
+background_mode = 2
+sky = SubResource("Sky_8a836")
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_d8fr4"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_62w18"]
+data = PackedVector3Array(1, 0, 1, -1, 0, 1, 1, 0, -1, -1, 0, 1, -1, 0, -1, 1, 0, -1)
+
+[node name="World" type="Node" unique_id=1861935825]
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=2055135225]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.569411, 2.9336586, -0.55907345)
+mesh = SubResource("BoxMesh_d8fr4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1321342405]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1578472540]
+environment = SubResource("Environment_j8job")
+
+[node name="Player" parent="." unique_id=1765428193 instance=ExtResource("1_62w18")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.015885353, -4.7683716e-07, -0.023241997)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1621413553]
+transform = Transform3D(7.5812364, 0, 0, 0, 1, 0, 0, 0, 8.227865, 0, 0, 0)
+mesh = SubResource("PlaneMesh_d8fr4")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="MeshInstance3D" unique_id=835074375]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MeshInstance3D/StaticBody3D" unique_id=459279347]
+shape = SubResource("ConcavePolygonShape3D_62w18")

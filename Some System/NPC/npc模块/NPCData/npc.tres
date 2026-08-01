@@ -1,0 +1,7 @@
+[gd_resource type="Resource" script_class="NPCData" format=3 uid="uid://g5b4b1vsrqj3"]
+
+[ext_resource type="Script" uid="uid://dn5cughi6drao" path="res://NPCData/npc_data.gd" id="1_5mq0n"]
+
+[resource]
+script = ExtResource("1_5mq0n")
+patrol_path_node = NodePath("../Path3D")

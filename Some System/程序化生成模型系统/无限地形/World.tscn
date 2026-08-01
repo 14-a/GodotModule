@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://bvbnry4j4k8u4"]
+
+[ext_resource type="PackedScene" uid="uid://ccqlvicfg44ji" path="res://Player/player.tscn" id="1_r31g8"]
+[ext_resource type="Script" uid="uid://b6khhinoja5mv" path="res://无限地形/node_3d_2.gd" id="3_amu7y"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_lsfxf"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_xll2d"]
+sky_material = SubResource("ProceduralSkyMaterial_lsfxf")
+
+[sub_resource type="Environment" id="Environment_r31g8"]
+background_mode = 2
+sky = SubResource("Sky_xll2d")
+
+[node name="Node" type="Node" unique_id=1505094157]
+
+[node name="Player" parent="." unique_id=1765428193 instance=ExtResource("1_r31g8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.665024, 3.1000156, -2.659935)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=508601957]
+transform = Transform3D(0.7499998, 0.625, 0.21650642, -0.48605797, 0.29877362, 0.82126856, 0.4486064, -0.721186, 0.5278665, 0, 0, 0)
+shadow_enabled = true
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1788410524]
+environment = SubResource("Environment_r31g8")
+
+[node name="Node3D2" type="Node3D" parent="." unique_id=1338192171]
+script = ExtResource("3_amu7y")
+grid_size = 16
+height_scale = 10.0

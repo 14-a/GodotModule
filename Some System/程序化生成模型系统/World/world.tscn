@@ -1,0 +1,1377 @@
+[gd_scene format=4 uid="uid://igs14qnjsebt"]
+
+[ext_resource type="PackedScene" uid="uid://ccqlvicfg44ji" path="res://Player/player.tscn" id="1_62w18"]
+[ext_resource type="PackedScene" uid="uid://dps0vbjpt7eio" path="res://Model/栅栏/栅栏.tscn" id="2_j8job"]
+[ext_resource type="PackedScene" uid="uid://ospalnovmvfj" path="res://Model/楼梯/直楼梯.tscn" id="3_3f78f"]
+[ext_resource type="PackedScene" uid="uid://db6503db6al6g" path="res://Model/楼梯/螺旋楼梯.tscn" id="3_k8do8"]
+[ext_resource type="PackedScene" uid="uid://dxkyl7ejateay" path="res://Model/植物/tree.tscn" id="5_k8do8"]
+[ext_resource type="PackedScene" uid="uid://gj01cr4lbktp" path="res://Model/桥/桥.tscn" id="6_bkhv4"]
+[ext_resource type="PackedScene" uid="uid://dk3v2seltp0y" path="res://Model/道路/公路.tscn" id="7_yf0ba"]
+[ext_resource type="PackedScene" uid="uid://1pm2hrlfqa26" path="res://Model/城市/node_3d.tscn" id="8_eidgh"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8a836"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_j8job"]
+sky_material = SubResource("ProceduralSkyMaterial_8a836")
+
+[sub_resource type="Environment" id="Environment_3f78f"]
+background_mode = 2
+sky = SubResource("Sky_j8job")
+tonemap_mode = 1
+tonemap_exposure = 0.88
+ssao_enabled = true
+ssao_radius = 16.0
+ssao_intensity = 16.0
+glow_enabled = true
+fog_enabled = true
+fog_sun_scatter = 0.2
+fog_density = 0.0112
+adjustment_enabled = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_eidgh"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oe8m4"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w47uh"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_lo5ox"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_h2aik"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0wqet"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_awrha"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_f23eu"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_oeat8"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5xkvv"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_kcyjf"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xw5lg"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_0lysu"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_26uyv"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dqu5g"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_o6lw0"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_x0pyu"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dg1ng"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yfuda"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i8dl0"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jf64p"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_rw02v"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3sd22"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_s5a7k"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_koyeq"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_3ql07"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_w08tj"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_spf4h"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_or3hn"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6gebr"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_84yts"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_15i7j"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_yxuth"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_05jqx"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_s5cut"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_it66m"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wm6hh"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8kjm2"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i52kj"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="BoxMesh" id="BoxMesh_y4tau"]
+size = Vector3(0.4, 0.1, 3)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_n40p1"]
+data = PackedVector3Array(3.3, 0.099999994, 0, 0.29909998, 0.1813, 0.0235, 0.29999998, 0.099999994, 0, 3.2898, 0.1813, 0.2589, 0.29909998, 0.1813, 0.0235, 3.3, 0.099999994, 0, 3.2898, 0.1813, 0.2589, 0.2963, 0.2625, 0.0469, 0.29909998, 0.1813, 0.0235, 3.2594, 0.2625, 0.5162, 0.2963, 0.2625, 0.0469, 3.2898, 0.1813, 0.2589, 3.2594, 0.2625, 0.5162, 0.2917, 0.34379998, 0.07, 0.2963, 0.2625, 0.0469, 3.2087998, 0.34379998, 0.7704, 0.2917, 0.34379998, 0.07, 3.2594, 0.2625, 0.5162, 3.2087998, 0.34379998, 0.7704, 0.2853, 0.42499998, 0.0927, 0.2917, 0.34379998, 0.07, 3.1385, 0.42499998, 1.0198, 0.2853, 0.42499998, 0.0927, 3.2087998, 0.34379998, 0.7704, 3.1385, 0.42499998, 1.0198, 0.27719998, 0.5063, 0.1148, 0.2853, 0.42499998, 0.0927, 3.0488, 0.5063, 1.2629, 0.27719998, 0.5063, 0.1148, 3.1385, 0.42499998, 1.0198, 3.0488, 0.5063, 1.2629, 0.26729998, 0.5875, 0.1362, 0.27719998, 0.5063, 0.1148, 2.9403, 0.5875, 1.4981999, 0.26729998, 0.5875, 0.1362, 3.0488, 0.5063, 1.2629, 2.9403, 0.5875, 1.4981999, 0.25579998, 0.6688, 0.1567, 0.26729998, 0.5875, 0.1362, 2.8137, 0.6688, 1.7242, 0.25579998, 0.6688, 0.1567, 2.9403, 0.5875, 1.4981999, 2.8137, 0.6688, 1.7242, 0.2427, 0.75, 0.17629999, 0.25579998, 0.6688, 0.1567, 2.6698, 0.75, 1.9397, 0.2427, 0.75, 0.17629999, 2.8137, 0.6688, 1.7242, 2.6698, 0.75, 1.9397, 0.22809999, 0.83129996, 0.19479999, 0.2427, 0.75, 0.17629999, 2.5093, 0.83129996, 2.1432, 0.22809999, 0.83129996, 0.19479999, 2.6698, 0.75, 1.9397, 2.5093, 0.83129996, 2.1432, 0.2121, 0.91249996, 0.2121, 0.22809999, 0.83129996, 0.19479999, 2.3335, 0.91249996, 2.3335, 0.2121, 0.91249996, 0.2121, 2.5093, 0.83129996, 2.1432, 2.3335, 0.91249996, 2.3335, 0.19479999, 0.9938, 0.22809999, 0.2121, 0.91249996, 0.2121, 2.1432, 0.9938, 2.5093, 0.19479999, 0.9938, 0.22809999, 2.3335, 0.91249996, 2.3335, 2.1432, 0.9938, 2.5093, 0.17629999, 1.0749999, 0.2427, 0.19479999, 0.9938, 0.22809999, 1.9397, 1.0749999, 2.6698, 0.17629999, 1.0749999, 0.2427, 2.1432, 0.9938, 2.5093, 1.9397, 1.0749999, 2.6698, 0.1567, 1.1563, 0.25579998, 0.17629999, 1.0749999, 0.2427, 1.7242, 1.1563, 2.8137, 0.1567, 1.1563, 0.25579998, 1.9397, 1.0749999, 2.6698, 1.7242, 1.1563, 2.8137, 0.1362, 1.2375, 0.26729998, 0.1567, 1.1563, 0.25579998, 1.4981999, 1.2375, 2.9403, 0.1362, 1.2375, 0.26729998, 1.7242, 1.1563, 2.8137, 1.4981999, 1.2375, 2.9403, 0.1148, 1.3188, 0.27719998, 0.1362, 1.2375, 0.26729998, 1.2629, 1.3188, 3.0488, 0.1148, 1.3188, 0.27719998, 1.4981999, 1.2375, 2.9403, 1.2629, 1.3188, 3.0488, 0.0927, 1.4, 0.2853, 0.1148, 1.3188, 0.27719998, 1.0198, 1.4, 3.1385, 0.0927, 1.4, 0.2853, 1.2629, 1.3188, 3.0488, 1.0198, 1.4, 3.1385, 0.07, 1.4813, 0.2917, 0.0927, 1.4, 0.2853, 0.7704, 1.4813, 3.2087998, 0.07, 1.4813, 0.2917, 1.0198, 1.4, 3.1385, 0.7704, 1.4813, 3.2087998, 0.0469, 1.5625, 0.2963, 0.07, 1.4813, 0.2917, 0.5162, 1.5625, 3.2594, 0.0469, 1.5625, 0.2963, 0.7704, 1.4813, 3.2087998, 0.5162, 1.5625, 3.2594, 0.0235, 1.6437, 0.29909998, 0.0469, 1.5625, 0.2963, 0.2589, 1.6437, 3.2898, 0.0235, 1.6437, 0.29909998, 0.5162, 1.5625, 3.2594, 0.2589, 1.6437, 3.2898, 0, 1.7249999, 0.29999998, 0.0235, 1.6437, 0.29909998, 0, 1.7249999, 3.3, 0, 1.7249999, 0.29999998, 0.2589, 1.6437, 3.2898, 0, 1.7249999, 3.3, -0.0235, 1.8062999, 0.29909998, 0, 1.7249999, 0.29999998, -0.2589, 1.8062999, 3.2898, -0.0235, 1.8062999, 0.29909998, 0, 1.7249999, 3.3, -0.2589, 1.8062999, 3.2898, -0.0469, 1.8874999, 0.2963, -0.0235, 1.8062999, 0.29909998, -0.5162, 1.8874999, 3.2594, -0.0469, 1.8874999, 0.2963, -0.2589, 1.8062999, 3.2898, -0.5162, 1.8874999, 3.2594, -0.07, 1.9688, 0.2917, -0.0469, 1.8874999, 0.2963, -0.7704, 1.9688, 3.2087998, -0.07, 1.9688, 0.2917, -0.5162, 1.8874999, 3.2594, -0.7704, 1.9688, 3.2087998, -0.0927, 2.05, 0.2853, -0.07, 1.9688, 0.2917, -1.0198, 2.05, 3.1385, -0.0927, 2.05, 0.2853, -0.7704, 1.9688, 3.2087998, -1.0198, 2.05, 3.1385, -0.1148, 2.1311998, 0.27719998, -0.0927, 2.05, 0.2853, -1.2629, 2.1311998, 3.0488, -0.1148, 2.1311998, 0.27719998, -1.0198, 2.05, 3.1385, -1.2629, 2.1311998, 3.0488, -0.1362, 2.2124999, 0.26729998, -0.1148, 2.1311998, 0.27719998, -1.4981999, 2.2124999, 2.9403, -0.1362, 2.2124999, 0.26729998, -1.2629, 2.1311998, 3.0488, -1.4981999, 2.2124999, 2.9403, -0.1567, 2.2937999, 0.25579998, -0.1362, 2.2124999, 0.26729998, -1.7242, 2.2937999, 2.8137, -0.1567, 2.2937999, 0.25579998, -1.4981999, 2.2124999, 2.9403, -1.7242, 2.2937999, 2.8137, -0.17629999, 2.375, 0.2427, -0.1567, 2.2937999, 0.25579998, -1.9397, 2.375, 2.6698, -0.17629999, 2.375, 0.2427, -1.7242, 2.2937999, 2.8137, -1.9397, 2.375, 2.6698, -0.19479999, 2.4563, 0.22809999, -0.17629999, 2.375, 0.2427, -2.1432, 2.4563, 2.5093, -0.19479999, 2.4563, 0.22809999, -1.9397, 2.375, 2.6698, -2.1432, 2.4563, 2.5093, -0.2121, 2.5375, 0.2121, -0.19479999, 2.4563, 0.22809999, -2.3335, 2.5375, 2.3335, -0.2121, 2.5375, 0.2121, -2.1432, 2.4563, 2.5093, -2.3335, 2.5375, 2.3335, -0.22809999, 2.6188, 0.19479999, -0.2121, 2.5375, 0.2121, -2.5093, 2.6188, 2.1432, -0.22809999, 2.6188, 0.19479999, -2.3335, 2.5375, 2.3335, -2.5093, 2.6188, 2.1432, -0.2427, 2.7, 0.17629999, -0.22809999, 2.6188, 0.19479999, -2.6698, 2.7, 1.9397, -0.2427, 2.7, 0.17629999, -2.5093, 2.6188, 2.1432, -2.6698, 2.7, 1.9397, -0.25579998, 2.7812998, 0.1567, -0.2427, 2.7, 0.17629999, -2.8137, 2.7812998, 1.7242, -0.25579998, 2.7812998, 0.1567, -2.6698, 2.7, 1.9397, -2.8137, 2.7812998, 1.7242, -0.26729998, 2.8625, 0.1362, -0.25579998, 2.7812998, 0.1567, -2.9403, 2.8625, 1.4981999, -0.26729998, 2.8625, 0.1362, -2.8137, 2.7812998, 1.7242, -2.9403, 2.8625, 1.4981999, -0.27719998, 2.9436998, 0.1148, -0.26729998, 2.8625, 0.1362, -3.0488, 2.9436998, 1.2629, -0.27719998, 2.9436998, 0.1148, -2.9403, 2.8625, 1.4981999, -3.0488, 2.9436998, 1.2629, -0.2853, 3.0249999, 0.0927, -0.27719998, 2.9436998, 0.1148, -3.1385, 3.0249999, 1.0198, -0.2853, 3.0249999, 0.0927, -3.0488, 2.9436998, 1.2629, -3.1385, 3.0249999, 1.0198, -0.2917, 3.1062999, 0.07, -0.2853, 3.0249999, 0.0927, -3.2087998, 3.1062999, 0.7704, -0.2917, 3.1062999, 0.07, -3.1385, 3.0249999, 1.0198, -3.2087998, 3.1062999, 0.7704, -0.2963, 3.1875, 0.0469, -0.2917, 3.1062999, 0.07, -3.2594, 3.1875, 0.5162, -0.2963, 3.1875, 0.0469, -3.2087998, 3.1062999, 0.7704, -3.2594, 3.1875, 0.5162, -0.29909998, 3.2688, 0.0235, -0.2963, 3.1875, 0.0469, -3.2898, 3.2688, 0.2589, -0.29909998, 3.2688, 0.0235, -3.2594, 3.1875, 0.5162, -3.2898, 3.2688, 0.2589, -0.29999998, 3.35, 0, -0.29909998, 3.2688, 0.0235, -3.3, 3.35, 0, -0.29999998, 3.35, 0, -3.2898, 3.2688, 0.2589, -3.3, 3.35, 0, -0.29909998, 3.4313, -0.0235, -0.29999998, 3.35, 0, -3.2898, 3.4313, -0.2589, -0.29909998, 3.4313, -0.0235, -3.3, 3.35, 0, -3.2898, 3.4313, -0.2589, -0.2963, 3.5124998, -0.0469, -0.29909998, 3.4313, -0.0235, -3.2594, 3.5124998, -0.5162, -0.2963, 3.5124998, -0.0469, -3.2898, 3.4313, -0.2589, -3.2594, 3.5124998, -0.5162, -0.2917, 3.5937998, -0.07, -0.2963, 3.5124998, -0.0469, -3.2087998, 3.5937998, -0.7704, -0.2917, 3.5937998, -0.07, -3.2594, 3.5124998, -0.5162, -3.2087998, 3.5937998, -0.7704, -0.2853, 3.675, -0.0927, -0.2917, 3.5937998, -0.07, -3.1385, 3.675, -1.0198, -0.2853, 3.675, -0.0927, -3.2087998, 3.5937998, -0.7704, -3.1385, 3.675, -1.0198, -0.27719998, 3.7561998, -0.1148, -0.2853, 3.675, -0.0927, -3.0488, 3.7561998, -1.2629, -0.27719998, 3.7561998, -0.1148, -3.1385, 3.675, -1.0198, -3.0488, 3.7561998, -1.2629, -0.26729998, 3.8374999, -0.1362, -0.27719998, 3.7561998, -0.1148, -2.9403, 3.8374999, -1.4981999, -0.26729998, 3.8374999, -0.1362, -3.0488, 3.7561998, -1.2629, -2.9403, 3.8374999, -1.4981999, -0.25579998, 3.9187999, -0.1567, -0.26729998, 3.8374999, -0.1362, -2.8137, 3.9187999, -1.7242, -0.25579998, 3.9187999, -0.1567, -2.9403, 3.8374999, -1.4981999, -2.8137, 3.9187999, -1.7242, -0.2427, 4, -0.17629999, -0.25579998, 3.9187999, -0.1567, -2.6698, 4, -1.9397, -0.2427, 4, -0.17629999, -2.8137, 3.9187999, -1.7242, -2.6698, 4, -1.9397, -0.22809999, 4.0813, -0.19479999, -0.2427, 4, -0.17629999, -2.5093, 4.0813, -2.1432, -0.22809999, 4.0813, -0.19479999, -2.6698, 4, -1.9397, -2.5093, 4.0813, -2.1432, -0.2121, 4.1625, -0.2121, -0.22809999, 4.0813, -0.19479999, -2.3335, 4.1625, -2.3335, -0.2121, 4.1625, -0.2121, -2.5093, 4.0813, -2.1432, -2.3335, 4.1625, -2.3335, -0.19479999, 4.2437997, -0.22809999, -0.2121, 4.1625, -0.2121, -2.1432, 4.2437997, -2.5093, -0.19479999, 4.2437997, -0.22809999, -2.3335, 4.1625, -2.3335, -2.1432, 4.2437997, -2.5093, -0.17629999, 4.325, -0.2427, -0.19479999, 4.2437997, -0.22809999, -1.9397, 4.325, -2.6698, -0.17629999, 4.325, -0.2427, -2.1432, 4.2437997, -2.5093, -1.9397, 4.325, -2.6698, -0.1567, 4.4063, -0.25579998, -0.17629999, 4.325, -0.2427, -1.7242, 4.4063, -2.8137, -0.1567, 4.4063, -0.25579998, -1.9397, 4.325, -2.6698, -1.7242, 4.4063, -2.8137, -0.1362, 4.4874997, -0.26729998, -0.1567, 4.4063, -0.25579998, -1.4981999, 4.4874997, -2.9403, -0.1362, 4.4874997, -0.26729998, -1.7242, 4.4063, -2.8137, -1.4981999, 4.4874997, -2.9403, -0.1148, 4.5688, -0.27719998, -0.1362, 4.4874997, -0.26729998, -1.2629, 4.5688, -3.0488, -0.1148, 4.5688, -0.27719998, -1.4981999, 4.4874997, -2.9403, -1.2629, 4.5688, -3.0488, -0.0927, 4.65, -0.2853, -0.1148, 4.5688, -0.27719998, -1.0198, 4.65, -3.1385, -0.0927, 4.65, -0.2853, -1.2629, 4.5688, -3.0488, -1.0198, 4.65, -3.1385, -0.07, 4.7311997, -0.2917, -0.0927, 4.65, -0.2853, -0.7704, 4.7311997, -3.2087998, -0.07, 4.7311997, -0.2917, -1.0198, 4.65, -3.1385, -0.7704, 4.7311997, -3.2087998, -0.0469, 4.8125, -0.2963, -0.07, 4.7311997, -0.2917, -0.5162, 4.8125, -3.2594, -0.0469, 4.8125, -0.2963, -0.7704, 4.7311997, -3.2087998, -0.5162, 4.8125, -3.2594, -0.0235, 4.8938, -0.29909998, -0.0469, 4.8125, -0.2963, -0.2589, 4.8938, -3.2898, -0.0235, 4.8938, -0.29909998, -0.5162, 4.8125, -3.2594, -0.2589, 4.8938, -3.2898, 0, 4.975, -0.29999998, -0.0235, 4.8938, -0.29909998, 0, 4.975, -3.3, 0, 4.975, -0.29999998, -0.2589, 4.8938, -3.2898, 0, 4.975, -3.3, 0.0235, 5.0562997, -0.29909998, 0, 4.975, -0.29999998, 0.2589, 5.0562997, -3.2898, 0.0235, 5.0562997, -0.29909998, 0, 4.975, -3.3, 0.2589, 5.0562997, -3.2898, 0.0469, 5.1375, -0.2963, 0.0235, 5.0562997, -0.29909998, 0.5162, 5.1375, -3.2594, 0.0469, 5.1375, -0.2963, 0.2589, 5.0562997, -3.2898, 0.5162, 5.1375, -3.2594, 0.07, 5.2188, -0.2917, 0.0469, 5.1375, -0.2963, 0.7704, 5.2188, -3.2087998, 0.07, 5.2188, -0.2917, 0.5162, 5.1375, -3.2594, 0.7704, 5.2188, -3.2087998, 0.0927, 5.2999997, -0.2853, 0.07, 5.2188, -0.2917, 1.0198, 5.2999997, -3.1385, 0.0927, 5.2999997, -0.2853, 0.7704, 5.2188, -3.2087998, 1.0198, 5.2999997, -3.1385, 0.1148, 5.3813, -0.27719998, 0.0927, 5.2999997, -0.2853, 1.2629, 5.3813, -3.0488, 0.1148, 5.3813, -0.27719998, 1.0198, 5.2999997, -3.1385, 1.2629, 5.3813, -3.0488, 0.1362, 5.4625, -0.26729998, 0.1148, 5.3813, -0.27719998, 1.4981999, 5.4625, -2.9403, 0.1362, 5.4625, -0.26729998, 1.2629, 5.3813, -3.0488, 1.4981999, 5.4625, -2.9403, 0.1567, 5.5436997, -0.25579998, 0.1362, 5.4625, -0.26729998, 1.7242, 5.5436997, -2.8137, 0.1567, 5.5436997, -0.25579998, 1.4981999, 5.4625, -2.9403, 1.7242, 5.5436997, -2.8137, 0.17629999, 5.625, -0.2427, 0.1567, 5.5436997, -0.25579998, 1.9397, 5.625, -2.6698, 0.17629999, 5.625, -0.2427, 1.7242, 5.5436997, -2.8137, 1.9397, 5.625, -2.6698, 0.19479999, 5.7063, -0.22809999, 0.17629999, 5.625, -0.2427, 2.1432, 5.7063, -2.5093, 0.19479999, 5.7063, -0.22809999, 1.9397, 5.625, -2.6698, 2.1432, 5.7063, -2.5093, 0.2121, 5.7875, -0.2121, 0.19479999, 5.7063, -0.22809999, 2.3335, 5.7875, -2.3335, 0.2121, 5.7875, -0.2121, 2.1432, 5.7063, -2.5093, 2.3335, 5.7875, -2.3335, 0.22809999, 5.8687997, -0.19479999, 0.2121, 5.7875, -0.2121, 2.5093, 5.8687997, -2.1432, 0.22809999, 5.8687997, -0.19479999, 2.3335, 5.7875, -2.3335, 2.5093, 5.8687997, -2.1432, 0.2427, 5.95, -0.17629999, 0.22809999, 5.8687997, -0.19479999, 2.6698, 5.95, -1.9397, 0.2427, 5.95, -0.17629999, 2.5093, 5.8687997, -2.1432, 2.6698, 5.95, -1.9397, 0.25579998, 6.0313, -0.1567, 0.2427, 5.95, -0.17629999, 2.8137, 6.0313, -1.7242, 0.25579998, 6.0313, -0.1567, 2.6698, 5.95, -1.9397, 2.8137, 6.0313, -1.7242, 0.26729998, 6.1124997, -0.1362, 0.25579998, 6.0313, -0.1567, 2.9403, 6.1124997, -1.4981999, 0.26729998, 6.1124997, -0.1362, 2.8137, 6.0313, -1.7242, 2.9403, 6.1124997, -1.4981999, 0.27719998, 6.1938, -0.1148, 0.26729998, 6.1124997, -0.1362, 3.0488, 6.1938, -1.2629, 0.27719998, 6.1938, -0.1148, 2.9403, 6.1124997, -1.4981999, 3.0488, 6.1938, -1.2629, 0.2853, 6.2749996, -0.0927, 0.27719998, 6.1938, -0.1148, 3.1385, 6.2749996, -1.0198, 0.2853, 6.2749996, -0.0927, 3.0488, 6.1938, -1.2629, 3.1385, 6.2749996, -1.0198, 0.2917, 6.3561997, -0.07, 0.2853, 6.2749996, -0.0927, 3.2087998, 6.3561997, -0.7704, 0.2917, 6.3561997, -0.07, 3.1385, 6.2749996, -1.0198, 3.2087998, 6.3561997, -0.7704, 0.2963, 6.4375, -0.0469, 0.2917, 6.3561997, -0.07, 3.2594, 6.4375, -0.5162, 0.2963, 6.4375, -0.0469, 3.2087998, 6.3561997, -0.7704, 3.2594, 6.4375, -0.5162, 0.29909998, 6.5188, -0.0235, 0.2963, 6.4375, -0.0469, 3.2898, 6.5188, -0.2589, 0.29909998, 6.5188, -0.0235, 3.2594, 6.4375, -0.5162, 3.2898, 6.5188, -0.2589, 0.29999998, 6.6, 0, 0.29909998, 6.5188, -0.0235, 3.3, 6.6, 0, 0.29999998, 6.6, 0, 3.2898, 6.5188, -0.2589)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dlis5"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_h4hkh"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xu702"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_i363k"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_o2cvn"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_4giqt"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8iv6r"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_3gnva"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_i5ake"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_dmovf"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_m1472"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_eyejc"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_l3fwa"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_3i426"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_1ex6t"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_32rkg"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a5wjk"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_oyb3p"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2hrtt"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g3lo7"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5aim4"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_h4nnu"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_houwb"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_o8btu"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2j1j3"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_12w7i"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xmbla"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_ngrok"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_isdyu"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_8tc7i"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_c4deb"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_sw2vp"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jdjvx"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_8g8aq"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_fl40u"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6agqs"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_of366"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_lspjd"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_07sb8"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_dk2pd"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_a2jdt"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0sujd"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_cxdgx"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_m7w2p"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5yard"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_u84s7"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_33bit"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pjvc3"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_vnce2"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_q37gl"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hejoe"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_pj0qk"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_w2jjc"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_aei6u"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ne13v"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_5l1j7"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_hm3sf"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_7mkwo"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_flr5a"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_tdcij"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_dpog3"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_0g7xh"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_jjj8k"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_2kojl"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xagyi"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_p5g83"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_uvivd"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_f640b"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_v0m6r"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_vbqip"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_bkkkw"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_nvytf"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_5o6bo"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_g5m2g"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_2l32s"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_t0isk"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ultuh"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_52xp6"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_0al1j"]
+top_radius = 0.05
+bottom_radius = 0.05
+height = 0.9
+radial_segments = 8
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_6woqb"]
+height = 0.9
+radius = 0.05
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_4ulmp"]
+_surfaces = [{
+"aabb": AABB(-3.359386, 0.94274926, -3.3591752, 6.7193174, 6.4520016, 6.716629),
+"format": 34359742471,
+"index_count": 3072,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAgADAAQABAADAAUABAAFAAYABgAFAAcABgAHAAgACAAHAAkACAAJAAoACgAJAAsACgALAAwADAALAA0ADAANAA4ADgANAA8ADgAPAAAAAAAPAAEAAQAQAAMAAwAQABEAAwARAAUABQARABIABQASAAcABwASABMABwATAAkACQATABQACQAUAAsACwAUABUACwAVAA0ADQAVABYADQAWAA8ADwAWABcADwAXAAEAAQAXABAAEAAYABEAEQAYABkAEQAZABIAEgAZABoAEgAaABMAEwAaABsAEwAbABQAFAAbABwAFAAcABUAFQAcAB0AFQAdABYAFgAdAB4AFgAeABcAFwAeAB8AFwAfABAAEAAfABgAGAAgABkAGQAgACEAGQAhABoAGgAhACIAGgAiABsAGwAiACMAGwAjABwAHAAjACQAHAAkAB0AHQAkACUAHQAlAB4AHgAlACYAHgAmAB8AHwAmACcAHwAnABgAGAAnACAAIAAoACEAIQAoACkAIQApACIAIgApACoAIgAqACMAIwAqACsAIwArACQAJAArACwAJAAsACUAJQAsAC0AJQAtACYAJgAtAC4AJgAuACcAJwAuAC8AJwAvACAAIAAvACgAKAAwACkAKQAwADEAKQAxACoAKgAxADIAKgAyACsAKwAyADMAKwAzACwALAAzADQALAA0AC0ALQA0ADUALQA1AC4ALgA1ADYALgA2AC8ALwA2ADcALwA3ACgAKAA3ADAAMAA4ADEAMQA4ADkAMQA5ADIAMgA5ADoAMgA6ADMAMwA6ADsAMwA7ADQANAA7ADwANAA8ADUANQA8AD0ANQA9ADYANgA9AD4ANgA+ADcANwA+AD8ANwA/ADAAMAA/ADgAOABAADkAOQBAAEEAOQBBADoAOgBBAEIAOgBCADsAOwBCAEMAOwBDADwAPABDAEQAPABEAD0APQBEAEUAPQBFAD4APgBFAEYAPgBGAD8APwBGAEcAPwBHADgAOABHAEAAQABIAEEAQQBIAEkAQQBJAEIAQgBJAEoAQgBKAEMAQwBKAEsAQwBLAEQARABLAEwARABMAEUARQBMAE0ARQBNAEYARgBNAE4ARgBOAEcARwBOAE8ARwBPAEAAQABPAEgASABQAEkASQBQAFEASQBRAEoASgBRAFIASgBSAEsASwBSAFMASwBTAEwATABTAFQATABUAE0ATQBUAFUATQBVAE4ATgBVAFYATgBWAE8ATwBWAFcATwBXAEgASABXAFAAUABYAFEAUQBYAFkAUQBZAFIAUgBZAFoAUgBaAFMAUwBaAFsAUwBbAFQAVABbAFwAVABcAFUAVQBcAF0AVQBdAFYAVgBdAF4AVgBeAFcAVwBeAF8AVwBfAFAAUABfAFgAWABgAFkAWQBgAGEAWQBhAFoAWgBhAGIAWgBiAFsAWwBiAGMAWwBjAFwAXABjAGQAXABkAF0AXQBkAGUAXQBlAF4AXgBlAGYAXgBmAF8AXwBmAGcAXwBnAFgAWABnAGAAYABoAGEAYQBoAGkAYQBpAGIAYgBpAGoAYgBqAGMAYwBqAGsAYwBrAGQAZABrAGwAZABsAGUAZQBsAG0AZQBtAGYAZgBtAG4AZgBuAGcAZwBuAG8AZwBvAGAAYABvAGgAaABwAGkAaQBwAHEAaQBxAGoAagBxAHIAagByAGsAawByAHMAawBzAGwAbABzAHQAbAB0AG0AbQB0AHUAbQB1AG4AbgB1AHYAbgB2AG8AbwB2AHcAbwB3AGgAaAB3AHAAcAB4AHEAcQB4AHkAcQB5AHIAcgB5AHoAcgB6AHMAcwB6AHsAcwB7AHQAdAB7AHwAdAB8AHUAdQB8AH0AdQB9AHYAdgB9AH4AdgB+AHcAdwB+AH8AdwB/AHAAcAB/AHgAeACAAHkAeQCAAIEAeQCBAHoAegCBAIIAegCCAHsAewCCAIMAewCDAHwAfACDAIQAfACEAH0AfQCEAIUAfQCFAH4AfgCFAIYAfgCGAH8AfwCGAIcAfwCHAHgAeACHAIAAgACIAIEAgQCIAIkAgQCJAIIAggCJAIoAggCKAIMAgwCKAIsAgwCLAIQAhACLAIwAhACMAIUAhQCMAI0AhQCNAIYAhgCNAI4AhgCOAIcAhwCOAI8AhwCPAIAAgACPAIgAiACQAIkAiQCQAJEAiQCRAIoAigCRAJIAigCSAIsAiwCSAJMAiwCTAIwAjACTAJQAjACUAI0AjQCUAJUAjQCVAI4AjgCVAJYAjgCWAI8AjwCWAJcAjwCXAIgAiACXAJAAkACYAJEAkQCYAJkAkQCZAJIAkgCZAJoAkgCaAJMAkwCaAJsAkwCbAJQAlACbAJwAlACcAJUAlQCcAJ0AlQCdAJYAlgCdAJ4AlgCeAJcAlwCeAJ8AlwCfAJAAkACfAJgAmACgAJkAmQCgAKEAmQChAJoAmgChAKIAmgCiAJsAmwCiAKMAmwCjAJwAnACjAKQAnACkAJ0AnQCkAKUAnQClAJ4AngClAKYAngCmAJ8AnwCmAKcAnwCnAJgAmACnAKAAoACoAKEAoQCoAKkAoQCpAKIAogCpAKoAogCqAKMAowCqAKsAowCrAKQApACrAKwApACsAKUApQCsAK0ApQCtAKYApgCtAK4ApgCuAKcApwCuAK8ApwCvAKAAoACvAKgAqACwAKkAqQCwALEAqQCxAKoAqgCxALIAqgCyAKsAqwCyALMAqwCzAKwArACzALQArAC0AK0ArQC0ALUArQC1AK4ArgC1ALYArgC2AK8ArwC2ALcArwC3AKgAqAC3ALAAsAC4ALEAsQC4ALkAsQC5ALIAsgC5ALoAsgC6ALMAswC6ALsAswC7ALQAtAC7ALwAtAC8ALUAtQC8AL0AtQC9ALYAtgC9AL4AtgC+ALcAtwC+AL8AtwC/ALAAsAC/ALgAuADAALkAuQDAAMEAuQDBALoAugDBAMIAugDCALsAuwDCAMMAuwDDALwAvADDAMQAvADEAL0AvQDEAMUAvQDFAL4AvgDFAMYAvgDGAL8AvwDGAMcAvwDHALgAuADHAMAAwADIAMEAwQDIAMkAwQDJAMIAwgDJAMoAwgDKAMMAwwDKAMsAwwDLAMQAxADLAMwAxADMAMUAxQDMAM0AxQDNAMYAxgDNAM4AxgDOAMcAxwDOAM8AxwDPAMAAwADPAMgAyADQAMkAyQDQANEAyQDRAMoAygDRANIAygDSAMsAywDSANMAywDTAMwAzADTANQAzADUAM0AzQDUANUAzQDVAM4AzgDVANYAzgDWAM8AzwDWANcAzwDXAMgAyADXANAA0ADYANEA0QDYANkA0QDZANIA0gDZANoA0gDaANMA0wDaANsA0wDbANQA1ADbANwA1ADcANUA1QDcAN0A1QDdANYA1gDdAN4A1gDeANcA1wDeAN8A1wDfANAA0ADfANgA2ADgANkA2QDgAOEA2QDhANoA2gDhAOIA2gDiANsA2wDiAOMA2wDjANwA3ADjAOQA3ADkAN0A3QDkAOUA3QDlAN4A3gDlAOYA3gDmAN8A3wDmAOcA3wDnANgA2ADnAOAA4ADoAOEA4QDoAOkA4QDpAOIA4gDpAOoA4gDqAOMA4wDqAOsA4wDrAOQA5ADrAOwA5ADsAOUA5QDsAO0A5QDtAOYA5gDtAO4A5gDuAOcA5wDuAO8A5wDvAOAA4ADvAOgA6ADwAOkA6QDwAPEA6QDxAOoA6gDxAPIA6gDyAOsA6wDyAPMA6wDzAOwA7ADzAPQA7AD0AO0A7QD0APUA7QD1AO4A7gD1APYA7gD2AO8A7wD2APcA7wD3AOgA6AD3APAA8AD4APEA8QD4APkA8QD5APIA8gD5APoA8gD6APMA8wD6APsA8wD7APQA9AD7APwA9AD8APUA9QD8AP0A9QD9APYA9gD9AP4A9gD+APcA9wD+AP8A9wD/APAA8AD/APgA+AAAAfkA+QAAAQEB+QABAfoA+gABAQIB+gACAfsA+wACAQMB+wADAfwA/AADAQQB/AAEAf0A/QAEAQUB/QAFAf4A/gAFAQYB/gAGAf8A/wAGAQcB/wAHAfgA+AAHAQABAAEIAQEBAQEIAQkBAQEJAQIBAgEJAQoBAgEKAQMBAwEKAQsBAwELAQQBBAELAQwBBAEMAQUBBQEMAQ0BBQENAQYBBgENAQ4BBgEOAQcBBwEOAQ8BBwEPAQABAAEPAQgBCAEQAQkBCQEQAREBCQERAQoBCgERARIBCgESAQsBCwESARMBCwETAQwBDAETARQBDAEUAQ0BDQEUARUBDQEVAQ4BDgEVARYBDgEWAQ8BDwEWARcBDwEXAQgBCAEXARABEAEYAREBEQEYARkBEQEZARIBEgEZARoBEgEaARMBEwEaARsBEwEbARQBFAEbARwBFAEcARUBFQEcAR0BFQEdARYBFgEdAR4BFgEeARcBFwEeAR8BFwEfARABEAEfARgBGAEgARkBGQEgASEBGQEhARoBGgEhASIBGgEiARsBGwEiASMBGwEjARwBHAEjASQBHAEkAR0BHQEkASUBHQElAR4BHgElASYBHgEmAR8BHwEmAScBHwEnARgBGAEnASABIAEoASEBIQEoASkBIQEpASIBIgEpASoBIgEqASMBIwEqASsBIwErASQBJAErASwBJAEsASUBJQEsAS0BJQEtASYBJgEtAS4BJgEuAScBJwEuAS8BJwEvASABIAEvASgBKAEwASkBKQEwATEBKQExASoBKgExATIBKgEyASsBKwEyATMBKwEzASwBLAEzATQBLAE0AS0BLQE0ATUBLQE1AS4BLgE1ATYBLgE2AS8BLwE2ATcBLwE3ASgBKAE3ATABMAE4ATEBMQE4ATkBMQE5ATIBMgE5AToBMgE6ATMBMwE6ATsBMwE7ATQBNAE7ATwBNAE8ATUBNQE8AT0BNQE9ATYBNgE9AT4BNgE+ATcBNwE+AT8BNwE/ATABMAE/ATgBOAFAATkBOQFAAUEBOQFBAToBOgFBAUIBOgFCATsBOwFCAUMBOwFDATwBPAFDAUQBPAFEAT0BPQFEAUUBPQFFAT4BPgFFAUYBPgFGAT8BPwFGAUcBPwFHATgBOAFHAUABQAFIAUEBQQFIAUkBQQFJAUIBQgFJAUoBQgFKAUMBQwFKAUsBQwFLAUQBRAFLAUwBRAFMAUUBRQFMAU0BRQFNAUYBRgFNAU4BRgFOAUcBRwFOAU8BRwFPAUABQAFPAUgBSAFQAUkBSQFQAVEBSQFRAUoBSgFRAVIBSgFSAUsBSwFSAVMBSwFTAUwBTAFTAVQBTAFUAU0BTQFUAVUBTQFVAU4BTgFVAVYBTgFWAU8BTwFWAVcBTwFXAUgBSAFXAVABUAFYAVEBUQFYAVkBUQFZAVIBUgFZAVoBUgFaAVMBUwFaAVsBUwFbAVQBVAFbAVwBVAFcAVUBVQFcAV0BVQFdAVYBVgFdAV4BVgFeAVcBVwFeAV8BVwFfAVABUAFfAVgBWAFgAVkBWQFgAWEBWQFhAVoBWgFhAWIBWgFiAVsBWwFiAWMBWwFjAVwBXAFjAWQBXAFkAV0BXQFkAWUBXQFlAV4BXgFlAWYBXgFmAV8BXwFmAWcBXwFnAVgBWAFnAWABYAFoAWEBYQFoAWkBYQFpAWIBYgFpAWoBYgFqAWMBYwFqAWsBYwFrAWQBZAFrAWwBZAFsAWUBZQFsAW0BZQFtAWYBZgFtAW4BZgFuAWcBZwFuAW8BZwFvAWABYAFvAWgBaAFwAWkBaQFwAXEBaQFxAWoBagFxAXIBagFyAWsBawFyAXMBawFzAWwBbAFzAXQBbAF0AW0BbQF0AXUBbQF1AW4BbgF1AXYBbgF2AW8BbwF2AXcBbwF3AWgBaAF3AXABcAF4AXEBcQF4AXkBcQF5AXIBcgF5AXoBcgF6AXMBcwF6AXsBcwF7AXQBdAF7AXwBdAF8AXUBdQF8AX0BdQF9AXYBdgF9AX4BdgF+AXcBdwF+AX8BdwF/AXABcAF/AXgBeAGAAXkBeQGAAYEBeQGBAXoBegGBAYIBegGCAXsBewGCAYMBewGDAXwBfAGDAYQBfAGEAX0BfQGEAYUBfQGFAX4BfgGFAYYBfgGGAX8BfwGGAYcBfwGHAXgBeAGHAYABgAGIAYEBgQGIAYkBgQGJAYIBggGJAYoBggGKAYMBgwGKAYsBgwGLAYQBhAGLAYwBhAGMAYUBhQGMAY0BhQGNAYYBhgGNAY4BhgGOAYcBhwGOAY8BhwGPAYABgAGPAYgBiAGQAYkBiQGQAZEBiQGRAYoBigGRAZIBigGSAYsBiwGSAZMBiwGTAYwBjAGTAZQBjAGUAY0BjQGUAZUBjQGVAY4BjgGVAZYBjgGWAY8BjwGWAZcBjwGXAYgBiAGXAZABkAGYAZEBkQGYAZkBkQGZAZIBkgGZAZoBkgGaAZMBkwGaAZsBkwGbAZQBlAGbAZwBlAGcAZUBlQGcAZ0BlQGdAZYBlgGdAZ4BlgGeAZcBlwGeAZ8BlwGfAZABkAGfAZgBmAGgAZkBmQGgAaEBmQGhAZoBmgGhAaIBmgGiAZsBmwGiAaMBmwGjAZwBnAGjAaQBnAGkAZ0BnQGkAaUBnQGlAZ4BngGlAaYBngGmAZ8BnwGmAacBnwGnAZgBmAGnAaABoAGoAaEBoQGoAakBoQGpAaIBogGpAaoBogGqAaMBowGqAasBowGrAaQBpAGrAawBpAGsAaUBpQGsAa0BpQGtAaYBpgGtAa4BpgGuAacBpwGuAa8BpwGvAaABoAGvAagBqAGwAakBqQGwAbEBqQGxAaoBqgGxAbIBqgGyAasBqwGyAbMBqwGzAawBrAGzAbQBrAG0Aa0BrQG0AbUBrQG1Aa4BrgG1AbYBrgG2Aa8BrwG2AbcBrwG3AagBqAG3AbABsAG4AbEBsQG4AbkBsQG5AbIBsgG5AboBsgG6AbMBswG6AbsBswG7AbQBtAG7AbwBtAG8AbUBtQG8Ab0BtQG9AbYBtgG9Ab4BtgG+AbcBtwG+Ab8BtwG/AbABsAG/AbgBuAHAAbkBuQHAAcEBuQHBAboBugHBAcIBugHCAbsBuwHCAcMBuwHDAbwBvAHDAcQBvAHEAb0BvQHEAcUBvQHFAb4BvgHFAcYBvgHGAb8BvwHGAccBvwHHAbgBuAHHAcABwAHIAcEBwQHIAckBwQHJAcIBwgHJAcoBwgHKAcMBwwHKAcsBwwHLAcQBxAHLAcwBxAHMAcUBxQHMAc0BxQHNAcYBxgHNAc4BxgHOAccBxwHOAc8BxwHPAcABwAHPAcgByAHQAckByQHQAdEByQHRAcoBygHRAdIBygHSAcsBywHSAdMBywHTAcwBzAHTAdQBzAHUAc0BzQHUAdUBzQHVAc4BzgHVAdYBzgHWAc8BzwHWAdcBzwHXAcgByAHXAdAB0AHYAdEB0QHYAdkB0QHZAdIB0gHZAdoB0gHaAdMB0wHaAdsB0wHbAdQB1AHbAdwB1AHcAdUB1QHcAd0B1QHdAdYB1gHdAd4B1gHeAdcB1wHeAd8B1wHfAdAB0AHfAdgB2AHgAdkB2QHgAeEB2QHhAdoB2gHhAeIB2gHiAdsB2wHiAeMB2wHjAdwB3AHjAeQB3AHkAd0B3QHkAeUB3QHlAd4B3gHlAeYB3gHmAd8B3wHmAecB3wHnAdgB2AHnAeAB4AHoAeEB4QHoAekB4QHpAeIB4gHpAeoB4gHqAeMB4wHqAesB4wHrAeQB5AHrAewB5AHsAeUB5QHsAe0B5QHtAeYB5gHtAe4B5gHuAecB5wHuAe8B5wHvAeAB4AHvAegB6AHwAekB6QHwAfEB6QHxAeoB6gHxAfIB6gHyAesB6wHyAfMB6wHzAewB7AHzAfQB7AH0Ae0B7QH0AfUB7QH1Ae4B7gH1AfYB7gH2Ae8B7wH2AfcB7wH3AegB6AH3AfAB8AH4AfEB8QH4AfkB8QH5AfIB8gH5AfoB8gH6AfMB8wH6AfsB8wH7AfQB9AH7AfwB9AH8AfUB9QH8Af0B9QH9AfYB9gH9Af4B9gH+AfcB9wH+Af8B9wH/AfAB8AH/AfgB+AEAAvkB+QEAAgEC+QEBAvoB+gEBAgIC+gECAvsB+wECAgMC+wEDAvwB/AEDAgQC/AEEAv0B/QEEAgUC/QEFAv4B/gEFAgYC/gEGAv8B/wEGAgcC/wEHAvgB+AEHAgAC"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 520,
+"vertex_data": PackedByteArray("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")
+}]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_vvscb"]
+data = PackedVector3Array(3.2401, 1, -0.0029, 3.2254999, 1.099, 0.30679998, 3.257, 0.95949996, 0.0106999995, 3.257, 0.95949996, 0.0106999995, 3.2254999, 1.099, 0.30679998, 3.2410998, 1.0584999, 0.32189998, 3.257, 0.95949996, 0.0106999995, 3.2410998, 1.0584999, 0.32189998, 3.2991, 0.94269997, 0.0179, 3.2991, 0.94269997, 0.0179, 3.2410998, 1.0584999, 0.32189998, 3.2823, 1.0418, 0.33319998, 3.2991, 0.94269997, 0.0179, 3.2823, 1.0418, 0.33319998, 3.3418, 0.95949996, 0.014699999, 3.3418, 0.95949996, 0.014699999, 3.2823, 1.0418, 0.33319998, 3.3251, 1.0584999, 0.334, 3.3418, 0.95949996, 0.014699999, 3.3251, 1.0584999, 0.334, 3.3599, 1, 0.0029, 3.3599, 1, 0.0029, 3.3251, 1.0584999, 0.334, 3.3443, 1.099, 0.324, 3.3599, 1, 0.0029, 3.3443, 1.099, 0.324, 3.343, 1.0404999, -0.0106999995, 3.343, 1.0404999, -0.0106999995, 3.3443, 1.099, 0.324, 3.3286998, 1.1395, 0.3089, 3.343, 1.0404999, -0.0106999995, 3.3286998, 1.1395, 0.3089, 3.3009, 1.0573, -0.0179, 3.3009, 1.0573, -0.0179, 3.3286998, 1.1395, 0.3089, 3.2875, 1.1563, 0.2976, 3.3009, 1.0573, -0.0179, 3.2875, 1.1563, 0.2976, 3.2582, 1.0404999, -0.014699999, 3.2582, 1.0404999, -0.014699999, 3.2875, 1.1563, 0.2976, 3.2447, 1.1395, 0.2968, 3.2582, 1.0404999, -0.014699999, 3.2447, 1.1395, 0.2968, 3.2401, 1, -0.0029, 3.2401, 1, -0.0029, 3.2447, 1.1395, 0.2968, 3.2254999, 1.099, 0.30679998, 3.2254999, 1.099, 0.30679998, 3.1813998, 1.198, 0.6137, 3.2410998, 1.0584999, 0.32189998, 3.2410998, 1.0584999, 0.32189998, 3.1813998, 1.198, 0.6137, 3.1955, 1.1575999, 0.63019997, 3.2410998, 1.0584999, 0.32189998, 3.1955, 1.1575999, 0.63019997, 3.2823, 1.0418, 0.33319998, 3.2823, 1.0418, 0.33319998, 3.1955, 1.1575999, 0.63019997, 3.2354999, 1.1408, 0.6453, 3.2823, 1.0418, 0.33319998, 3.2354999, 1.1408, 0.6453, 3.3251, 1.0584999, 0.334, 3.3251, 1.0584999, 0.334, 3.2354999, 1.1408, 0.6453, 3.2779, 1.1575999, 0.65029997, 3.3251, 1.0584999, 0.334, 3.2779, 1.1575999, 0.65029997, 3.3443, 1.099, 0.324, 3.3443, 1.099, 0.324, 3.2779, 1.1575999, 0.65029997, 3.2979999, 1.198, 0.6421, 3.3443, 1.099, 0.324, 3.2979999, 1.198, 0.6421, 3.3286998, 1.1395, 0.3089, 3.3286998, 1.1395, 0.3089, 3.2979999, 1.198, 0.6421, 3.2839, 1.2385, 0.6256, 3.3286998, 1.1395, 0.3089, 3.2839, 1.2385, 0.6256, 3.2875, 1.1563, 0.2976, 3.2875, 1.1563, 0.2976, 3.2839, 1.2385, 0.6256, 3.244, 1.2552999, 0.6105, 3.2875, 1.1563, 0.2976, 3.244, 1.2552999, 0.6105, 3.2447, 1.1395, 0.2968, 3.2447, 1.1395, 0.2968, 3.244, 1.2552999, 0.6105, 3.2015, 1.2385, 0.6055, 3.2447, 1.1395, 0.2968, 3.2015, 1.2385, 0.6055, 3.2254999, 1.099, 0.30679998, 3.2254999, 1.099, 0.30679998, 3.2015, 1.2385, 0.6055, 3.1813998, 1.198, 0.6137, 3.1813998, 1.198, 0.6137, 3.1081998, 1.2971, 0.9149, 3.1955, 1.1575999, 0.63019997, 3.1955, 1.1575999, 0.63019997, 3.1081998, 1.2971, 0.9149, 3.1206, 1.2566, 0.9327, 3.1955, 1.1575999, 0.63019997, 3.1206, 1.2566, 0.9327, 3.2354999, 1.1408, 0.6453, 3.2354999, 1.1408, 0.6453, 3.1206, 1.2566, 0.9327, 3.159, 1.2398, 0.95159996, 3.2354999, 1.1408, 0.6453, 3.159, 1.2398, 0.95159996, 3.2779, 1.1575999, 0.65029997, 3.2779, 1.1575999, 0.65029997, 3.159, 1.2398, 0.95159996, 3.2008, 1.2566, 0.96059996, 3.2779, 1.1575999, 0.65029997, 3.2008, 1.2566, 0.96059996, 3.2979999, 1.198, 0.6421, 3.2979999, 1.198, 0.6421, 3.2008, 1.2566, 0.96059996, 3.2215, 1.2971, 0.9544, 3.2979999, 1.198, 0.6421, 3.2215, 1.2971, 0.9544, 3.2839, 1.2385, 0.6256, 3.2839, 1.2385, 0.6256, 3.2215, 1.2971, 0.9544, 3.2091, 1.3376, 0.93659997, 3.2839, 1.2385, 0.6256, 3.2091, 1.3376, 0.93659997, 3.244, 1.2552999, 0.6105, 3.244, 1.2552999, 0.6105, 3.2091, 1.3376, 0.93659997, 3.1708, 1.3543, 0.9177, 3.244, 1.2552999, 0.6105, 3.1708, 1.3543, 0.9177, 3.2015, 1.2385, 0.6055, 3.2015, 1.2385, 0.6055, 3.1708, 1.3543, 0.9177, 3.129, 1.3376, 0.9087, 3.2015, 1.2385, 0.6055, 3.129, 1.3376, 0.9087, 3.1813998, 1.198, 0.6137, 3.1813998, 1.198, 0.6137, 3.129, 1.3376, 0.9087, 3.1081998, 1.2971, 0.9149, 3.1081998, 1.2971, 0.9149, 3.0065, 1.3960999, 1.2077999, 3.1206, 1.2566, 0.9327, 3.1206, 1.2566, 0.9327, 3.0065, 1.3960999, 1.2077999, 3.0172, 1.3556, 1.2267, 3.1206, 1.2566, 0.9327, 3.0172, 1.3556, 1.2267, 3.159, 1.2398, 0.95159996, 3.159, 1.2398, 0.95159996, 3.0172, 1.3556, 1.2267, 3.0535998, 1.3388, 1.2492, 3.159, 1.2398, 0.95159996, 3.0535998, 1.3388, 1.2492, 3.2008, 1.2566, 0.96059996, 3.2008, 1.2566, 0.96059996, 3.0535998, 1.3388, 1.2492, 3.0943, 1.3556, 1.2621, 3.2008, 1.2566, 0.96059996, 3.0943, 1.3556, 1.2621, 3.2215, 1.2971, 0.9544, 3.2215, 1.2971, 0.9544, 3.0943, 1.3556, 1.2621, 3.1155999, 1.3960999, 1.2579, 3.2215, 1.2971, 0.9544, 3.1155999, 1.3960999, 1.2579, 3.2091, 1.3376, 0.93659997, 3.2091, 1.3376, 0.93659997, 3.1155999, 1.3960999, 1.2579, 3.1049, 1.4366, 1.239, 3.2091, 1.3376, 0.93659997, 3.1049, 1.4366, 1.239, 3.1708, 1.3543, 0.9177, 3.1708, 1.3543, 0.9177, 3.1049, 1.4366, 1.239, 3.0684998, 1.4533, 1.2164999, 3.1708, 1.3543, 0.9177, 3.0684998, 1.4533, 1.2164999, 3.129, 1.3376, 0.9087, 3.129, 1.3376, 0.9087, 3.0684998, 1.4533, 1.2164999, 3.0277998, 1.4366, 1.2035999, 3.129, 1.3376, 0.9087, 3.0277998, 1.4366, 1.2035999, 3.1081998, 1.2971, 0.9149, 3.1081998, 1.2971, 0.9149, 3.0277998, 1.4366, 1.2035999, 3.0065, 1.3960999, 1.2077999, 3.0065, 1.3960999, 1.2077999, 2.8773, 1.4951, 1.4896, 3.0172, 1.3556, 1.2267, 3.0172, 1.3556, 1.2267, 2.8773, 1.4951, 1.4896, 2.8860998, 1.4546, 1.5094, 3.0172, 1.3556, 1.2267, 2.8860998, 1.4546, 1.5094, 3.0535998, 1.3388, 1.2492, 3.0535998, 1.3388, 1.2492, 2.8860998, 1.4546, 1.5094, 2.9201999, 1.4379, 1.5353, 3.0535998, 1.3388, 1.2492, 2.9201999, 1.4379, 1.5353, 3.0943, 1.3556, 1.2621, 3.0943, 1.3556, 1.2621, 2.9201999, 1.4379, 1.5353, 2.9594998, 1.4546, 1.5521, 3.0943, 1.3556, 1.2621, 2.9594998, 1.4546, 1.5521, 3.1155999, 1.3960999, 1.2579, 3.1155999, 1.3960999, 1.2579, 2.9594998, 1.4546, 1.5521, 2.9810998, 1.4951, 1.5498999, 3.1155999, 1.3960999, 1.2579, 2.9810998, 1.4951, 1.5498999, 3.1049, 1.4366, 1.239, 3.1049, 1.4366, 1.239, 2.9810998, 1.4951, 1.5498999, 2.9722998, 1.5356, 1.5301, 3.1049, 1.4366, 1.239, 2.9722998, 1.5356, 1.5301, 3.0684998, 1.4533, 1.2164999, 3.0684998, 1.4533, 1.2164999, 2.9722998, 1.5356, 1.5301, 2.9382, 1.5524, 1.5043, 3.0684998, 1.4533, 1.2164999, 2.9382, 1.5524, 1.5043, 3.0277998, 1.4366, 1.2035999, 3.0277998, 1.4366, 1.2035999, 2.9382, 1.5524, 1.5043, 2.8989, 1.5356, 1.4875, 3.0277998, 1.4366, 1.2035999, 2.8989, 1.5356, 1.4875, 3.0065, 1.3960999, 1.2077999, 3.0065, 1.3960999, 1.2077999, 2.8989, 1.5356, 1.4875, 2.8773, 1.4951, 1.4896, 2.8773, 1.4951, 1.4896, 2.7217999, 1.5941, 1.7578, 2.8860998, 1.4546, 1.5094, 2.8860998, 1.4546, 1.5094, 2.7217999, 1.5941, 1.7578, 2.7287, 1.5537, 1.7784, 2.8860998, 1.4546, 1.5094, 2.7287, 1.5537, 1.7784, 2.9201999, 1.4379, 1.5353, 2.9201999, 1.4379, 1.5353, 2.7287, 1.5537, 1.7784, 2.7601, 1.5368999, 1.8074, 2.9201999, 1.4379, 1.5353, 2.7601, 1.5368999, 1.8074, 2.9594998, 1.4546, 1.5521, 2.9594998, 1.4546, 1.5521, 2.7601, 1.5368999, 1.8074, 2.7976, 1.5537, 1.8277999, 2.9594998, 1.4546, 1.5521, 2.7976, 1.5537, 1.8277999, 2.9810998, 1.4951, 1.5498999, 2.9810998, 1.4951, 1.5498999, 2.7976, 1.5537, 1.8277999, 2.8193, 1.5941, 1.8276999, 2.9810998, 1.4951, 1.5498999, 2.8193, 1.5941, 1.8276999, 2.9722998, 1.5356, 1.5301, 2.9722998, 1.5356, 1.5301, 2.8193, 1.5941, 1.8276999, 2.8123999, 1.6345999, 1.8072, 2.9722998, 1.5356, 1.5301, 2.8123999, 1.6345999, 1.8072, 2.9382, 1.5524, 1.5043, 2.9382, 1.5524, 1.5043, 2.8123999, 1.6345999, 1.8072, 2.781, 1.6514, 1.7781999, 2.9382, 1.5524, 1.5043, 2.781, 1.6514, 1.7781999, 2.8989, 1.5356, 1.4875, 2.8989, 1.5356, 1.4875, 2.781, 1.6514, 1.7781999, 2.7435, 1.6345999, 1.7577, 2.8989, 1.5356, 1.4875, 2.7435, 1.6345999, 1.7577, 2.8773, 1.4951, 1.4896, 2.8773, 1.4951, 1.4896, 2.7435, 1.6345999, 1.7577, 2.7217999, 1.5941, 1.7578, 2.7217999, 1.5941, 1.7578, 2.5412998, 1.6932, 2.0098999, 2.7287, 1.5537, 1.7784, 2.7287, 1.5537, 1.7784, 2.5412998, 1.6932, 2.0098999, 2.5462, 1.6527, 2.031, 2.7287, 1.5537, 1.7784, 2.5462, 1.6527, 2.031, 2.7601, 1.5368999, 1.8074, 2.7601, 1.5368999, 1.8074, 2.5462, 1.6527, 2.031, 2.5746999, 1.6358999, 2.0629, 2.7601, 1.5368999, 1.8074, 2.5746999, 1.6358999, 2.0629, 2.7976, 1.5537, 1.8277999, 2.7976, 1.5537, 1.8277999, 2.5746999, 1.6358999, 2.0629, 2.6101, 1.6527, 2.0867999, 2.7976, 1.5537, 1.8277999, 2.6101, 1.6527, 2.0867999, 2.8193, 1.5941, 1.8276999, 2.8193, 1.5941, 1.8276999, 2.6101, 1.6527, 2.0867999, 2.6317, 1.6932, 2.0888, 2.8193, 1.5941, 1.8276999, 2.6317, 1.6932, 2.0888, 2.8123999, 1.6345999, 1.8072, 2.8123999, 1.6345999, 1.8072, 2.6317, 1.6932, 2.0888, 2.6267998, 1.7335999, 2.0677, 2.8123999, 1.6345999, 1.8072, 2.6267998, 1.7335999, 2.0677, 2.781, 1.6514, 1.7781999, 2.781, 1.6514, 1.7781999, 2.6267998, 1.7335999, 2.0677, 2.5983, 1.7504, 2.0358, 2.781, 1.6514, 1.7781999, 2.5983, 1.7504, 2.0358, 2.7435, 1.6345999, 1.7577, 2.7435, 1.6345999, 1.7577, 2.5983, 1.7504, 2.0358, 2.5628998, 1.7335999, 2.0119, 2.7435, 1.6345999, 1.7577, 2.5628998, 1.7335999, 2.0119, 2.7217999, 1.5941, 1.7578, 2.7217999, 1.5941, 1.7578, 2.5628998, 1.7335999, 2.0119, 2.5412998, 1.6932, 2.0098999, 2.5412998, 1.6932, 2.0098999, 2.3376, 1.7922, 2.2436, 2.5462, 1.6527, 2.031, 2.5462, 1.6527, 2.031, 2.3376, 1.7922, 2.2436, 2.3404, 1.7516999, 2.2651, 2.5462, 1.6527, 2.031, 2.3404, 1.7516999, 2.2651, 2.5746999, 1.6358999, 2.0629, 2.5746999, 1.6358999, 2.0629, 2.3404, 1.7516999, 2.2651, 2.3658, 1.7349, 2.2995, 2.5746999, 1.6358999, 2.0629, 2.3658, 1.7349, 2.2995, 2.6101, 1.6527, 2.0867999, 2.6101, 1.6527, 2.0867999, 2.3658, 1.7349, 2.2995, 2.3987, 1.7516999, 2.3267, 2.6101, 1.6527, 2.0867999, 2.3987, 1.7516999, 2.3267, 2.6317, 1.6932, 2.0888, 2.6317, 1.6932, 2.0888, 2.3987, 1.7516999, 2.3267, 2.4199998, 1.7922, 2.3308, 2.6317, 1.6932, 2.0888, 2.4199998, 1.7922, 2.3308, 2.6267998, 1.7335999, 2.0677, 2.6267998, 1.7335999, 2.0677, 2.4199998, 1.7922, 2.3308, 2.4171999, 1.8326999, 2.3093, 2.6267998, 1.7335999, 2.0677, 2.4171999, 1.8326999, 2.3093, 2.5983, 1.7504, 2.0358, 2.5983, 1.7504, 2.0358, 2.4171999, 1.8326999, 2.3093, 2.3918998, 1.8493999, 2.2749, 2.5983, 1.7504, 2.0358, 2.3918998, 1.8493999, 2.2749, 2.5628998, 1.7335999, 2.0119, 2.5628998, 1.7335999, 2.0119, 2.3918998, 1.8493999, 2.2749, 2.3588998, 1.8326999, 2.2475998, 2.5628998, 1.7335999, 2.0119, 2.3588998, 1.8326999, 2.2475998, 2.5412998, 1.6932, 2.0098999, 2.5412998, 1.6932, 2.0098999, 2.3588998, 1.8326999, 2.2475998, 2.3376, 1.7922, 2.2436, 2.3376, 1.7922, 2.2436, 2.1125, 1.8912, 2.4566998, 2.3404, 1.7516999, 2.2651, 2.3404, 1.7516999, 2.2651, 2.1125, 1.8912, 2.4566998, 2.1132998, 1.8506999, 2.4784, 2.3404, 1.7516999, 2.2651, 2.1132998, 1.8506999, 2.4784, 2.3658, 1.7349, 2.2995, 2.3658, 1.7349, 2.2995, 2.1132998, 1.8506999, 2.4784, 2.1352, 1.834, 2.5151, 2.3658, 1.7349, 2.2995, 2.1352, 1.834, 2.5151, 2.3987, 1.7516999, 2.3267, 2.3987, 1.7516999, 2.3267, 2.1352, 1.834, 2.5151, 2.1654, 1.8506999, 2.5453, 2.3987, 1.7516999, 2.3267, 2.1654, 1.8506999, 2.5453, 2.4199998, 1.7922, 2.3308, 2.4199998, 1.7922, 2.3308, 2.1654, 1.8506999, 2.5453, 2.1862, 1.8912, 2.5514, 2.4199998, 1.7922, 2.3308, 2.1862, 1.8912, 2.5514, 2.4171999, 1.8326999, 2.3093, 2.4171999, 1.8326999, 2.3093, 2.1862, 1.8912, 2.5514, 2.1854, 1.9317, 2.5298, 2.4171999, 1.8326999, 2.3093, 2.1854, 1.9317, 2.5298, 2.3918998, 1.8493999, 2.2749, 2.3918998, 1.8493999, 2.2749, 2.1854, 1.9317, 2.5298, 2.1634998, 1.9484999, 2.493, 2.3918998, 1.8493999, 2.2749, 2.1634998, 1.9484999, 2.493, 2.3588998, 1.8326999, 2.2475998, 2.3588998, 1.8326999, 2.2475998, 2.1634998, 1.9484999, 2.493, 2.1332998, 1.9317, 2.4628, 2.3588998, 1.8326999, 2.2475998, 2.1332998, 1.9317, 2.4628, 2.3376, 1.7922, 2.2436, 2.3376, 1.7922, 2.2436, 2.1332998, 1.9317, 2.4628, 2.1125, 1.8912, 2.4566998, 2.1125, 1.8912, 2.4566998, 1.8679999, 1.9901999, 2.6474, 2.1132998, 1.8506999, 2.4784, 2.1132998, 1.8506999, 2.4784, 1.8679999, 1.9901999, 2.6474, 1.8666999, 1.9497999, 2.669, 2.1132998, 1.8506999, 2.4784, 1.8666999, 1.9497999, 2.669, 2.1352, 1.834, 2.5151, 2.1352, 1.834, 2.5151, 1.8666999, 1.9497999, 2.669, 1.885, 1.933, 2.7077, 2.1352, 1.834, 2.5151, 1.885, 1.933, 2.7077, 2.1654, 1.8506999, 2.5453, 2.1654, 1.8506999, 2.5453, 1.885, 1.933, 2.7077, 1.9122, 1.9497999, 2.7407, 2.1654, 1.8506999, 2.5453, 1.9122, 1.9497999, 2.7407, 2.1862, 1.8912, 2.5514, 2.1862, 1.8912, 2.5514, 1.9122, 1.9497999, 2.7407, 1.9323, 1.9901999, 2.7487, 2.1862, 1.8912, 2.5514, 1.9323, 1.9901999, 2.7487, 2.1854, 1.9317, 2.5298, 2.1854, 1.9317, 2.5298, 1.9323, 1.9901999, 2.7487, 1.9336, 2.0307, 2.727, 2.1854, 1.9317, 2.5298, 1.9336, 2.0307, 2.727, 2.1634998, 1.9484999, 2.493, 2.1634998, 1.9484999, 2.493, 1.9336, 2.0307, 2.727, 1.9152999, 2.0475, 2.6884, 2.1634998, 1.9484999, 2.493, 1.9152999, 2.0475, 2.6884, 2.1332998, 1.9317, 2.4628, 2.1332998, 1.9317, 2.4628, 1.9152999, 2.0475, 2.6884, 1.8880999, 2.0307, 2.6554, 2.1332998, 1.9317, 2.4628, 1.8880999, 2.0307, 2.6554, 2.1125, 1.8912, 2.4566998, 2.1125, 1.8912, 2.4566998, 1.8880999, 2.0307, 2.6554, 1.8679999, 1.9901999, 2.6474, 1.8679999, 1.9901999, 2.6474, 1.6064, 2.0893, 2.8137999, 1.8666999, 1.9497999, 2.669, 1.8666999, 1.9497999, 2.669, 1.6064, 2.0893, 2.8137999, 1.6031, 2.0488, 2.8351998, 1.8666999, 1.9497999, 2.669, 1.6031, 2.0488, 2.8351998, 1.885, 1.933, 2.7077, 1.885, 1.933, 2.7077, 1.6031, 2.0488, 2.8351998, 1.6176, 2.032, 2.8753998, 1.885, 1.933, 2.7077, 1.6176, 2.032, 2.8753998, 1.9122, 1.9497999, 2.7407, 1.9122, 1.9497999, 2.7407, 1.6176, 2.032, 2.8753998, 1.6415, 2.0488, 2.9108999, 1.9122, 1.9497999, 2.7407, 1.6415, 2.0488, 2.9108999, 1.9323, 1.9901999, 2.7487, 1.9323, 1.9901999, 2.7487, 1.6415, 2.0488, 2.9108999, 1.6608, 2.0893, 2.9208, 1.9323, 1.9901999, 2.7487, 1.6608, 2.0893, 2.9208, 1.9336, 2.0307, 2.727, 1.9336, 2.0307, 2.727, 1.6608, 2.0893, 2.9208, 1.6640999, 2.1297, 2.8994, 1.9336, 2.0307, 2.727, 1.6640999, 2.1297, 2.8994, 1.9152999, 2.0475, 2.6884, 1.9152999, 2.0475, 2.6884, 1.6640999, 2.1297, 2.8994, 1.6495999, 2.1464999, 2.8592, 1.9152999, 2.0475, 2.6884, 1.6495999, 2.1464999, 2.8592, 1.8880999, 2.0307, 2.6554, 1.8880999, 2.0307, 2.6554, 1.6495999, 2.1464999, 2.8592, 1.6257, 2.1297, 2.8237, 1.8880999, 2.0307, 2.6554, 1.6257, 2.1297, 2.8237, 1.8679999, 1.9901999, 2.6474, 1.8679999, 1.9901999, 2.6474, 1.6257, 2.1297, 2.8237, 1.6064, 2.0893, 2.8137999, 1.6064, 2.0893, 2.8137999, 1.3302, 2.1883, 2.9543998, 1.6031, 2.0488, 2.8351998, 1.6031, 2.0488, 2.8351998, 1.3302, 2.1883, 2.9543998, 1.3248, 2.1478, 2.9754, 1.6031, 2.0488, 2.8351998, 1.3248, 2.1478, 2.9754, 1.6176, 2.032, 2.8753998, 1.6176, 2.032, 2.8753998, 1.3248, 2.1478, 2.9754, 1.3354, 2.131, 3.0168998, 1.6176, 2.032, 2.8753998, 1.3354, 2.131, 3.0168998, 1.6415, 2.0488, 2.9108999, 1.6415, 2.0488, 2.9108999, 1.3354, 2.131, 3.0168998, 1.3557999, 2.1478, 3.0544, 1.6415, 2.0488, 2.9108999, 1.3557999, 2.1478, 3.0544, 1.6608, 2.0893, 2.9208, 1.6608, 2.0893, 2.9208, 1.3557999, 2.1478, 3.0544, 1.374, 2.1883, 3.0661, 1.6608, 2.0893, 2.9208, 1.374, 2.1883, 3.0661, 1.6640999, 2.1297, 2.8994, 1.6640999, 2.1297, 2.8994, 1.374, 2.1883, 3.0661, 1.3794, 2.2288, 3.0451, 1.6640999, 2.1297, 2.8994, 1.3794, 2.2288, 3.0451, 1.6495999, 2.1464999, 2.8592, 1.6495999, 2.1464999, 2.8592, 1.3794, 2.2288, 3.0451, 1.3687999, 2.2454998, 3.0037, 1.6495999, 2.1464999, 2.8592, 1.3687999, 2.2454998, 3.0037, 1.6257, 2.1297, 2.8237, 1.6257, 2.1297, 2.8237, 1.3687999, 2.2454998, 3.0037, 1.3484, 2.2288, 2.9661999, 1.6257, 2.1297, 2.8237, 1.3484, 2.2288, 2.9661999, 1.6064, 2.0893, 2.8137999, 1.6064, 2.0893, 2.8137999, 1.3484, 2.2288, 2.9661999, 1.3302, 2.1883, 2.9543998, 1.3302, 2.1883, 2.9543998, 1.0417, 2.2872999, 3.0679998, 1.3248, 2.1478, 2.9754, 1.3248, 2.1478, 2.9754, 1.0417, 2.2872999, 3.0679998, 1.0343, 2.2468, 3.0884, 1.3248, 2.1478, 2.9754, 1.0343, 2.2468, 3.0884, 1.3354, 2.131, 3.0168998, 1.3354, 2.131, 3.0168998, 1.0343, 2.2468, 3.0884, 1.0409, 2.2301, 3.1306999, 1.3354, 2.131, 3.0168998, 1.0409, 2.2301, 3.1306999, 1.3557999, 2.1478, 3.0544, 1.3557999, 2.1478, 3.0544, 1.0409, 2.2301, 3.1306999, 1.0576999, 2.2468, 3.1699998, 1.3557999, 2.1478, 3.0544, 1.0576999, 2.2468, 3.1699998, 1.374, 2.1883, 3.0661, 1.374, 2.1883, 3.0661, 1.0576999, 2.2468, 3.1699998, 1.0747, 2.2872999, 3.1834, 1.374, 2.1883, 3.0661, 1.0747, 2.2872999, 3.1834, 1.3794, 2.2288, 3.0451, 1.3794, 2.2288, 3.0451, 1.0747, 2.2872999, 3.1834, 1.0820999, 2.3278, 3.1629999, 1.3794, 2.2288, 3.0451, 1.0820999, 2.3278, 3.1629999, 1.3687999, 2.2454998, 3.0037, 1.3687999, 2.2454998, 3.0037, 1.0820999, 2.3278, 3.1629999, 1.0755, 2.3446, 3.1208, 1.3687999, 2.2454998, 3.0037, 1.0755, 2.3446, 3.1208, 1.3484, 2.2288, 2.9661999, 1.3484, 2.2288, 2.9661999, 1.0755, 2.3446, 3.1208, 1.0587, 2.3278, 3.0814998, 1.3484, 2.2288, 2.9661999, 1.0587, 2.3278, 3.0814998, 1.3302, 2.1883, 2.9543998, 1.3302, 2.1883, 2.9543998, 1.0587, 2.3278, 3.0814998, 1.0417, 2.2872999, 3.0679998, 1.0417, 2.2872999, 3.0679998, 0.74369997, 2.3862998, 3.1536, 1.0343, 2.2468, 3.0884, 1.0343, 2.2468, 3.0884, 0.74369997, 2.3862998, 3.1536, 0.7344, 2.3458, 3.1732, 1.0343, 2.2468, 3.0884, 0.7344, 2.3458, 3.1732, 1.0409, 2.2301, 3.1306999, 1.0409, 2.2301, 3.1306999, 0.7344, 2.3458, 3.1732, 0.737, 2.3291, 3.2157998, 1.0409, 2.2301, 3.1306999, 0.737, 2.3291, 3.2157998, 1.0576999, 2.2468, 3.1699998, 1.0576999, 2.2468, 3.1699998, 0.737, 2.3291, 3.2157998, 0.74979997, 2.3458, 3.2566, 1.0576999, 2.2468, 3.1699998, 0.74979997, 2.3458, 3.2566, 1.0747, 2.2872999, 3.1834, 1.0747, 2.2872999, 3.1834, 0.74979997, 2.3458, 3.2566, 0.7655, 2.3862998, 3.2716, 1.0747, 2.2872999, 3.1834, 0.7655, 2.3862998, 3.2716, 1.0820999, 2.3278, 3.1629999, 1.0820999, 2.3278, 3.1629999, 0.7655, 2.3862998, 3.2716, 0.7748, 2.4268, 3.2519999, 1.0820999, 2.3278, 3.1629999, 0.7748, 2.4268, 3.2519999, 1.0755, 2.3446, 3.1208, 1.0755, 2.3446, 3.1208, 0.7748, 2.4268, 3.2519999, 0.7723, 2.4436, 3.2092998, 1.0755, 2.3446, 3.1208, 0.7723, 2.4436, 3.2092998, 1.0587, 2.3278, 3.0814998, 1.0587, 2.3278, 3.0814998, 0.7723, 2.4436, 3.2092998, 0.7594, 2.4268, 3.1685, 1.0587, 2.3278, 3.0814998, 0.7594, 2.4268, 3.1685, 1.0417, 2.2872999, 3.0679998, 1.0417, 2.2872999, 3.0679998, 0.7594, 2.4268, 3.1685, 0.74369997, 2.3862998, 3.1536, 0.74369997, 2.3862998, 3.1536, 0.4389, 2.4854, 3.2101998, 0.7344, 2.3458, 3.1732, 0.7344, 2.3458, 3.1732, 0.4389, 2.4854, 3.2101998, 0.4278, 2.4449, 3.2287998, 0.7344, 2.3458, 3.1732, 0.4278, 2.4449, 3.2287998, 0.737, 2.3291, 3.2157998, 0.737, 2.3291, 3.2157998, 0.4278, 2.4449, 3.2287998, 0.4262, 2.4280999, 3.2714999, 0.737, 2.3291, 3.2157998, 0.4262, 2.4280999, 3.2714999, 0.74979997, 2.3458, 3.2566, 0.74979997, 2.3458, 3.2566, 0.4262, 2.4280999, 3.2714999, 0.43519998, 2.4449, 3.3133, 0.74979997, 2.3458, 3.2566, 0.43519998, 2.4449, 3.3133, 0.7655, 2.3862998, 3.2716, 0.7655, 2.3862998, 3.2716, 0.43519998, 2.4449, 3.3133, 0.4493, 2.4854, 3.3298, 0.7655, 2.3862998, 3.2716, 0.4493, 2.4854, 3.3298, 0.7748, 2.4268, 3.2519999, 0.7748, 2.4268, 3.2519999, 0.4493, 2.4854, 3.3298, 0.4605, 2.5258, 3.3111, 0.7748, 2.4268, 3.2519999, 0.4605, 2.5258, 3.3111, 0.7723, 2.4436, 3.2092998, 0.7723, 2.4436, 3.2092998, 0.4605, 2.5258, 3.3111, 0.46199998, 2.5426, 3.2684, 0.7723, 2.4436, 3.2092998, 0.46199998, 2.5426, 3.2684, 0.7594, 2.4268, 3.1685, 0.7594, 2.4268, 3.1685, 0.46199998, 2.5426, 3.2684, 0.4531, 2.5258, 3.2266, 0.7594, 2.4268, 3.1685, 0.4531, 2.5258, 3.2266, 0.74369997, 2.3862998, 3.1536, 0.74369997, 2.3862998, 3.1536, 0.4531, 2.5258, 3.2266, 0.4389, 2.4854, 3.2101998, 0.4389, 2.4854, 3.2101998, 0.1301, 2.5844, 3.2375, 0.4278, 2.4449, 3.2287998, 0.4278, 2.4449, 3.2287998, 0.1301, 2.5844, 3.2375, 0.117199995, 2.5439, 3.2549, 0.4278, 2.4449, 3.2287998, 0.117199995, 2.5439, 3.2549, 0.4262, 2.4280999, 3.2714999, 0.4262, 2.4280999, 3.2714999, 0.117199995, 2.5439, 3.2549, 0.1116, 2.5270998, 3.2972999, 0.4262, 2.4280999, 3.2714999, 0.1116, 2.5270998, 3.2972999, 0.43519998, 2.4449, 3.3133, 0.43519998, 2.4449, 3.3133, 0.1116, 2.5270998, 3.2972999, 0.1165, 2.5439, 3.3398, 0.43519998, 2.4449, 3.3133, 0.1165, 2.5439, 3.3398, 0.4493, 2.4854, 3.3298, 0.4493, 2.4854, 3.3298, 0.1165, 2.5439, 3.3398, 0.129, 2.5844, 3.3574998, 0.4493, 2.4854, 3.3298, 0.129, 2.5844, 3.3574998, 0.4605, 2.5258, 3.3111, 0.4605, 2.5258, 3.3111, 0.129, 2.5844, 3.3574998, 0.1419, 2.6248999, 3.34, 0.4605, 2.5258, 3.3111, 0.1419, 2.6248999, 3.34, 0.46199998, 2.5426, 3.2684, 0.46199998, 2.5426, 3.2684, 0.1419, 2.6248999, 3.34, 0.1475, 2.6416, 3.2976, 0.46199998, 2.5426, 3.2684, 0.1475, 2.6416, 3.2976, 0.4531, 2.5258, 3.2266, 0.4531, 2.5258, 3.2266, 0.1475, 2.6416, 3.2976, 0.1426, 2.6248999, 3.2551, 0.4531, 2.5258, 3.2266, 0.1426, 2.6248999, 3.2551, 0.4389, 2.4854, 3.2101998, 0.4389, 2.4854, 3.2101998, 0.1426, 2.6248999, 3.2551, 0.1301, 2.5844, 3.2375, 0.1301, 2.5844, 3.2375, -0.17989999, 2.6834, 3.2351, 0.117199995, 2.5439, 3.2549, 0.117199995, 2.5439, 3.2549, -0.17989999, 2.6834, 3.2351, -0.1944, 2.6429, 3.2512, 0.117199995, 2.5439, 3.2549, -0.1944, 2.6429, 3.2512, 0.1116, 2.5270998, 3.2972999, 0.1116, 2.5270998, 3.2972999, -0.1944, 2.6429, 3.2512, -0.204, 2.6260998, 3.2928998, 0.1116, 2.5270998, 3.2972999, -0.204, 2.6260998, 3.2928998, 0.1165, 2.5439, 3.3398, 0.1165, 2.5439, 3.3398, -0.204, 2.6260998, 3.2928998, -0.2032, 2.6429, 3.3356, 0.1165, 2.5439, 3.3398, -0.2032, 2.6429, 3.3356, 0.129, 2.5844, 3.3574998, 0.129, 2.5844, 3.3574998, -0.2032, 2.6429, 3.3356, -0.1924, 2.6834, 3.3544, 0.129, 2.5844, 3.3574998, -0.1924, 2.6834, 3.3544, 0.1419, 2.6248999, 3.34, 0.1419, 2.6248999, 3.34, -0.1924, 2.6834, 3.3544, -0.17799999, 2.7238998, 3.3383, 0.1419, 2.6248999, 3.34, -0.17799999, 2.7238998, 3.3383, 0.1475, 2.6416, 3.2976, 0.1475, 2.6416, 3.2976, -0.17799999, 2.7238998, 3.3383, -0.1683, 2.7405999, 3.2965999, 0.1475, 2.6416, 3.2976, -0.1683, 2.7405999, 3.2965999, 0.1426, 2.6248999, 3.2551, 0.1426, 2.6248999, 3.2551, -0.1683, 2.7405999, 3.2965999, -0.1691, 2.7238998, 3.2538998, 0.1426, 2.6248999, 3.2551, -0.1691, 2.7238998, 3.2538998, 0.1301, 2.5844, 3.2375, 0.1301, 2.5844, 3.2375, -0.1691, 2.7238998, 3.2538998, -0.17989999, 2.6834, 3.2351, -0.17989999, 2.6834, 3.2351, -0.4883, 2.7824, 3.2031, -0.1944, 2.6429, 3.2512, -0.1944, 2.6429, 3.2512, -0.4883, 2.7824, 3.2031, -0.5042, 2.7419, 3.2178, -0.1944, 2.6429, 3.2512, -0.5042, 2.7419, 3.2178, -0.204, 2.6260998, 3.2928998, -0.204, 2.6260998, 3.2928998, -0.5042, 2.7419, 3.2178, -0.5178, 2.7252, 3.2582998, -0.204, 2.6260998, 3.2928998, -0.5178, 2.7252, 3.2582998, -0.2032, 2.6429, 3.3356, -0.2032, 2.6429, 3.3356, -0.5178, 2.7252, 3.2582998, -0.5211, 2.7419, 3.3009, -0.2032, 2.6429, 3.3356, -0.5211, 2.7419, 3.3009, -0.1924, 2.6834, 3.3544, -0.1924, 2.6834, 3.3544, -0.5211, 2.7419, 3.3009, -0.5122, 2.7824, 3.3207, -0.1924, 2.6834, 3.3544, -0.5122, 2.7824, 3.3207, -0.17799999, 2.7238998, 3.3383, -0.17799999, 2.7238998, 3.3383, -0.5122, 2.7824, 3.3207, -0.4962, 2.8228998, 3.306, -0.17799999, 2.7238998, 3.3383, -0.4962, 2.8228998, 3.306, -0.1683, 2.7405999, 3.2965999, -0.1683, 2.7405999, 3.2965999, -0.4962, 2.8228998, 3.306, -0.48259997, 2.8397, 3.2654, -0.1683, 2.7405999, 3.2965999, -0.48259997, 2.8397, 3.2654, -0.1691, 2.7238998, 3.2538998, -0.1691, 2.7238998, 3.2538998, -0.48259997, 2.8397, 3.2654, -0.47939998, 2.8228998, 3.2228, -0.1691, 2.7238998, 3.2538998, -0.47939998, 2.8228998, 3.2228, -0.17989999, 2.6834, 3.2351, -0.17989999, 2.6834, 3.2351, -0.47939998, 2.8228998, 3.2228, -0.4883, 2.7824, 3.2031, -0.4883, 2.7824, 3.2031, -0.79219997, 2.8813999, 3.1417, -0.5042, 2.7419, 3.2178, -0.5042, 2.7419, 3.2178, -0.79219997, 2.8813999, 3.1417, -0.8095, 2.8409998, 3.1548, -0.5042, 2.7419, 3.2178, -0.8095, 2.8409998, 3.1548, -0.5178, 2.7252, 3.2582998, -0.5178, 2.7252, 3.2582998, -0.8095, 2.8409998, 3.1548, -0.8269, 2.8242, 3.1938999, -0.5178, 2.7252, 3.2582998, -0.8269, 2.8242, 3.1938999, -0.5211, 2.7419, 3.3009, -0.5211, 2.7419, 3.3009, -0.8269, 2.8242, 3.1938999, -0.83419997, 2.8409998, 3.2359998, -0.5211, 2.7419, 3.3009, -0.83419997, 2.8409998, 3.2359998, -0.5122, 2.7824, 3.3207, -0.5122, 2.7824, 3.3207, -0.83419997, 2.8409998, 3.2359998, -0.8272, 2.8813999, 3.2565, -0.5122, 2.7824, 3.3207, -0.8272, 2.8813999, 3.2565, -0.4962, 2.8228998, 3.306, -0.4962, 2.8228998, 3.306, -0.8272, 2.8813999, 3.2565, -0.8099, 2.9219, 3.2433999, -0.4962, 2.8228998, 3.306, -0.8099, 2.9219, 3.2433999, -0.48259997, 2.8397, 3.2654, -0.48259997, 2.8397, 3.2654, -0.8099, 2.9219, 3.2433999, -0.79249996, 2.9387, 3.2043998, -0.48259997, 2.8397, 3.2654, -0.79249996, 2.9387, 3.2043998, -0.47939998, 2.8228998, 3.2228, -0.47939998, 2.8228998, 3.2228, -0.79249996, 2.9387, 3.2043998, -0.7852, 2.9219, 3.1622, -0.47939998, 2.8228998, 3.2228, -0.7852, 2.9219, 3.1622, -0.4883, 2.7824, 3.2031, -0.4883, 2.7824, 3.2031, -0.7852, 2.9219, 3.1622, -0.79219997, 2.8813999, 3.1417, -0.79219997, 2.8813999, 3.1417, -1.0888, 2.9805, 3.0516, -0.8095, 2.8409998, 3.1548, -0.8095, 2.8409998, 3.1548, -1.0888, 2.9805, 3.0516, -1.1072999, 2.9399998, 3.063, -0.8095, 2.8409998, 3.1548, -1.1072999, 2.9399998, 3.063, -0.8269, 2.8242, 3.1938999, -0.8269, 2.8242, 3.1938999, -1.1072999, 2.9399998, 3.063, -1.1283, 2.9232, 3.1002, -0.8269, 2.8242, 3.1938999, -1.1283, 2.9232, 3.1002, -0.83419997, 2.8409998, 3.2359998, -0.83419997, 2.8409998, 3.2359998, -1.1283, 2.9232, 3.1002, -1.1396999, 2.9399998, 3.1415, -0.83419997, 2.8409998, 3.2359998, -1.1396999, 2.9399998, 3.1415, -0.8272, 2.8813999, 3.2565, -0.8272, 2.8813999, 3.2565, -1.1396999, 2.9399998, 3.1415, -1.1345999, 2.9805, 3.1625998, -0.8272, 2.8813999, 3.2565, -1.1345999, 2.9805, 3.1625998, -0.8099, 2.9219, 3.2433999, -0.8099, 2.9219, 3.2433999, -1.1345999, 2.9805, 3.1625998, -1.1162, 3.021, 3.1511998, -0.8099, 2.9219, 3.2433999, -1.1162, 3.021, 3.1511998, -0.79249996, 2.9387, 3.2043998, -0.79249996, 2.9387, 3.2043998, -1.1162, 3.021, 3.1511998, -1.0950999, 3.0377, 3.1139, -0.79249996, 2.9387, 3.2043998, -1.0950999, 3.0377, 3.1139, -0.7852, 2.9219, 3.1622, -0.7852, 2.9219, 3.1622, -1.0950999, 3.0377, 3.1139, -1.0838, 3.021, 3.0727, -0.7852, 2.9219, 3.1622, -1.0838, 3.021, 3.0727, -0.79219997, 2.8813999, 3.1417, -0.79219997, 2.8813999, 3.1417, -1.0838, 3.021, 3.0727, -1.0888, 2.9805, 3.0516, -1.0888, 2.9805, 3.0516, -1.3755, 3.0795, 2.9336, -1.1072999, 2.9399998, 3.063, -1.1072999, 2.9399998, 3.063, -1.3755, 3.0795, 2.9336, -1.395, 3.039, 2.9431999, -1.1072999, 2.9399998, 3.063, -1.395, 3.039, 2.9431999, -1.1283, 2.9232, 3.1002, -1.1283, 2.9232, 3.1002, -1.395, 3.039, 2.9431999, -1.4195, 3.0221999, 2.9782, -1.1283, 2.9232, 3.1002, -1.4195, 3.0221999, 2.9782, -1.1396999, 2.9399998, 3.1415, -1.1396999, 2.9399998, 3.1415, -1.4195, 3.0221999, 2.9782, -1.4347, 3.039, 3.0182, -1.1396999, 2.9399998, 3.1415, -1.4347, 3.039, 3.0182, -1.1345999, 2.9805, 3.1625998, -1.1345999, 2.9805, 3.1625998, -1.4347, 3.039, 3.0182, -1.4317, 3.0795, 3.0396, -1.1345999, 2.9805, 3.1625998, -1.4317, 3.0795, 3.0396, -1.1162, 3.021, 3.1511998, -1.1162, 3.021, 3.1511998, -1.4317, 3.0795, 3.0396, -1.4122, 3.12, 3.0300999, -1.1162, 3.021, 3.1511998, -1.4122, 3.12, 3.0300999, -1.0950999, 3.0377, 3.1139, -1.0950999, 3.0377, 3.1139, -1.4122, 3.12, 3.0300999, -1.3877, 3.1367, 2.995, -1.0950999, 3.0377, 3.1139, -1.3877, 3.1367, 2.995, -1.0838, 3.021, 3.0727, -1.0838, 3.021, 3.0727, -1.3877, 3.1367, 2.995, -1.3725, 3.12, 2.9550998, -1.0838, 3.021, 3.0727, -1.3725, 3.12, 2.9550998, -1.0888, 2.9805, 3.0516, -1.0888, 2.9805, 3.0516, -1.3725, 3.12, 2.9550998, -1.3755, 3.0795, 2.9336, -1.3755, 3.0795, 2.9336, -1.6495999, 3.1785, 2.7886999, -1.395, 3.039, 2.9431999, -1.395, 3.039, 2.9431999, -1.6495999, 3.1785, 2.7886999, -1.6699, 3.138, 2.7963998, -1.395, 3.039, 2.9431999, -1.6699, 3.138, 2.7963998, -1.4195, 3.0221999, 2.9782, -1.4195, 3.0221999, 2.9782, -1.6699, 3.138, 2.7963998, -1.6976, 3.1213, 2.8288999, -1.4195, 3.0221999, 2.9782, -1.6976, 3.1213, 2.8288999, -1.4347, 3.039, 3.0182, -1.4347, 3.039, 3.0182, -1.6976, 3.1213, 2.8288999, -1.7166, 3.138, 2.8672, -1.4347, 3.039, 3.0182, -1.7166, 3.138, 2.8672, -1.4317, 3.0795, 3.0396, -1.4317, 3.0795, 3.0396, -1.7166, 3.138, 2.8672, -1.7156999, 3.1785, 2.8889, -1.4317, 3.0795, 3.0396, -1.7156999, 3.1785, 2.8889, -1.4122, 3.12, 3.0300999, -1.4122, 3.12, 3.0300999, -1.7156999, 3.1785, 2.8889, -1.6954, 3.2189999, 2.8811998, -1.4122, 3.12, 3.0300999, -1.6954, 3.2189999, 2.8811998, -1.3877, 3.1367, 2.995, -1.3877, 3.1367, 2.995, -1.6954, 3.2189999, 2.8811998, -1.6675999, 3.2358, 2.8487, -1.3877, 3.1367, 2.995, -1.6675999, 3.2358, 2.8487, -1.3725, 3.12, 2.9550998, -1.3725, 3.12, 2.9550998, -1.6675999, 3.2358, 2.8487, -1.6487, 3.2189999, 2.8104, -1.3725, 3.12, 2.9550998, -1.6487, 3.2189999, 2.8104, -1.3755, 3.0795, 2.9336, -1.3755, 3.0795, 2.9336, -1.6487, 3.2189999, 2.8104, -1.6495999, 3.1785, 2.7886999, -1.6495999, 3.1785, 2.7886999, -1.9086, 3.2775, 2.6183, -1.6699, 3.138, 2.7963998, -1.6699, 3.138, 2.7963998, -1.9086, 3.2775, 2.6183, -1.9295, 3.2371, 2.6239998, -1.6699, 3.138, 2.7963998, -1.9295, 3.2371, 2.6239998, -1.6976, 3.1213, 2.8288999, -1.6976, 3.1213, 2.8288999, -1.9295, 3.2371, 2.6239998, -1.9602, 3.2203, 2.6536999, -1.6976, 3.1213, 2.8288999, -1.9602, 3.2203, 2.6536999, -1.7166, 3.138, 2.8672, -1.7166, 3.138, 2.8672, -1.9602, 3.2203, 2.6536999, -1.9828, 3.2371, 2.6899998, -1.7166, 3.138, 2.8672, -1.9828, 3.2371, 2.6899998, -1.7156999, 3.1785, 2.8889, -1.7156999, 3.1785, 2.8889, -1.9828, 3.2371, 2.6899998, -1.9839, 3.2775, 2.7117, -1.7156999, 3.1785, 2.8889, -1.9839, 3.2775, 2.7117, -1.6954, 3.2189999, 2.8811998, -1.6954, 3.2189999, 2.8811998, -1.9839, 3.2775, 2.7117, -1.9629999, 3.3179998, 2.7059999, -1.6954, 3.2189999, 2.8811998, -1.9629999, 3.3179998, 2.7059999, -1.6675999, 3.2358, 2.8487, -1.6675999, 3.2358, 2.8487, -1.9629999, 3.3179998, 2.7059999, -1.9323, 3.3348, 2.6763, -1.6675999, 3.2358, 2.8487, -1.9323, 3.3348, 2.6763, -1.6487, 3.2189999, 2.8104, -1.6487, 3.2189999, 2.8104, -1.9323, 3.3348, 2.6763, -1.9096999, 3.3179998, 2.6399, -1.6487, 3.2189999, 2.8104, -1.9096999, 3.3179998, 2.6399, -1.6495999, 3.1785, 2.7886999, -1.6495999, 3.1785, 2.7886999, -1.9096999, 3.3179998, 2.6399, -1.9086, 3.2775, 2.6183, -1.9086, 3.2775, 2.6183, -2.1501, 3.3766, 2.4239, -1.9295, 3.2371, 2.6239998, -1.9295, 3.2371, 2.6239998, -2.1501, 3.3766, 2.4239, -2.1713998, 3.3360999, 2.4276, -1.9295, 3.2371, 2.6239998, -2.1713998, 3.3360999, 2.4276, -1.9602, 3.2203, 2.6536999, -1.9602, 3.2203, 2.6536999, -2.1713998, 3.3360999, 2.4276, -2.2049, 3.3193, 2.4542, -1.9602, 3.2203, 2.6536999, -2.2049, 3.3193, 2.4542, -1.9828, 3.2371, 2.6899998, -1.9828, 3.2371, 2.6899998, -2.2049, 3.3193, 2.4542, -2.2308, 3.3360999, 2.4882, -1.9828, 3.2371, 2.6899998, -2.2308, 3.3360999, 2.4882, -1.9839, 3.2775, 2.7117, -1.9839, 3.2775, 2.7117, -2.2308, 3.3360999, 2.4882, -2.234, 3.3766, 2.5096998, -1.9839, 3.2775, 2.7117, -2.234, 3.3766, 2.5096998, -1.9629999, 3.3179998, 2.7059999, -1.9629999, 3.3179998, 2.7059999, -2.234, 3.3766, 2.5096998, -2.2126, 3.4169998, 2.506, -1.9629999, 3.3179998, 2.7059999, -2.2126, 3.4169998, 2.506, -1.9323, 3.3348, 2.6763, -1.9323, 3.3348, 2.6763, -2.2126, 3.4169998, 2.506, -2.1792, 3.4338, 2.4793, -1.9323, 3.3348, 2.6763, -2.1792, 3.4338, 2.4793, -1.9096999, 3.3179998, 2.6399, -1.9096999, 3.3179998, 2.6399, -2.1792, 3.4338, 2.4793, -2.1533, 3.4169998, 2.4452999, -1.9096999, 3.3179998, 2.6399, -2.1533, 3.4169998, 2.4452999, -1.9086, 3.2775, 2.6183, -1.9086, 3.2775, 2.6183, -2.1533, 3.4169998, 2.4452999, -2.1501, 3.3766, 2.4239, -2.1501, 3.3766, 2.4239, -2.3718998, 3.4756, 2.2073, -2.1713998, 3.3360999, 2.4276, -2.1713998, 3.3360999, 2.4276, -2.3718998, 3.4756, 2.2073, -2.3934999, 3.4350998, 2.2089, -2.1713998, 3.3360999, 2.4276, -2.3934999, 3.4350998, 2.2089, -2.2049, 3.3193, 2.4542, -2.2049, 3.3193, 2.4542, -2.3934999, 3.4350998, 2.2089, -2.4292998, 3.4183, 2.2323, -2.2049, 3.3193, 2.4542, -2.4292998, 3.4183, 2.2323, -2.2308, 3.3360999, 2.4882, -2.2308, 3.3360999, 2.4882, -2.4292998, 3.4183, 2.2323, -2.4584, 3.4350998, 2.2635999, -2.2308, 3.3360999, 2.4882, -2.4584, 3.4350998, 2.2635999, -2.234, 3.3766, 2.5096998, -2.234, 3.3766, 2.5096998, -2.4584, 3.4350998, 2.2635999, -2.4636, 3.4756, 2.2847, -2.234, 3.3766, 2.5096998, -2.4636, 3.4756, 2.2847, -2.2126, 3.4169998, 2.506, -2.2126, 3.4169998, 2.506, -2.4636, 3.4756, 2.2847, -2.442, 3.5161, 2.283, -2.2126, 3.4169998, 2.506, -2.442, 3.5161, 2.283, -2.1792, 3.4338, 2.4793, -2.1792, 3.4338, 2.4793, -2.442, 3.5161, 2.283, -2.4062, 3.5328, 2.2597, -2.1792, 3.4338, 2.4793, -2.4062, 3.5328, 2.2597, -2.1533, 3.4169998, 2.4452999, -2.1533, 3.4169998, 2.4452999, -2.4062, 3.5328, 2.2597, -2.3771, 3.5161, 2.2282999, -2.1533, 3.4169998, 2.4452999, -2.3771, 3.5161, 2.2282999, -2.1501, 3.3766, 2.4239, -2.1501, 3.3766, 2.4239, -2.3771, 3.5161, 2.2282999, -2.3718998, 3.4756, 2.2073, -2.3718998, 3.4756, 2.2073, -2.572, 3.5746, 1.9705, -2.3934999, 3.4350998, 2.2089, -2.3934999, 3.4350998, 2.2089, -2.572, 3.5746, 1.9705, -2.5937, 3.5340998, 1.9700999, -2.3934999, 3.4350998, 2.2089, -2.5937, 3.5340998, 1.9700999, -2.4292998, 3.4183, 2.2323, -2.4292998, 3.4183, 2.2323, -2.5937, 3.5340998, 1.9700999, -2.6316, 3.5174, 1.9899, -2.4292998, 3.4183, 2.2323, -2.6316, 3.5174, 1.9899, -2.4584, 3.4350998, 2.2635999, -2.4584, 3.4350998, 2.2635999, -2.6316, 3.5174, 1.9899, -2.6634998, 3.5340998, 2.0183, -2.4584, 3.4350998, 2.2635999, -2.6634998, 3.5340998, 2.0183, -2.4636, 3.4756, 2.2847, -2.4636, 3.4756, 2.2847, -2.6634998, 3.5340998, 2.0183, -2.6706998, 3.5746, 2.0388, -2.4636, 3.4756, 2.2847, -2.6706998, 3.5746, 2.0388, -2.442, 3.5161, 2.283, -2.442, 3.5161, 2.283, -2.6706998, 3.5746, 2.0388, -2.649, 3.6151, 2.0392, -2.442, 3.5161, 2.283, -2.649, 3.6151, 2.0392, -2.4062, 3.5328, 2.2597, -2.4062, 3.5328, 2.2597, -2.649, 3.6151, 2.0392, -2.6111, 3.6318998, 2.0194, -2.4062, 3.5328, 2.2597, -2.6111, 3.6318998, 2.0194, -2.3771, 3.5161, 2.2282999, -2.3771, 3.5161, 2.2282999, -2.6111, 3.6318998, 2.0194, -2.5792, 3.6151, 1.9908999, -2.3771, 3.5161, 2.2282999, -2.5792, 3.6151, 1.9908999, -2.3718998, 3.4756, 2.2073, -2.3718998, 3.4756, 2.2073, -2.5792, 3.6151, 1.9908999, -2.572, 3.5746, 1.9705, -2.572, 3.5746, 1.9705, -2.7486, 3.6736, 1.7156999, -2.5937, 3.5340998, 1.9700999, -2.5937, 3.5340998, 1.9700999, -2.7486, 3.6736, 1.7156999, -2.7700999, 3.6332, 1.7131, -2.5937, 3.5340998, 1.9700999, -2.7700999, 3.6332, 1.7131, -2.6316, 3.5174, 1.9899, -2.6316, 3.5174, 1.9899, -2.7700999, 3.6332, 1.7131, -2.8097, 3.6164, 1.7292, -2.6316, 3.5174, 1.9899, -2.8097, 3.6164, 1.7292, -2.6634998, 3.5340998, 2.0183, -2.6634998, 3.5340998, 2.0183, -2.8097, 3.6164, 1.7292, -2.8442, 3.6332, 1.7544999, -2.6634998, 3.5340998, 2.0183, -2.8442, 3.6332, 1.7544999, -2.6706998, 3.5746, 2.0388, -2.6706998, 3.5746, 2.0388, -2.8442, 3.6332, 1.7544999, -2.8532999, 3.6736, 1.7742, -2.6706998, 3.5746, 2.0388, -2.8532999, 3.6736, 1.7742, -2.649, 3.6151, 2.0392, -2.649, 3.6151, 2.0392, -2.8532999, 3.6736, 1.7742, -2.8318, 3.7141, 1.7766999, -2.649, 3.6151, 2.0392, -2.8318, 3.7141, 1.7766999, -2.6111, 3.6318998, 2.0194, -2.6111, 3.6318998, 2.0194, -2.8318, 3.7141, 1.7766999, -2.7921999, 3.7308998, 1.7606, -2.6111, 3.6318998, 2.0194, -2.7921999, 3.7308998, 1.7606, -2.5792, 3.6151, 1.9908999, -2.5792, 3.6151, 1.9908999, -2.7921999, 3.7308998, 1.7606, -2.7577, 3.7141, 1.7353, -2.5792, 3.6151, 1.9908999, -2.7577, 3.7141, 1.7353, -2.572, 3.5746, 1.9705, -2.572, 3.5746, 1.9705, -2.7577, 3.7141, 1.7353, -2.7486, 3.6736, 1.7156999, -2.7486, 3.6736, 1.7156999, -2.8999, 3.7726998, 1.4451, -2.7700999, 3.6332, 1.7131, -2.7700999, 3.6332, 1.7131, -2.8999, 3.7726998, 1.4451, -2.9211, 3.7322, 1.4405999, -2.7700999, 3.6332, 1.7131, -2.9211, 3.7322, 1.4405999, -2.8097, 3.6164, 1.7292, -2.8097, 3.6164, 1.7292, -2.9211, 3.7322, 1.4405999, -2.9621, 3.7154, 1.4527999, -2.8097, 3.6164, 1.7292, -2.9621, 3.7154, 1.4527999, -2.8442, 3.6332, 1.7544999, -2.8442, 3.6332, 1.7544999, -2.9621, 3.7154, 1.4527999, -2.9988, 3.7322, 1.4747, -2.8442, 3.6332, 1.7544999, -2.9988, 3.7322, 1.4747, -2.8532999, 3.6736, 1.7742, -2.8532999, 3.6736, 1.7742, -2.9988, 3.7322, 1.4747, -3.0098, 3.7726998, 1.4933, -2.8532999, 3.6736, 1.7742, -3.0098, 3.7726998, 1.4933, -2.8318, 3.7141, 1.7766999, -2.8318, 3.7141, 1.7766999, -3.0098, 3.7726998, 1.4933, -2.9886, 3.8130999, 1.4979, -2.8318, 3.7141, 1.7766999, -2.9886, 3.8130999, 1.4979, -2.7921999, 3.7308998, 1.7606, -2.7921999, 3.7308998, 1.7606, -2.9886, 3.8130999, 1.4979, -2.9477, 3.8298998, 1.4857, -2.7921999, 3.7308998, 1.7606, -2.9477, 3.8298998, 1.4857, -2.7577, 3.7141, 1.7353, -2.7577, 3.7141, 1.7353, -2.9477, 3.8298998, 1.4857, -2.9108999, 3.8130999, 1.4638, -2.7577, 3.7141, 1.7353, -2.9108999, 3.8130999, 1.4638, -2.7486, 3.6736, 1.7156999, -2.7486, 3.6736, 1.7156999, -2.9108999, 3.8130999, 1.4638, -2.8999, 3.7726998, 1.4451, -2.8999, 3.7726998, 1.4451, -3.0247998, 3.8716998, 1.1613, -2.9211, 3.7322, 1.4405999, -2.9211, 3.7322, 1.4405999, -3.0247998, 3.8716998, 1.1613, -3.0454, 3.8312, 1.1547999, -2.9211, 3.7322, 1.4405999, -3.0454, 3.8312, 1.1547999, -2.9621, 3.7154, 1.4527999, -2.9621, 3.7154, 1.4527999, -3.0454, 3.8312, 1.1547999, -3.0874, 3.8144, 1.163, -2.9621, 3.7154, 1.4527999, -3.0874, 3.8144, 1.163, -2.9988, 3.7322, 1.4747, -2.9988, 3.7322, 1.4747, -3.0874, 3.8144, 1.163, -3.1260998, 3.8312, 1.1812999, -2.9988, 3.7322, 1.4747, -3.1260998, 3.8312, 1.1812999, -3.0098, 3.7726998, 1.4933, -3.0098, 3.7726998, 1.4933, -3.1260998, 3.8312, 1.1812999, -3.1388, 3.8716998, 1.1988, -3.0098, 3.7726998, 1.4933, -3.1388, 3.8716998, 1.1988, -2.9886, 3.8130999, 1.4979, -2.9886, 3.8130999, 1.4979, -3.1388, 3.8716998, 1.1988, -3.1181, 3.9122, 1.2054, -2.9886, 3.8130999, 1.4979, -3.1181, 3.9122, 1.2054, -2.9477, 3.8298998, 1.4857, -2.9477, 3.8298998, 1.4857, -3.1181, 3.9122, 1.2054, -3.0762, 3.9289, 1.1970999, -2.9477, 3.8298998, 1.4857, -3.0762, 3.9289, 1.1970999, -2.9108999, 3.8130999, 1.4638, -2.9108999, 3.8130999, 1.4638, -3.0762, 3.9289, 1.1970999, -3.0375, 3.9122, 1.1789, -2.9108999, 3.8130999, 1.4638, -3.0375, 3.9122, 1.1789, -2.8999, 3.7726998, 1.4451, -2.8999, 3.7726998, 1.4451, -3.0375, 3.9122, 1.1789, -3.0247998, 3.8716998, 1.1613, -3.0247998, 3.8716998, 1.1613, -3.1218998, 3.9706998, 0.86689997, -3.0454, 3.8312, 1.1547999, -3.0454, 3.8312, 1.1547999, -3.1218998, 3.9706998, 0.86689997, -3.1418998, 3.9301999, 0.8584, -3.0454, 3.8312, 1.1547999, -3.1418998, 3.9301999, 0.8584, -3.0874, 3.8144, 1.163, -3.0874, 3.8144, 1.163, -3.1418998, 3.9301999, 0.8584, -3.1843998, 3.9134998, 0.86259997, -3.0874, 3.8144, 1.163, -3.1843998, 3.9134998, 0.86259997, -3.1260998, 3.8312, 1.1812999, -3.1260998, 3.8312, 1.1812999, -3.1843998, 3.9134998, 0.86259997, -3.2245998, 3.9301999, 0.8771, -3.1260998, 3.8312, 1.1812999, -3.2245998, 3.9301999, 0.8771, -3.1388, 3.8716998, 1.1988, -3.1388, 3.8716998, 1.1988, -3.2245998, 3.9301999, 0.8771, -3.2389998, 3.9706998, 0.89339995, -3.1388, 3.8716998, 1.1988, -3.2389998, 3.9706998, 0.89339995, -3.1181, 3.9122, 1.2054, -3.1181, 3.9122, 1.2054, -3.2389998, 3.9706998, 0.89339995, -3.2189999, 4.0112, 0.9019, -3.1181, 3.9122, 1.2054, -3.2189999, 4.0112, 0.9019, -3.0762, 3.9289, 1.1970999, -3.0762, 3.9289, 1.1970999, -3.2189999, 4.0112, 0.9019, -3.1764998, 4.028, 0.89769995, -3.0762, 3.9289, 1.1970999, -3.1764998, 4.028, 0.89769995, -3.0375, 3.9122, 1.1789, -3.0375, 3.9122, 1.1789, -3.1764998, 4.028, 0.89769995, -3.1362998, 4.0112, 0.8832, -3.0375, 3.9122, 1.1789, -3.1362998, 4.0112, 0.8832, -3.0247998, 3.8716998, 1.1613, -3.0247998, 3.8716998, 1.1613, -3.1362998, 4.0112, 0.8832, -3.1218998, 3.9706998, 0.86689997, -3.1218998, 3.9706998, 0.86689997, -3.1905, 4.0697, 0.5646, -3.1418998, 3.9301999, 0.8584, -3.1418998, 3.9301999, 0.8584, -3.1905, 4.0697, 0.5646, -3.2094998, 4.0292, 0.5542, -3.1418998, 3.9301999, 0.8584, -3.2094998, 4.0292, 0.5542, -3.1843998, 3.9134998, 0.86259997, -3.1843998, 3.9134998, 0.86259997, -3.2094998, 4.0292, 0.5542, -3.2523, 4.0125, 0.5543, -3.1843998, 3.9134998, 0.86259997, -3.2523, 4.0125, 0.5543, -3.2245998, 3.9301999, 0.8771, -3.2245998, 3.9301999, 0.8771, -3.2523, 4.0125, 0.5543, -3.2937, 4.0292, 0.5649, -3.2245998, 3.9301999, 0.8771, -3.2937, 4.0292, 0.5649, -3.2389998, 3.9706998, 0.89339995, -3.2389998, 3.9706998, 0.89339995, -3.2937, 4.0292, 0.5649, -3.3095, 4.0697, 0.5797, -3.2389998, 3.9706998, 0.89339995, -3.3095, 4.0697, 0.5797, -3.2189999, 4.0112, 0.9019, -3.2189999, 4.0112, 0.9019, -3.3095, 4.0697, 0.5797, -3.2905, 4.1102, 0.5901, -3.2189999, 4.0112, 0.9019, -3.2905, 4.1102, 0.5901, -3.1764998, 4.028, 0.89769995, -3.1764998, 4.028, 0.89769995, -3.2905, 4.1102, 0.5901, -3.2477999, 4.127, 0.59, -3.1764998, 4.028, 0.89769995, -3.2477999, 4.127, 0.59, -3.1362998, 4.0112, 0.8832, -3.1362998, 4.0112, 0.8832, -3.2477999, 4.127, 0.59, -3.2063, 4.1102, 0.5794, -3.1362998, 4.0112, 0.8832, -3.2063, 4.1102, 0.5794, -3.1218998, 3.9706998, 0.86689997, -3.1218998, 3.9706998, 0.86689997, -3.2063, 4.1102, 0.5794, -3.1905, 4.0697, 0.5646, -3.1905, 4.0697, 0.5646, -3.2299, 4.1686997, 0.2571, -3.2094998, 4.0292, 0.5542, -3.2094998, 4.0292, 0.5542, -3.2299, 4.1686997, 0.2571, -3.2477999, 4.1282997, 0.24489999, -3.2094998, 4.0292, 0.5542, -3.2477999, 4.1282997, 0.24489999, -3.2523, 4.0125, 0.5543, -3.2523, 4.0125, 0.5543, -3.2477999, 4.1282997, 0.24489999, -3.2904, 4.1115, 0.241, -3.2523, 4.0125, 0.5543, -3.2904, 4.1115, 0.241, -3.2937, 4.0292, 0.5649, -3.2937, 4.0292, 0.5649, -3.2904, 4.1115, 0.241, -3.3325999, 4.1282997, 0.24749999, -3.2937, 4.0292, 0.5649, -3.3325999, 4.1282997, 0.24749999, -3.3095, 4.0697, 0.5797, -3.3095, 4.0697, 0.5797, -3.3325999, 4.1282997, 0.24749999, -3.3497999, 4.1686997, 0.2608, -3.3095, 4.0697, 0.5797, -3.3497999, 4.1686997, 0.2608, -3.2905, 4.1102, 0.5901, -3.2905, 4.1102, 0.5901, -3.3497999, 4.1686997, 0.2608, -3.3318, 4.2092, 0.2729, -3.2905, 4.1102, 0.5901, -3.3318, 4.2092, 0.2729, -3.2477999, 4.127, 0.59, -3.2477999, 4.127, 0.59, -3.3318, 4.2092, 0.2729, -3.2893, 4.226, 0.2769, -3.2477999, 4.127, 0.59, -3.2893, 4.226, 0.2769, -3.2063, 4.1102, 0.5794, -3.2063, 4.1102, 0.5794, -3.2893, 4.226, 0.2769, -3.247, 4.2092, 0.2703, -3.2063, 4.1102, 0.5794, -3.247, 4.2092, 0.2703, -3.1905, 4.0697, 0.5646, -3.1905, 4.0697, 0.5646, -3.247, 4.2092, 0.2703, -3.2299, 4.1686997, 0.2571, -3.2299, 4.1686997, 0.2571, -3.2396, 4.2678, -0.0528, -3.2477999, 4.1282997, 0.24489999, -3.2477999, 4.1282997, 0.24489999, -3.2396, 4.2678, -0.0528, -3.2563999, 4.2272997, -0.066599995, -3.2477999, 4.1282997, 0.24489999, -3.2563999, 4.2272997, -0.066599995, -3.2904, 4.1115, 0.241, -3.2904, 4.1115, 0.241, -3.2563999, 4.2272997, -0.066599995, -3.2983, 4.2105, -0.074599996, -3.2904, 4.1115, 0.241, -3.2983, 4.2105, -0.074599996, -3.3325999, 4.1282997, 0.24749999, -3.3325999, 4.1282997, 0.24749999, -3.2983, 4.2105, -0.074599996, -3.3409998, 4.2272997, -0.0721, -3.3325999, 4.1282997, 0.24749999, -3.3409998, 4.2272997, -0.0721, -3.3497999, 4.1686997, 0.2608, -3.3497999, 4.1686997, 0.2608, -3.3409998, 4.2272997, -0.0721, -3.3594, 4.2678, -0.060599998, -3.3497999, 4.1686997, 0.2608, -3.3594, 4.2678, -0.060599998, -3.3318, 4.2092, 0.2729, -3.3318, 4.2092, 0.2729, -3.3594, 4.2678, -0.060599998, -3.3427, 4.3083, -0.0468, -3.3318, 4.2092, 0.2729, -3.3427, 4.3083, -0.0468, -3.2893, 4.226, 0.2769, -3.2893, 4.226, 0.2769, -3.3427, 4.3083, -0.0468, -3.3007, 4.325, -0.038799997, -3.2893, 4.226, 0.2769, -3.3007, 4.325, -0.038799997, -3.247, 4.2092, 0.2703, -3.247, 4.2092, 0.2703, -3.3007, 4.325, -0.038799997, -3.258, 4.3083, -0.0413, -3.247, 4.2092, 0.2703, -3.258, 4.3083, -0.0413, -3.2299, 4.1686997, 0.2571, -3.2299, 4.1686997, 0.2571, -3.258, 4.3083, -0.0413, -3.2396, 4.2678, -0.0528, -3.2396, 4.2678, -0.0528, -3.2198, 4.3668, -0.3622, -3.2563999, 4.2272997, -0.066599995, -3.2563999, 4.2272997, -0.066599995, -3.2198, 4.3668, -0.3622, -3.2351, 4.3262997, -0.3775, -3.2563999, 4.2272997, -0.066599995, -3.2351, 4.3262997, -0.3775, -3.2983, 4.2105, -0.074599996, -3.2983, 4.2105, -0.074599996, -3.2351, 4.3262997, -0.3775, -3.2761, 4.3094997, -0.3895, -3.2983, 4.2105, -0.074599996, -3.2761, 4.3094997, -0.3895, -3.3409998, 4.2272997, -0.0721, -3.3409998, 4.2272997, -0.0721, -3.2761, 4.3094997, -0.3895, -3.3188, 4.3262997, -0.3911, -3.3409998, 4.2272997, -0.0721, -3.3188, 4.3262997, -0.3911, -3.3594, 4.2678, -0.060599998, -3.3594, 4.2678, -0.060599998, -3.3188, 4.3262997, -0.3911, -3.3381999, 4.3668, -0.3814, -3.3594, 4.2678, -0.060599998, -3.3381999, 4.3668, -0.3814, -3.3427, 4.3083, -0.0468, -3.3427, 4.3083, -0.0468, -3.3381999, 4.3668, -0.3814, -3.3228998, 4.4073, -0.366, -3.3427, 4.3083, -0.0468, -3.3228998, 4.4073, -0.366, -3.3007, 4.325, -0.038799997, -3.3007, 4.325, -0.038799997, -3.3228998, 4.4073, -0.366, -3.2819, 4.424, -0.3541, -3.3007, 4.325, -0.038799997, -3.2819, 4.424, -0.3541, -3.258, 4.3083, -0.0413, -3.258, 4.3083, -0.0413, -3.2819, 4.424, -0.3541, -3.2391, 4.4073, -0.3525, -3.258, 4.3083, -0.0413, -3.2391, 4.4073, -0.3525, -3.2396, 4.2678, -0.0528, -3.2396, 4.2678, -0.0528, -3.2391, 4.4073, -0.3525, -3.2198, 4.3668, -0.3622, -3.2198, 4.3668, -0.3622, -3.1704, 4.4658, -0.66819996, -3.2351, 4.3262997, -0.3775, -3.2351, 4.3262997, -0.3775, -3.1704, 4.4658, -0.66819996, -3.1841998, 4.4253, -0.685, -3.2351, 4.3262997, -0.3775, -3.1841998, 4.4253, -0.685, -3.2761, 4.3094997, -0.3895, -3.2761, 4.3094997, -0.3895, -3.1841998, 4.4253, -0.685, -3.2238998, 4.4086, -0.7008, -3.2761, 4.3094997, -0.3895, -3.2238998, 4.4086, -0.7008, -3.3188, 4.3262997, -0.3911, -3.3188, 4.3262997, -0.3911, -3.2238998, 4.4086, -0.7008, -3.2663, 4.4253, -0.7065, -3.3188, 4.3262997, -0.3911, -3.2663, 4.4253, -0.7065, -3.3381999, 4.3668, -0.3814, -3.3381999, 4.3668, -0.3814, -3.2663, 4.4253, -0.7065, -3.2865, 4.4658, -0.6987, -3.3381999, 4.3668, -0.3814, -3.2865, 4.4658, -0.6987, -3.3228998, 4.4073, -0.366, -3.3228998, 4.4073, -0.366, -3.2865, 4.4658, -0.6987, -3.2726998, 4.5063, -0.682, -3.3228998, 4.4073, -0.366, -3.2726998, 4.5063, -0.682, -3.2819, 4.424, -0.3541, -3.2819, 4.424, -0.3541, -3.2726998, 4.5063, -0.682, -3.2329998, 4.5231, -0.66609997, -3.2819, 4.424, -0.3541, -3.2329998, 4.5231, -0.66609997, -3.2391, 4.4073, -0.3525, -3.2391, 4.4073, -0.3525, -3.2329998, 4.5231, -0.66609997, -3.1906, 4.5063, -0.6604, -3.2391, 4.4073, -0.3525, -3.1906, 4.5063, -0.6604, -3.2198, 4.3668, -0.3622, -3.2198, 4.3668, -0.3622, -3.1906, 4.5063, -0.6604, -3.1704, 4.4658, -0.66819996, -3.1704, 4.4658, -0.66819996, -3.092, 4.5648, -0.96819997, -3.1841998, 4.4253, -0.685, -3.1841998, 4.4253, -0.685, -3.092, 4.5648, -0.96819997, -3.1041, 4.5243998, -0.9862, -3.1841998, 4.4253, -0.685, -3.1041, 4.5243998, -0.9862, -3.2238998, 4.4086, -0.7008, -3.2238998, 4.4086, -0.7008, -3.1041, 4.5243998, -0.9862, -3.1422, 4.5076, -1.0057, -3.2238998, 4.4086, -0.7008, -3.1422, 4.5076, -1.0057, -3.2663, 4.4253, -0.7065, -3.2663, 4.4253, -0.7065, -3.1422, 4.5076, -1.0057, -3.1838, 4.5243998, -1.0153999, -3.2663, 4.4253, -0.7065, -3.1838, 4.5243998, -1.0153999, -3.2865, 4.4658, -0.6987, -3.2865, 4.4658, -0.6987, -3.1838, 4.5243998, -1.0153999, -3.2047, 4.5648, -1.0095999, -3.2865, 4.4658, -0.6987, -3.2047, 4.5648, -1.0095999, -3.2726998, 4.5063, -0.682, -3.2726998, 4.5063, -0.682, -3.2047, 4.5648, -1.0095999, -3.1924999, 4.6053, -0.9916, -3.2726998, 4.5063, -0.682, -3.1924999, 4.6053, -0.9916, -3.2329998, 4.5231, -0.66609997, -3.2329998, 4.5231, -0.66609997, -3.1924999, 4.6053, -0.9916, -3.1545, 4.6221, -0.972, -3.2329998, 4.5231, -0.66609997, -3.1545, 4.6221, -0.972, -3.1906, 4.5063, -0.6604, -3.1906, 4.5063, -0.6604, -3.1545, 4.6221, -0.972, -3.1129, 4.6053, -0.9623, -3.1906, 4.5063, -0.6604, -3.1129, 4.6053, -0.9623, -3.1704, 4.4658, -0.66819996, -3.1704, 4.4658, -0.66819996, -3.1129, 4.6053, -0.9623, -3.092, 4.5648, -0.96819997, -3.092, 4.5648, -0.96819997, -2.9852998, 4.6639, -1.2593, -3.1041, 4.5243998, -0.9862, -3.1041, 4.5243998, -0.9862, -2.9852998, 4.6639, -1.2593, -2.9957, 4.6233997, -1.2782999, -3.1041, 4.5243998, -0.9862, -2.9957, 4.6233997, -1.2782999, -3.1422, 4.5076, -1.0057, -3.1422, 4.5076, -1.0057, -2.9957, 4.6233997, -1.2782999, -3.0316, 4.6066, -1.3015, -3.1422, 4.5076, -1.0057, -3.0316, 4.6066, -1.3015, -3.1838, 4.5243998, -1.0153999, -3.1838, 4.5243998, -1.0153999, -3.0316, 4.6066, -1.3015, -3.0721998, 4.6233997, -1.3151, -3.1838, 4.5243998, -1.0153999, -3.0721998, 4.6233997, -1.3151, -3.2047, 4.5648, -1.0095999, -3.2047, 4.5648, -1.0095999, -3.0721998, 4.6233997, -1.3151, -3.0935, 4.6639, -1.3112999, -3.2047, 4.5648, -1.0095999, -3.0935, 4.6639, -1.3112999, -3.1924999, 4.6053, -0.9916, -3.1924999, 4.6053, -0.9916, -3.0935, 4.6639, -1.3112999, -3.0832, 4.7043, -1.2922, -3.1924999, 4.6053, -0.9916, -3.0832, 4.7043, -1.2922, -3.1545, 4.6221, -0.972, -3.1545, 4.6221, -0.972, -3.0832, 4.7043, -1.2922, -3.0472, 4.7211, -1.2691, -3.1545, 4.6221, -0.972, -3.0472, 4.7211, -1.2691, -3.1129, 4.6053, -0.9623, -3.1129, 4.6053, -0.9623, -3.0472, 4.7211, -1.2691, -3.0067, 4.7043, -1.2555, -3.1129, 4.6053, -0.9623, -3.0067, 4.7043, -1.2555, -3.092, 4.5648, -0.96819997, -3.092, 4.5648, -0.96819997, -3.0067, 4.7043, -1.2555, -2.9852998, 4.6639, -1.2593, -2.9852998, 4.6639, -1.2593, -2.8513, 4.7629, -1.5388, -2.9957, 4.6233997, -1.2782999, -2.9957, 4.6233997, -1.2782999, -2.8513, 4.7629, -1.5388, -2.8597999, 4.7223997, -1.5588, -2.9957, 4.6233997, -1.2782999, -2.8597999, 4.7223997, -1.5588, -3.0316, 4.6066, -1.3015, -3.0316, 4.6066, -1.3015, -2.8597999, 4.7223997, -1.5588, -2.8934, 4.7056, -1.5852, -3.0316, 4.6066, -1.3015, -2.8934, 4.7056, -1.5852, -3.0721998, 4.6233997, -1.3151, -3.0721998, 4.6233997, -1.3151, -2.8934, 4.7056, -1.5852, -2.9324, 4.7223997, -1.6027, -3.0721998, 4.6233997, -1.3151, -2.9324, 4.7223997, -1.6027, -3.0935, 4.6639, -1.3112999, -3.0935, 4.6639, -1.3112999, -2.9324, 4.7223997, -1.6027, -2.954, 4.7629, -1.6008999, -3.0935, 4.6639, -1.3112999, -2.954, 4.7629, -1.6008999, -3.0832, 4.7043, -1.2922, -3.0832, 4.7043, -1.2922, -2.954, 4.7629, -1.6008999, -2.9455, 4.8034, -1.581, -3.0832, 4.7043, -1.2922, -2.9455, 4.8034, -1.581, -3.0472, 4.7211, -1.2691, -3.0472, 4.7211, -1.2691, -2.9455, 4.8034, -1.581, -2.912, 4.8201, -1.5545, -3.0472, 4.7211, -1.2691, -2.912, 4.8201, -1.5545, -3.0067, 4.7043, -1.2555, -3.0067, 4.7043, -1.2555, -2.912, 4.8201, -1.5545, -2.8729, 4.8034, -1.5371, -3.0067, 4.7043, -1.2555, -2.8729, 4.8034, -1.5371, -2.9852998, 4.6639, -1.2593, -2.9852998, 4.6639, -1.2593, -2.8729, 4.8034, -1.5371, -2.8513, 4.7629, -1.5388, -2.8513, 4.7629, -1.5388, -2.6912, 4.8619, -1.8043, -2.8597999, 4.7223997, -1.5588, -2.8597999, 4.7223997, -1.5588, -2.6912, 4.8619, -1.8043, -2.6977, 4.8213997, -1.8249999, -2.8597999, 4.7223997, -1.5588, -2.6977, 4.8213997, -1.8249999, -2.8934, 4.7056, -1.5852, -2.8934, 4.7056, -1.5852, -2.6977, 4.8213997, -1.8249999, -2.7286, 4.8047, -1.8544999, -2.8934, 4.7056, -1.5852, -2.7286, 4.8047, -1.8544999, -2.9324, 4.7223997, -1.6027, -2.9324, 4.7223997, -1.6027, -2.7286, 4.8047, -1.8544999, -2.7658, 4.8213997, -1.8756, -2.9324, 4.7223997, -1.6027, -2.7658, 4.8213997, -1.8756, -2.954, 4.7629, -1.6008999, -2.954, 4.7629, -1.6008999, -2.7658, 4.8213997, -1.8756, -2.7875, 4.8619, -1.8758999, -2.954, 4.7629, -1.6008999, -2.7875, 4.8619, -1.8758999, -2.9455, 4.8034, -1.581, -2.9455, 4.8034, -1.581, -2.7875, 4.8619, -1.8758999, -2.781, 4.9024, -1.8551999, -2.9455, 4.8034, -1.581, -2.781, 4.9024, -1.8551999, -2.912, 4.8201, -1.5545, -2.912, 4.8201, -1.5545, -2.781, 4.9024, -1.8551999, -2.7501, 4.9192, -1.8256999, -2.912, 4.8201, -1.5545, -2.7501, 4.9192, -1.8256999, -2.8729, 4.8034, -1.5371, -2.8729, 4.8034, -1.5371, -2.7501, 4.9192, -1.8256999, -2.7129, 4.9024, -1.8046, -2.8729, 4.8034, -1.5371, -2.7129, 4.9024, -1.8046, -2.8513, 4.7629, -1.5388, -2.8513, 4.7629, -1.5388, -2.7129, 4.9024, -1.8046, -2.6912, 4.8619, -1.8043, -2.6912, 4.8619, -1.8043, -2.5063999, 4.9609, -2.0533, -2.6977, 4.8213997, -1.8249999, -2.6977, 4.8213997, -1.8249999, -2.5063999, 4.9609, -2.0533, -2.5109, 4.9205, -2.0744998, -2.6977, 4.8213997, -1.8249999, -2.5109, 4.9205, -2.0744998, -2.7286, 4.8047, -1.8544999, -2.7286, 4.8047, -1.8544999, -2.5109, 4.9205, -2.0744998, -2.5389, 4.9037, -2.1067998, -2.7286, 4.8047, -1.8544999, -2.5389, 4.9037, -2.1067998, -2.7658, 4.8213997, -1.8756, -2.7658, 4.8213997, -1.8756, -2.5389, 4.9037, -2.1067998, -2.5739, 4.9205, -2.1313999, -2.7658, 4.8213997, -1.8756, -2.5739, 4.9205, -2.1313999, -2.7875, 4.8619, -1.8758999, -2.7875, 4.8619, -1.8758999, -2.5739, 4.9205, -2.1313999, -2.5953999, 4.9609, -2.1337, -2.7875, 4.8619, -1.8758999, -2.5953999, 4.9609, -2.1337, -2.781, 4.9024, -1.8551999, -2.781, 4.9024, -1.8551999, -2.5953999, 4.9609, -2.1337, -2.5909, 5.0014, -2.1125, -2.781, 4.9024, -1.8551999, -2.5909, 5.0014, -2.1125, -2.7501, 4.9192, -1.8256999, -2.7501, 4.9192, -1.8256999, -2.5909, 5.0014, -2.1125, -2.563, 5.0182, -2.0802, -2.7501, 4.9192, -1.8256999, -2.563, 5.0182, -2.0802, -2.7129, 4.9024, -1.8046, -2.7129, 4.9024, -1.8046, -2.563, 5.0182, -2.0802, -2.5279999, 5.0014, -2.0556, -2.7129, 4.9024, -1.8046, -2.5279999, 5.0014, -2.0556, -2.6912, 4.8619, -1.8043, -2.6912, 4.8619, -1.8043, -2.5279999, 5.0014, -2.0556, -2.5063999, 4.9609, -2.0533, -2.5063999, 4.9609, -2.0533, -2.2986999, 5.06, -2.2834, -2.5109, 4.9205, -2.0744998, -2.5109, 4.9205, -2.0744998, -2.2986999, 5.06, -2.2834, -2.3012, 5.0195, -2.3049, -2.5109, 4.9205, -2.0744998, -2.3012, 5.0195, -2.3049, -2.5389, 4.9037, -2.1067998, -2.5389, 4.9037, -2.1067998, -2.3012, 5.0195, -2.3049, -2.3258998, 5.0027, -2.3398, -2.5389, 4.9037, -2.1067998, -2.3258998, 5.0027, -2.3398, -2.5739, 4.9205, -2.1313999, -2.5739, 4.9205, -2.1313999, -2.3258998, 5.0027, -2.3398, -2.3583999, 5.0195, -2.3676, -2.5739, 4.9205, -2.1313999, -2.3583999, 5.0195, -2.3676, -2.5953999, 4.9609, -2.1337, -2.5953999, 4.9609, -2.1337, -2.3583999, 5.0195, -2.3676, -2.3796, 5.06, -2.372, -2.5953999, 4.9609, -2.1337, -2.3796, 5.06, -2.372, -2.5909, 5.0014, -2.1125, -2.5909, 5.0014, -2.1125, -2.3796, 5.06, -2.372, -2.3772, 5.1004, -2.3504999, -2.5909, 5.0014, -2.1125, -2.3772, 5.1004, -2.3504999, -2.563, 5.0182, -2.0802, -2.563, 5.0182, -2.0802, -2.3772, 5.1004, -2.3504999, -2.3523998, 5.1172, -2.3156, -2.563, 5.0182, -2.0802, -2.3523998, 5.1172, -2.3156, -2.5279999, 5.0014, -2.0556, -2.5279999, 5.0014, -2.0556, -2.3523998, 5.1172, -2.3156, -2.3199, 5.1004, -2.2877998, -2.5279999, 5.0014, -2.0556, -2.3199, 5.1004, -2.2877998, -2.5063999, 4.9609, -2.0533, -2.5063999, 4.9609, -2.0533, -2.3199, 5.1004, -2.2877998, -2.2986999, 5.06, -2.2834, -2.2986999, 5.06, -2.2834, -2.07, 5.159, -2.4926999, -2.3012, 5.0195, -2.3049, -2.3012, 5.0195, -2.3049, -2.07, 5.159, -2.4926999, -2.0704, 5.1184998, -2.5142999, -2.3012, 5.0195, -2.3049, -2.0704, 5.1184998, -2.5142999, -2.3258998, 5.0027, -2.3398, -2.3258998, 5.0027, -2.3398, -2.0704, 5.1184998, -2.5142999, -2.0916, 5.1017, -2.5514, -2.3258998, 5.0027, -2.3398, -2.0916, 5.1017, -2.5514, -2.3583999, 5.0195, -2.3676, -2.3583999, 5.0195, -2.3676, -2.0916, 5.1017, -2.5514, -2.1213, 5.1184998, -2.5822, -2.3583999, 5.0195, -2.3676, -2.1213, 5.1184998, -2.5822, -2.3796, 5.06, -2.372, -2.3796, 5.06, -2.372, -2.1213, 5.1184998, -2.5822, -2.142, 5.159, -2.5886, -2.3796, 5.06, -2.372, -2.142, 5.159, -2.5886, -2.3772, 5.1004, -2.3504999, -2.3772, 5.1004, -2.3504999, -2.142, 5.159, -2.5886, -2.1416, 5.1995, -2.5669, -2.3772, 5.1004, -2.3504999, -2.1416, 5.1995, -2.5669, -2.3523998, 5.1172, -2.3156, -2.3523998, 5.1172, -2.3156, -2.1416, 5.1995, -2.5669, -2.1203, 5.2162, -2.5298, -2.3523998, 5.1172, -2.3156, -2.1203, 5.2162, -2.5298, -2.3199, 5.1004, -2.2877998, -2.3199, 5.1004, -2.2877998, -2.1203, 5.2162, -2.5298, -2.0907, 5.1995, -2.4991, -2.3199, 5.1004, -2.2877998, -2.0907, 5.1995, -2.4991, -2.2986999, 5.06, -2.2834, -2.2986999, 5.06, -2.2834, -2.0907, 5.1995, -2.4991, -2.07, 5.159, -2.4926999, -2.07, 5.159, -2.4926999, -1.8222, 5.258, -2.6791, -2.0704, 5.1184998, -2.5142999, -2.0704, 5.1184998, -2.5142999, -1.8222, 5.258, -2.6791, -1.8205999, 5.2174997, -2.7007, -2.0704, 5.1184998, -2.5142999, -1.8205999, 5.2174997, -2.7007, -2.0916, 5.1017, -2.5514, -2.0916, 5.1017, -2.5514, -1.8205999, 5.2174997, -2.7007, -1.8382, 5.2008, -2.7396, -2.0916, 5.1017, -2.5514, -1.8382, 5.2008, -2.7396, -2.1213, 5.1184998, -2.5822, -2.1213, 5.1184998, -2.5822, -1.8382, 5.2008, -2.7396, -1.8648, 5.2174997, -2.7731, -2.1213, 5.1184998, -2.5822, -1.8648, 5.2174997, -2.7731, -2.142, 5.159, -2.5886, -2.142, 5.159, -2.5886, -1.8648, 5.2174997, -2.7731, -1.8848, 5.258, -2.7814999, -2.142, 5.159, -2.5886, -1.8848, 5.258, -2.7814999, -2.1416, 5.1995, -2.5669, -2.1416, 5.1995, -2.5669, -1.8848, 5.258, -2.7814999, -1.8865, 5.2985, -2.7598999, -2.1416, 5.1995, -2.5669, -1.8865, 5.2985, -2.7598999, -2.1203, 5.2162, -2.5298, -2.1203, 5.2162, -2.5298, -1.8865, 5.2985, -2.7598999, -1.8689, 5.3153, -2.7208998, -2.1203, 5.2162, -2.5298, -1.8689, 5.3153, -2.7208998, -2.0907, 5.1995, -2.4991, -2.0907, 5.1995, -2.4991, -1.8689, 5.3153, -2.7208998, -1.8421999, 5.2985, -2.6875, -2.0907, 5.1995, -2.4991, -1.8421999, 5.2985, -2.6875, -2.07, 5.159, -2.4926999, -2.07, 5.159, -2.4926999, -1.8421999, 5.2985, -2.6875, -1.8222, 5.258, -2.6791, -1.8222, 5.258, -2.6791, -1.5579, 5.357, -2.8409998, -1.8205999, 5.2174997, -2.7007, -1.8205999, 5.2174997, -2.7007, -1.5579, 5.357, -2.8409998, -1.5540999, 5.3164997, -2.8623, -1.8205999, 5.2174997, -2.7007, -1.5540999, 5.3164997, -2.8623, -1.8382, 5.2008, -2.7396, -1.8382, 5.2008, -2.7396, -1.5540999, 5.3164997, -2.8623, -1.568, 5.2998, -2.9027998, -1.8382, 5.2008, -2.7396, -1.568, 5.2998, -2.9027998, -1.8648, 5.2174997, -2.7731, -1.8648, 5.2174997, -2.7731, -1.568, 5.2998, -2.9027998, -1.5913, 5.3164997, -2.9385998, -1.8648, 5.2174997, -2.7731, -1.5913, 5.3164997, -2.9385998, -1.8848, 5.258, -2.7814999, -1.8848, 5.258, -2.7814999, -1.5913, 5.3164997, -2.9385998, -1.6104, 5.357, -2.9489, -1.8848, 5.258, -2.7814999, -1.6104, 5.357, -2.9489, -1.8865, 5.2985, -2.7598999, -1.8865, 5.2985, -2.7598999, -1.6104, 5.357, -2.9489, -1.6141, 5.3975, -2.9275, -1.8865, 5.2985, -2.7598999, -1.6141, 5.3975, -2.9275, -1.8689, 5.3153, -2.7208998, -1.8689, 5.3153, -2.7208998, -1.6141, 5.3975, -2.9275, -1.6003, 5.4143, -2.8871, -1.8689, 5.3153, -2.7208998, -1.6003, 5.4143, -2.8871, -1.8421999, 5.2985, -2.6875, -1.8421999, 5.2985, -2.6875, -1.6003, 5.4143, -2.8871, -1.5769999, 5.3975, -2.8511999, -1.8421999, 5.2985, -2.6875, -1.5769999, 5.3975, -2.8511999, -1.8222, 5.258, -2.6791, -1.8222, 5.258, -2.6791, -1.5769999, 5.3975, -2.8511999, -1.5579, 5.357, -2.8409998, -1.5579, 5.357, -2.8409998, -1.2792, 5.4561, -2.9768999, -1.5540999, 5.3164997, -2.8623, -1.5540999, 5.3164997, -2.8623, -1.2792, 5.4561, -2.9768999, -1.2734, 5.4156, -2.9977999, -1.5540999, 5.3164997, -2.8623, -1.2734, 5.4156, -2.9977999, -1.568, 5.2998, -2.9027998, -1.568, 5.2998, -2.9027998, -1.2734, 5.4156, -2.9977999, -1.2833999, 5.3988, -3.0393999, -1.568, 5.2998, -2.9027998, -1.2833999, 5.3988, -3.0393999, -1.5913, 5.3164997, -2.9385998, -1.5913, 5.3164997, -2.9385998, -1.2833999, 5.3988, -3.0393999, -1.3031, 5.4156, -3.0772998, -1.5913, 5.3164997, -2.9385998, -1.3031, 5.4156, -3.0772998, -1.6104, 5.357, -2.9489, -1.6104, 5.357, -2.9489, -1.3031, 5.4156, -3.0772998, -1.3211, 5.4561, -3.0893, -1.6104, 5.357, -2.9489, -1.3211, 5.4561, -3.0893, -1.6141, 5.3975, -2.9275, -1.6141, 5.3975, -2.9275, -1.3211, 5.4561, -3.0893, -1.3269, 5.4965, -3.0684, -1.6141, 5.3975, -2.9275, -1.3269, 5.4965, -3.0684, -1.6003, 5.4143, -2.8871, -1.6003, 5.4143, -2.8871, -1.3269, 5.4965, -3.0684, -1.3169999, 5.5133, -3.0268, -1.6003, 5.4143, -2.8871, -1.3169999, 5.5133, -3.0268, -1.5769999, 5.3975, -2.8511999, -1.5769999, 5.3975, -2.8511999, -1.3169999, 5.5133, -3.0268, -1.2972, 5.4965, -2.9889, -1.5769999, 5.3975, -2.8511999, -1.2972, 5.4965, -2.9889, -1.5579, 5.357, -2.8409998, -1.5579, 5.357, -2.8409998, -1.2972, 5.4965, -2.9889, -1.2792, 5.4561, -2.9768999, -1.2792, 5.4561, -2.9768999, -0.9888, 5.5551, -3.0855, -1.2734, 5.4156, -2.9977999, -1.2734, 5.4156, -2.9977999, -0.9888, 5.5551, -3.0855, -0.98109996, 5.5146, -3.1057, -1.2734, 5.4156, -2.9977999, -0.98109996, 5.5146, -3.1057, -1.2833999, 5.3988, -3.0393999, -1.2833999, 5.3988, -3.0393999, -0.98109996, 5.5146, -3.1057, -0.987, 5.4978, -3.1481, -1.2833999, 5.3988, -3.0393999, -0.987, 5.4978, -3.1481, -1.3031, 5.4156, -3.0772998, -1.3031, 5.4156, -3.0772998, -0.987, 5.4978, -3.1481, -1.003, 5.5146, -3.1877, -1.3031, 5.4156, -3.0772998, -1.003, 5.5146, -3.1877, -1.3211, 5.4561, -3.0893, -1.3211, 5.4561, -3.0893, -1.003, 5.5146, -3.1877, -1.0198, 5.5551, -3.2013998, -1.3211, 5.4561, -3.0893, -1.0198, 5.5551, -3.2013998, -1.3269, 5.4965, -3.0684, -1.3269, 5.4965, -3.0684, -1.0198, 5.5551, -3.2013998, -1.0275999, 5.5955997, -3.1812, -1.3269, 5.4965, -3.0684, -1.0275999, 5.5955997, -3.1812, -1.3169999, 5.5133, -3.0268, -1.3169999, 5.5133, -3.0268, -1.0275999, 5.5955997, -3.1812, -1.0217, 5.6123, -3.1388, -1.3169999, 5.5133, -3.0268, -1.0217, 5.6123, -3.1388, -1.2972, 5.4965, -2.9889, -1.2972, 5.4965, -2.9889, -1.0217, 5.6123, -3.1388, -1.0056, 5.5955997, -3.0992, -1.2972, 5.4965, -2.9889, -1.0056, 5.5955997, -3.0992, -1.2792, 5.4561, -2.9768999, -1.2792, 5.4561, -2.9768999, -1.0056, 5.5955997, -3.0992, -0.9888, 5.5551, -3.0855, -0.9888, 5.5551, -3.0855, -0.68939996, 5.6541, -3.1659, -0.98109996, 5.5146, -3.1057, -0.98109996, 5.5146, -3.1057, -0.68939996, 5.6541, -3.1659, -0.6798, 5.6136, -3.1852999, -0.98109996, 5.5146, -3.1057, -0.6798, 5.6136, -3.1852999, -0.987, 5.4978, -3.1481, -0.987, 5.4978, -3.1481, -0.6798, 5.6136, -3.1852999, -0.6816, 5.5969, -3.228, -0.987, 5.4978, -3.1481, -0.6816, 5.5969, -3.228, -1.003, 5.5146, -3.1877, -1.003, 5.5146, -3.1877, -0.6816, 5.5969, -3.228, -0.6938, 5.6136, -3.2689998, -1.003, 5.5146, -3.1877, -0.6938, 5.6136, -3.2689998, -1.0198, 5.5551, -3.2013998, -1.0198, 5.5551, -3.2013998, -0.6938, 5.6136, -3.2689998, -0.70919997, 5.6541, -3.2842, -1.0198, 5.5551, -3.2013998, -0.70919997, 5.6541, -3.2842, -1.0275999, 5.5955997, -3.1812, -1.0275999, 5.5955997, -3.1812, -0.70919997, 5.6541, -3.2842, -0.7188, 5.6945996, -3.2647998, -1.0275999, 5.5955997, -3.1812, -0.7188, 5.6945996, -3.2647998, -1.0217, 5.6123, -3.1388, -1.0217, 5.6123, -3.1388, -0.7188, 5.6945996, -3.2647998, -0.717, 5.7114, -3.2221, -1.0217, 5.6123, -3.1388, -0.717, 5.7114, -3.2221, -1.0056, 5.5955997, -3.0992, -1.0056, 5.5955997, -3.0992, -0.717, 5.7114, -3.2221, -0.7048, 5.6945996, -3.1811, -1.0056, 5.5955997, -3.0992, -0.7048, 5.6945996, -3.1811, -0.9888, 5.5551, -3.0855, -0.9888, 5.5551, -3.0855, -0.7048, 5.6945996, -3.1811, -0.68939996, 5.6541, -3.1659, -0.68939996, 5.6541, -3.1659, -0.38369998, 5.7531, -3.2173, -0.6798, 5.6136, -3.1852999, -0.6798, 5.6136, -3.1852999, -0.38369998, 5.7531, -3.2173, -0.37219998, 5.7125998, -3.2357, -0.6798, 5.6136, -3.1852999, -0.37219998, 5.7125998, -3.2357, -0.6816, 5.5969, -3.228, -0.6816, 5.5969, -3.228, -0.37219998, 5.7125998, -3.2357, -0.37, 5.6959, -3.2784, -0.6816, 5.5969, -3.228, -0.37, 5.6959, -3.2784, -0.6938, 5.6136, -3.2689998, -0.6938, 5.6136, -3.2689998, -0.37, 5.6959, -3.2784, -0.3782, 5.7125998, -3.3202999, -0.6938, 5.6136, -3.2689998, -0.3782, 5.7125998, -3.3202999, -0.70919997, 5.6541, -3.2842, -0.70919997, 5.6541, -3.2842, -0.3782, 5.7125998, -3.3202999, -0.39209998, 5.7531, -3.337, -0.70919997, 5.6541, -3.2842, -0.39209998, 5.7531, -3.337, -0.7188, 5.6945996, -3.2647998, -0.7188, 5.6945996, -3.2647998, -0.39209998, 5.7531, -3.337, -0.4035, 5.7936, -3.3186, -0.7188, 5.6945996, -3.2647998, -0.4035, 5.7936, -3.3186, -0.717, 5.7114, -3.2221, -0.717, 5.7114, -3.2221, -0.4035, 5.7936, -3.3186, -0.40579998, 5.8104, -3.2759, -0.717, 5.7114, -3.2221, -0.40579998, 5.8104, -3.2759, -0.7048, 5.6945996, -3.1811, -0.7048, 5.6945996, -3.1811, -0.40579998, 5.8104, -3.2759, -0.3976, 5.7936, -3.2338998, -0.7048, 5.6945996, -3.1811, -0.3976, 5.7936, -3.2338998, -0.68939996, 5.6541, -3.1659, -0.68939996, 5.6541, -3.1659, -0.3976, 5.7936, -3.2338998, -0.38369998, 5.7531, -3.2173, -0.38369998, 5.7531, -3.2173, -0.0744, 5.8521, -3.2391999, -0.37219998, 5.7125998, -3.2357, -0.37219998, 5.7125998, -3.2357, -0.0744, 5.8521, -3.2391999, -0.0613, 5.8117, -3.2565, -0.37219998, 5.7125998, -3.2357, -0.0613, 5.8117, -3.2565, -0.37, 5.6959, -3.2784, -0.37, 5.6959, -3.2784, -0.0613, 5.8117, -3.2565, -0.054899998, 5.7949, -3.2986999, -0.37, 5.6959, -3.2784, -0.054899998, 5.7949, -3.2986999, -0.3782, 5.7125998, -3.3202999, -0.3782, 5.7125998, -3.3202999, -0.054899998, 5.7949, -3.2986999, -0.0591, 5.8117, -3.3413, -0.3782, 5.7125998, -3.3202999, -0.0591, 5.8117, -3.3413, -0.39209998, 5.7531, -3.337, -0.39209998, 5.7531, -3.337, -0.0591, 5.8117, -3.3413, -0.0713, 5.8521, -3.3592, -0.39209998, 5.7531, -3.337, -0.0713, 5.8521, -3.3592, -0.4035, 5.7936, -3.3186, -0.4035, 5.7936, -3.3186, -0.0713, 5.8521, -3.3592, -0.0845, 5.8926, -3.3418999, -0.4035, 5.7936, -3.3186, -0.0845, 5.8926, -3.3418999, -0.40579998, 5.8104, -3.2759, -0.40579998, 5.8104, -3.2759, -0.0845, 5.8926, -3.3418999, -0.090799995, 5.9094, -3.2997, -0.40579998, 5.8104, -3.2759, -0.090799995, 5.9094, -3.2997, -0.3976, 5.7936, -3.2338998, -0.3976, 5.7936, -3.2338998, -0.090799995, 5.9094, -3.2997, -0.0867, 5.8926, -3.2570999, -0.3976, 5.7936, -3.2338998, -0.0867, 5.8926, -3.2570999, -0.38369998, 5.7531, -3.2173, -0.38369998, 5.7531, -3.2173, -0.0867, 5.8926, -3.2570999, -0.0744, 5.8521, -3.2391999, -0.0744, 5.8521, -3.2391999, 0.2355, 5.9512, -3.2315, -0.0613, 5.8117, -3.2565, -0.0613, 5.8117, -3.2565, 0.2355, 5.9512, -3.2315, 0.2502, 5.9107, -3.2473998, -0.0613, 5.8117, -3.2565, 0.2502, 5.9107, -3.2473998, -0.054899998, 5.7949, -3.2986999, -0.054899998, 5.7949, -3.2986999, 0.2502, 5.9107, -3.2473998, 0.2606, 5.8939, -3.2889, -0.054899998, 5.7949, -3.2986999, 0.2606, 5.8939, -3.2889, -0.0591, 5.8117, -3.3413, -0.0591, 5.8117, -3.3413, 0.2606, 5.8939, -3.2889, 0.26049998, 5.9107, -3.3316, -0.0591, 5.8117, -3.3413, 0.26049998, 5.9107, -3.3316, -0.0713, 5.8521, -3.3592, -0.0713, 5.8521, -3.3592, 0.26049998, 5.9107, -3.3316, 0.25, 5.9512, -3.3506, -0.0713, 5.8521, -3.3592, 0.25, 5.9512, -3.3506, -0.0845, 5.8926, -3.3418999, -0.0845, 5.8926, -3.3418999, 0.25, 5.9512, -3.3506, 0.23529999, 5.9916997, -3.3346999, -0.0845, 5.8926, -3.3418999, 0.23529999, 5.9916997, -3.3346999, -0.090799995, 5.9094, -3.2997, -0.090799995, 5.9094, -3.2997, 0.23529999, 5.9916997, -3.3346999, 0.22489999, 6.0084, -3.2932, -0.090799995, 5.9094, -3.2997, 0.22489999, 6.0084, -3.2932, -0.0867, 5.8926, -3.2570999, -0.0867, 5.8926, -3.2570999, 0.22489999, 6.0084, -3.2932, 0.225, 5.9916997, -3.2505, -0.0867, 5.8926, -3.2570999, 0.225, 5.9916997, -3.2505, -0.0744, 5.8521, -3.2391999, -0.0744, 5.8521, -3.2391999, 0.225, 5.9916997, -3.2505, 0.2355, 5.9512, -3.2315, 0.2355, 5.9512, -3.2315, 0.5433, 6.0502, -3.1941998, 0.2502, 5.9107, -3.2473998, 0.2502, 5.9107, -3.2473998, 0.5433, 6.0502, -3.1941998, 0.55939996, 6.0097, -3.2085998, 0.2502, 5.9107, -3.2473998, 0.55939996, 6.0097, -3.2085998, 0.2606, 5.8939, -3.2889, 0.2606, 5.8939, -3.2889, 0.55939996, 6.0097, -3.2085998, 0.5737, 5.9929, -3.2489, 0.2606, 5.8939, -3.2889, 0.5737, 5.9929, -3.2489, 0.26049998, 5.9107, -3.3316, 0.26049998, 5.9107, -3.3316, 0.5737, 5.9929, -3.2489, 0.57769996, 6.0097, -3.2914999, 0.26049998, 5.9107, -3.3316, 0.57769996, 6.0097, -3.2914999, 0.25, 5.9512, -3.3506, 0.25, 5.9512, -3.3506, 0.57769996, 6.0097, -3.2914999, 0.56909996, 6.0502, -3.3114, 0.25, 5.9512, -3.3506, 0.56909996, 6.0502, -3.3114, 0.23529999, 5.9916997, -3.3346999, 0.23529999, 5.9916997, -3.3346999, 0.56909996, 6.0502, -3.3114, 0.55289996, 6.0906997, -3.297, 0.23529999, 5.9916997, -3.3346999, 0.55289996, 6.0906997, -3.297, 0.22489999, 6.0084, -3.2932, 0.22489999, 6.0084, -3.2932, 0.55289996, 6.0906997, -3.297, 0.5387, 6.1074, -3.2566998, 0.22489999, 6.0084, -3.2932, 0.5387, 6.1074, -3.2566998, 0.225, 5.9916997, -3.2505, 0.225, 5.9916997, -3.2505, 0.5387, 6.1074, -3.2566998, 0.5347, 6.0906997, -3.2141, 0.225, 5.9916997, -3.2505, 0.5347, 6.0906997, -3.2141, 0.2355, 5.9512, -3.2315, 0.2355, 5.9512, -3.2315, 0.5347, 6.0906997, -3.2141, 0.5433, 6.0502, -3.1941998, 0.5433, 6.0502, -3.1941998, 0.8461, 6.1492, -3.1276999, 0.55939996, 6.0097, -3.2085998, 0.55939996, 6.0097, -3.2085998, 0.8461, 6.1492, -3.1276999, 0.8635, 6.1087, -3.1404998, 0.55939996, 6.0097, -3.2085998, 0.8635, 6.1087, -3.1404998, 0.5737, 5.9929, -3.2489, 0.5737, 5.9929, -3.2489, 0.8635, 6.1087, -3.1404998, 0.88159996, 6.092, -3.1792, 0.5737, 5.9929, -3.2489, 0.88159996, 6.092, -3.1792, 0.57769996, 6.0097, -3.2914999, 0.57769996, 6.0097, -3.2914999, 0.88159996, 6.092, -3.1792, 0.8897, 6.1087, -3.2212, 0.57769996, 6.0097, -3.2914999, 0.8897, 6.1087, -3.2212, 0.56909996, 6.0502, -3.3114, 0.56909996, 6.0502, -3.3114, 0.8897, 6.1087, -3.2212, 0.88299996, 6.1492, -3.2417998, 0.56909996, 6.0502, -3.3114, 0.88299996, 6.1492, -3.2417998, 0.55289996, 6.0906997, -3.297, 0.55289996, 6.0906997, -3.297, 0.88299996, 6.1492, -3.2417998, 0.8655, 6.1896996, -3.2289999, 0.55289996, 6.0906997, -3.297, 0.8655, 6.1896996, -3.2289999, 0.5387, 6.1074, -3.2566998, 0.5387, 6.1074, -3.2566998, 0.8655, 6.1896996, -3.2289999, 0.84739995, 6.2065, -3.1903, 0.5387, 6.1074, -3.2566998, 0.84739995, 6.2065, -3.1903, 0.5347, 6.0906997, -3.2141, 0.5347, 6.0906997, -3.2141, 0.84739995, 6.2065, -3.1903, 0.8394, 6.1896996, -3.1483, 0.5347, 6.0906997, -3.2141, 0.8394, 6.1896996, -3.1483, 0.5433, 6.0502, -3.1941998, 0.5433, 6.0502, -3.1941998, 0.8394, 6.1896996, -3.1483, 0.8461, 6.1492, -3.1276999, 0.8461, 6.1492, -3.1276999, 1.1410999, 6.2482, -3.0325, 0.8635, 6.1087, -3.1404998, 0.8635, 6.1087, -3.1404998, 1.1410999, 6.2482, -3.0325, 1.1596999, 6.2078, -3.0435998, 0.8635, 6.1087, -3.1404998, 1.1596999, 6.2078, -3.0435998, 0.88159996, 6.092, -3.1792, 0.88159996, 6.092, -3.1792, 1.1596999, 6.2078, -3.0435998, 1.1814, 6.191, -3.0804, 0.88159996, 6.092, -3.1792, 1.1814, 6.191, -3.0804, 0.8897, 6.1087, -3.2212, 0.8897, 6.1087, -3.2212, 1.1814, 6.191, -3.0804, 1.1934999, 6.2078, -3.1213999, 0.8897, 6.1087, -3.2212, 1.1934999, 6.2078, -3.1213999, 0.88299996, 6.1492, -3.2417998, 0.88299996, 6.1492, -3.2417998, 1.1934999, 6.2078, -3.1213999, 1.1888, 6.2482, -3.1425998, 0.88299996, 6.1492, -3.2417998, 1.1888, 6.2482, -3.1425998, 0.8655, 6.1896996, -3.2289999, 0.8655, 6.1896996, -3.2289999, 1.1888, 6.2482, -3.1425998, 1.1702, 6.2886996, -3.1315, 0.8655, 6.1896996, -3.2289999, 1.1702, 6.2886996, -3.1315, 0.84739995, 6.2065, -3.1903, 0.84739995, 6.2065, -3.1903, 1.1702, 6.2886996, -3.1315, 1.1485, 6.3055, -3.0946999, 0.84739995, 6.2065, -3.1903, 1.1485, 6.3055, -3.0946999, 0.8394, 6.1896996, -3.1483, 0.8394, 6.1896996, -3.1483, 1.1485, 6.3055, -3.0946999, 1.1364, 6.2886996, -3.0535998, 0.8394, 6.1896996, -3.1483, 1.1364, 6.2886996, -3.0535998, 0.8461, 6.1492, -3.1276999, 0.8461, 6.1492, -3.1276999, 1.1364, 6.2886996, -3.0535998, 1.1410999, 6.2482, -3.0325, 1.1410999, 6.2482, -3.0325, 1.4257, 6.3473, -2.9095, 1.1596999, 6.2078, -3.0435998, 1.1596999, 6.2078, -3.0435998, 1.4257, 6.3473, -2.9095, 1.4453, 6.3068, -2.9187999, 1.1596999, 6.2078, -3.0435998, 1.4453, 6.3068, -2.9187999, 1.1814, 6.191, -3.0804, 1.1814, 6.191, -3.0804, 1.4453, 6.3068, -2.9187999, 1.4704, 6.29, -2.9534, 1.1814, 6.191, -3.0804, 1.4704, 6.29, -2.9534, 1.1934999, 6.2078, -3.1213999, 1.1934999, 6.2078, -3.1213999, 1.4704, 6.29, -2.9534, 1.4863, 6.3068, -2.9931, 1.1934999, 6.2078, -3.1213999, 1.4863, 6.3068, -2.9931, 1.1888, 6.2482, -3.1425998, 1.1888, 6.2482, -3.1425998, 1.4863, 6.3068, -2.9931, 1.4836999, 6.3473, -3.0146, 1.1888, 6.2482, -3.1425998, 1.4836999, 6.3473, -3.0146, 1.1702, 6.2886996, -3.1315, 1.1702, 6.2886996, -3.1315, 1.4836999, 6.3473, -3.0146, 1.4641, 6.3876996, -3.0052998, 1.1702, 6.2886996, -3.1315, 1.4641, 6.3876996, -3.0052998, 1.1485, 6.3055, -3.0946999, 1.1485, 6.3055, -3.0946999, 1.4641, 6.3876996, -3.0052998, 1.439, 6.4045, -2.9707, 1.1485, 6.3055, -3.0946999, 1.439, 6.4045, -2.9707, 1.1364, 6.2886996, -3.0535998, 1.1364, 6.2886996, -3.0535998, 1.439, 6.4045, -2.9707, 1.4231, 6.3876996, -2.9311, 1.1364, 6.2886996, -3.0535998, 1.4231, 6.3876996, -2.9311, 1.1410999, 6.2482, -3.0325, 1.1410999, 6.2482, -3.0325, 1.4231, 6.3876996, -2.9311, 1.4257, 6.3473, -2.9095, 1.4257, 6.3473, -2.9095, 1.6973, 6.4463, -2.76, 1.4453, 6.3068, -2.9187999, 1.4453, 6.3068, -2.9187999, 1.6973, 6.4463, -2.76, 1.7177, 6.4058, -2.7673, 1.4453, 6.3068, -2.9187999, 1.7177, 6.4058, -2.7673, 1.4704, 6.29, -2.9534, 1.4704, 6.29, -2.9534, 1.7177, 6.4058, -2.7673, 1.7459999, 6.389, -2.7993, 1.4704, 6.29, -2.9534, 1.7459999, 6.389, -2.7993, 1.4863, 6.3068, -2.9931, 1.4863, 6.3068, -2.9931, 1.7459999, 6.389, -2.7993, 1.7656, 6.4058, -2.8372998, 1.4863, 6.3068, -2.9931, 1.7656, 6.4058, -2.8372998, 1.4836999, 6.3473, -3.0146, 1.4836999, 6.3473, -3.0146, 1.7656, 6.4058, -2.8372998, 1.765, 6.4463, -2.859, 1.4836999, 6.3473, -3.0146, 1.765, 6.4463, -2.859, 1.4641, 6.3876996, -3.0052998, 1.4641, 6.3876996, -3.0052998, 1.765, 6.4463, -2.859, 1.7445999, 6.4867997, -2.8516998, 1.4641, 6.3876996, -3.0052998, 1.7445999, 6.4867997, -2.8516998, 1.439, 6.4045, -2.9707, 1.439, 6.4045, -2.9707, 1.7445999, 6.4867997, -2.8516998, 1.7163, 6.5035, -2.8195999, 1.439, 6.4045, -2.9707, 1.7163, 6.5035, -2.8195999, 1.4231, 6.3876996, -2.9311, 1.4231, 6.3876996, -2.9311, 1.7163, 6.5035, -2.8195999, 1.6967, 6.4867997, -2.7816, 1.4231, 6.3876996, -2.9311, 1.6967, 6.4867997, -2.7816, 1.4257, 6.3473, -2.9095, 1.4257, 6.3473, -2.9095, 1.6967, 6.4867997, -2.7816, 1.6973, 6.4463, -2.76, 1.6973, 6.4463, -2.76, 1.9533, 6.5453, -2.5851, 1.7177, 6.4058, -2.7673, 1.7177, 6.4058, -2.7673, 1.9533, 6.5453, -2.5851, 1.9742999, 6.5048, -2.5904999, 1.7177, 6.4058, -2.7673, 1.9742999, 6.5048, -2.5904999, 1.7459999, 6.389, -2.7993, 1.7459999, 6.389, -2.7993, 1.9742999, 6.5048, -2.5904999, 2.0054998, 6.4881, -2.6195998, 1.7459999, 6.389, -2.7993, 2.0054998, 6.4881, -2.6195998, 1.7656, 6.4058, -2.8372998, 1.7656, 6.4058, -2.8372998, 2.0054998, 6.4881, -2.6195998, 2.0286999, 6.5048, -2.6555998, 1.7656, 6.4058, -2.8372998, 2.0286999, 6.5048, -2.6555998, 1.765, 6.4463, -2.859, 1.765, 6.4463, -2.859, 2.0286999, 6.5048, -2.6555998, 2.0302, 6.5453, -2.6771998, 1.765, 6.4463, -2.859, 2.0302, 6.5453, -2.6771998, 1.7445999, 6.4867997, -2.8516998, 1.7445999, 6.4867997, -2.8516998, 2.0302, 6.5453, -2.6771998, 2.0091999, 6.5857997, -2.6719, 1.7445999, 6.4867997, -2.8516998, 2.0091999, 6.5857997, -2.6719, 1.7163, 6.5035, -2.8195999, 1.7163, 6.5035, -2.8195999, 2.0091999, 6.5857997, -2.6719, 1.9779999, 6.6025996, -2.6427, 1.7163, 6.5035, -2.8195999, 1.9779999, 6.6025996, -2.6427, 1.6967, 6.4867997, -2.7816, 1.6967, 6.4867997, -2.7816, 1.9779999, 6.6025996, -2.6427, 1.9548, 6.5857997, -2.6067, 1.6967, 6.4867997, -2.7816, 1.9548, 6.5857997, -2.6067, 1.6973, 6.4463, -2.76, 1.6973, 6.4463, -2.76, 1.9548, 6.5857997, -2.6067, 1.9533, 6.5453, -2.5851, 1.9533, 6.5453, -2.5851, 2.1914, 6.6443, -2.3866, 1.9742999, 6.5048, -2.5904999, 1.9742999, 6.5048, -2.5904999, 2.1914, 6.6443, -2.3866, 2.2128, 6.6039, -2.3899, 1.9742999, 6.5048, -2.5904999, 2.2128, 6.6039, -2.3899, 2.0054998, 6.4881, -2.6195998, 2.0054998, 6.4881, -2.6195998, 2.2128, 6.6039, -2.3899, 2.2467, 6.5871, -2.416, 2.0054998, 6.4881, -2.6195998, 2.2467, 6.5871, -2.416, 2.0286999, 6.5048, -2.6555998, 2.0286999, 6.5048, -2.6555998, 2.2467, 6.5871, -2.416, 2.2732, 6.6039, -2.4494998, 2.0286999, 6.5048, -2.6555998, 2.2732, 6.6039, -2.4494998, 2.0302, 6.5453, -2.6771998, 2.0302, 6.5453, -2.6771998, 2.2732, 6.6039, -2.4494998, 2.2768, 6.6443, -2.4708998, 2.0302, 6.5453, -2.6771998, 2.2768, 6.6443, -2.4708998, 2.0091999, 6.5857997, -2.6719, 2.0091999, 6.5857997, -2.6719, 2.2768, 6.6443, -2.4708998, 2.2553, 6.6847997, -2.4675999, 2.0091999, 6.5857997, -2.6719, 2.2553, 6.6847997, -2.4675999, 1.9779999, 6.6025996, -2.6427, 1.9779999, 6.6025996, -2.6427, 2.2553, 6.6847997, -2.4675999, 2.2215, 6.7015996, -2.4415, 1.9779999, 6.6025996, -2.6427, 2.2215, 6.7015996, -2.4415, 1.9548, 6.5857997, -2.6067, 1.9548, 6.5857997, -2.6067, 2.2215, 6.7015996, -2.4415, 2.195, 6.6847997, -2.408, 1.9548, 6.5857997, -2.6067, 2.195, 6.6847997, -2.408, 1.9533, 6.5453, -2.5851, 1.9533, 6.5453, -2.5851, 2.195, 6.6847997, -2.408, 2.1914, 6.6443, -2.3866, 2.1914, 6.6443, -2.3866, 2.4095, 6.7433996, -2.1662, 2.2128, 6.6039, -2.3899, 2.2128, 6.6039, -2.3899, 2.4095, 6.7433996, -2.1662, 2.4311, 6.7029, -2.1675, 2.2128, 6.6039, -2.3899, 2.4311, 6.7029, -2.1675, 2.2467, 6.5871, -2.416, 2.2467, 6.5871, -2.416, 2.4311, 6.7029, -2.1675, 2.4673, 6.6861, -2.1901999, 2.2467, 6.5871, -2.416, 2.4673, 6.6861, -2.1901999, 2.2732, 6.6039, -2.4494998, 2.2732, 6.6039, -2.4494998, 2.4673, 6.6861, -2.1901999, 2.4968998, 6.7029, -2.2210999, 2.2732, 6.6039, -2.4494998, 2.4968998, 6.7029, -2.2210999, 2.2768, 6.6443, -2.4708998, 2.2768, 6.6443, -2.4708998, 2.4968998, 6.7029, -2.2210999, 2.5024998, 6.7433996, -2.2419999, 2.2768, 6.6443, -2.4708998, 2.5024998, 6.7433996, -2.2419999, 2.2553, 6.6847997, -2.4675999, 2.2553, 6.6847997, -2.4675999, 2.5024998, 6.7433996, -2.2419999, 2.4809, 6.7837996, -2.2408, 2.2553, 6.6847997, -2.4675999, 2.4809, 6.7837996, -2.2408, 2.2215, 6.7015996, -2.4415, 2.2215, 6.7015996, -2.4415, 2.4809, 6.7837996, -2.2408, 2.4445999, 6.8006, -2.218, 2.2215, 6.7015996, -2.4415, 2.4445999, 6.8006, -2.218, 2.195, 6.6847997, -2.408, 2.195, 6.6847997, -2.408, 2.4445999, 6.8006, -2.218, 2.4150999, 6.7837996, -2.1871998, 2.195, 6.6847997, -2.408, 2.4150999, 6.7837996, -2.1871998, 2.1914, 6.6443, -2.3866, 2.1914, 6.6443, -2.3866, 2.4150999, 6.7837996, -2.1871998, 2.4095, 6.7433996, -2.1662, 2.4095, 6.7433996, -2.1662, 2.6055, 6.8423996, -1.926, 2.4311, 6.7029, -2.1675, 2.4311, 6.7029, -2.1675, 2.6055, 6.8423996, -1.926, 2.6271, 6.8019, -1.9252, 2.4311, 6.7029, -2.1675, 2.6271, 6.8019, -1.9252, 2.4673, 6.6861, -2.1901999, 2.4673, 6.6861, -2.1901999, 2.6271, 6.8019, -1.9252, 2.6654, 6.7851, -1.9444, 2.4673, 6.6861, -2.1901999, 2.6654, 6.7851, -1.9444, 2.4968998, 6.7029, -2.2210999, 2.4968998, 6.7029, -2.2210999, 2.6654, 6.7851, -1.9444, 2.6977, 6.8019, -1.9722999, 2.4968998, 6.7029, -2.2210999, 2.6977, 6.8019, -1.9722999, 2.5024998, 6.7433996, -2.2419999, 2.5024998, 6.7433996, -2.2419999, 2.6977, 6.8019, -1.9722999, 2.7052999, 6.8423996, -1.9926, 2.5024998, 6.7433996, -2.2419999, 2.7052999, 6.8423996, -1.9926, 2.4809, 6.7837996, -2.2408, 2.4809, 6.7837996, -2.2408, 2.7052999, 6.8423996, -1.9926, 2.6836998, 6.8828998, -1.9934, 2.4809, 6.7837996, -2.2408, 2.6836998, 6.8828998, -1.9934, 2.4445999, 6.8006, -2.218, 2.4445999, 6.8006, -2.218, 2.6836998, 6.8828998, -1.9934, 2.6454, 6.8996, -1.9741999, 2.4445999, 6.8006, -2.218, 2.6454, 6.8996, -1.9741999, 2.4150999, 6.7837996, -2.1871998, 2.4150999, 6.7837996, -2.1871998, 2.6454, 6.8996, -1.9741999, 2.6131, 6.8828998, -1.9462999, 2.4150999, 6.7837996, -2.1871998, 2.6131, 6.8828998, -1.9462999, 2.4095, 6.7433996, -2.1662, 2.4095, 6.7433996, -2.1662, 2.6131, 6.8828998, -1.9462999, 2.6055, 6.8423996, -1.926, 2.6055, 6.8423996, -1.926, 2.7775998, 6.9414, -1.6682, 2.6271, 6.8019, -1.9252, 2.6271, 6.8019, -1.9252, 2.7775998, 6.9414, -1.6682, 2.7991, 6.9009, -1.6653, 2.6271, 6.8019, -1.9252, 2.7991, 6.9009, -1.6653, 2.6654, 6.7851, -1.9444, 2.6654, 6.7851, -1.9444, 2.7991, 6.9009, -1.6653, 2.839, 6.8841996, -1.6807, 2.6654, 6.7851, -1.9444, 2.839, 6.8841996, -1.6807, 2.6977, 6.8019, -1.9722999, 2.6977, 6.8019, -1.9722999, 2.839, 6.8841996, -1.6807, 2.8739, 6.9009, -1.7054, 2.6977, 6.8019, -1.9722999, 2.8739, 6.9009, -1.7054, 2.7052999, 6.8423996, -1.9926, 2.7052999, 6.8423996, -1.9926, 2.8739, 6.9009, -1.7054, 2.8834, 6.9414, -1.7249, 2.7052999, 6.8423996, -1.9926, 2.8834, 6.9414, -1.7249, 2.6836998, 6.8828998, -1.9934, 2.6836998, 6.8828998, -1.9934, 2.8834, 6.9414, -1.7249, 2.8618999, 6.9818997, -1.7278, 2.6836998, 6.8828998, -1.9934, 2.8618999, 6.9818997, -1.7278, 2.6454, 6.8996, -1.9741999, 2.6454, 6.8996, -1.9741999, 2.8618999, 6.9818997, -1.7278, 2.822, 6.9986997, -1.7124, 2.6454, 6.8996, -1.9741999, 2.822, 6.9986997, -1.7124, 2.6131, 6.8828998, -1.9462999, 2.6131, 6.8828998, -1.9462999, 2.822, 6.9986997, -1.7124, 2.7870998, 6.9818997, -1.6876999, 2.6131, 6.8828998, -1.9462999, 2.7870998, 6.9818997, -1.6876999, 2.6055, 6.8423996, -1.926, 2.6055, 6.8423996, -1.926, 2.7870998, 6.9818997, -1.6876999, 2.7775998, 6.9414, -1.6682, 2.7775998, 6.9414, -1.6682, 2.9243, 7.0404, -1.3951, 2.7991, 6.9009, -1.6653, 2.7991, 6.9009, -1.6653, 2.9243, 7.0404, -1.3951, 2.9455, 6.9999, -1.3902, 2.7991, 6.9009, -1.6653, 2.9455, 6.9999, -1.3902, 2.839, 6.8841996, -1.6807, 2.839, 6.8841996, -1.6807, 2.9455, 6.9999, -1.3902, 2.9866, 6.9831996, -1.4017, 2.839, 6.8841996, -1.6807, 2.9866, 6.9831996, -1.4017, 2.8739, 6.9009, -1.7054, 2.8739, 6.9009, -1.7054, 2.9866, 6.9831996, -1.4017, 3.0237, 6.9999, -1.4229, 2.8739, 6.9009, -1.7054, 3.0237, 6.9999, -1.4229, 2.8834, 6.9414, -1.7249, 2.8834, 6.9414, -1.7249, 3.0237, 6.9999, -1.4229, 3.0349998, 7.0404, -1.4413999, 2.8834, 6.9414, -1.7249, 3.0349998, 7.0404, -1.4413999, 2.8618999, 6.9818997, -1.7278, 2.8618999, 6.9818997, -1.7278, 3.0349998, 7.0404, -1.4413999, 3.0139, 7.0808997, -1.4462999, 2.8618999, 6.9818997, -1.7278, 3.0139, 7.0808997, -1.4462999, 2.822, 6.9986997, -1.7124, 2.822, 6.9986997, -1.7124, 3.0139, 7.0808997, -1.4462999, 2.9728, 7.0976996, -1.4347999, 2.822, 6.9986997, -1.7124, 2.9728, 7.0976996, -1.4347999, 2.7870998, 6.9818997, -1.6876999, 2.7870998, 6.9818997, -1.6876999, 2.9728, 7.0976996, -1.4347999, 2.9357, 7.0808997, -1.4136, 2.7870998, 6.9818997, -1.6876999, 2.9357, 7.0808997, -1.4136, 2.7775998, 6.9414, -1.6682, 2.7775998, 6.9414, -1.6682, 2.9357, 7.0808997, -1.4136, 2.9243, 7.0404, -1.3951, 2.9243, 7.0404, -1.3951, 3.0442998, 7.1394997, -1.1092, 2.9455, 6.9999, -1.3902, 2.9455, 6.9999, -1.3902, 3.0442998, 7.1394997, -1.1092, 3.0648, 7.099, -1.1022999, 2.9455, 6.9999, -1.3902, 3.0648, 7.099, -1.1022999, 2.9866, 6.9831996, -1.4017, 2.9866, 6.9831996, -1.4017, 3.0648, 7.099, -1.1022999, 3.1069, 7.0822, -1.1098, 2.9866, 6.9831996, -1.4017, 3.1069, 7.0822, -1.1098, 3.0237, 6.9999, -1.4229, 3.0237, 6.9999, -1.4229, 3.1069, 7.0822, -1.1098, 3.1459, 7.099, -1.1273999, 3.0237, 6.9999, -1.4229, 3.1459, 7.099, -1.1273999, 3.0349998, 7.0404, -1.4413999, 3.0349998, 7.0404, -1.4413999, 3.1459, 7.099, -1.1273999, 3.1589, 7.1394997, -1.1446999, 3.0349998, 7.0404, -1.4413999, 3.1589, 7.1394997, -1.1446999, 3.0139, 7.0808997, -1.4462999, 3.0139, 7.0808997, -1.4462999, 3.1589, 7.1394997, -1.1446999, 3.1383998, 7.1798997, -1.1517, 3.0139, 7.0808997, -1.4462999, 3.1383998, 7.1798997, -1.1517, 2.9728, 7.0976996, -1.4347999, 2.9728, 7.0976996, -1.4347999, 3.1383998, 7.1798997, -1.1517, 3.0963, 7.1966996, -1.1441, 2.9728, 7.0976996, -1.4347999, 3.0963, 7.1966996, -1.1441, 2.9357, 7.0808997, -1.4136, 2.9357, 7.0808997, -1.4136, 3.0963, 7.1966996, -1.1441, 3.0572999, 7.1798997, -1.1265, 2.9357, 7.0808997, -1.4136, 3.0572999, 7.1798997, -1.1265, 2.9243, 7.0404, -1.3951, 2.9243, 7.0404, -1.3951, 3.0572999, 7.1798997, -1.1265, 3.0442998, 7.1394997, -1.1092, 3.0442998, 7.1394997, -1.1092, 3.1364, 7.2384996, -0.8132, 3.0648, 7.099, -1.1022999, 3.0648, 7.099, -1.1022999, 3.1364, 7.2384996, -0.8132, 3.1562, 7.198, -0.80429995, 3.0648, 7.099, -1.1022999, 3.1562, 7.198, -0.80429995, 3.1069, 7.0822, -1.1098, 3.1069, 7.0822, -1.1098, 3.1562, 7.198, -0.80429995, 3.1987998, 7.1812, -0.8078, 3.1069, 7.0822, -1.1098, 3.1987998, 7.1812, -0.8078, 3.1459, 7.099, -1.1273999, 3.1459, 7.099, -1.1273999, 3.1987998, 7.1812, -0.8078, 3.2391999, 7.198, -0.82159996, 3.1459, 7.099, -1.1273999, 3.2391999, 7.198, -0.82159996, 3.1589, 7.1394997, -1.1446999, 3.1589, 7.1394997, -1.1446999, 3.2391999, 7.198, -0.82159996, 3.2538998, 7.2384996, -0.8376, 3.1589, 7.1394997, -1.1446999, 3.2538998, 7.2384996, -0.8376, 3.1383998, 7.1798997, -1.1517, 3.1383998, 7.1798997, -1.1517, 3.2538998, 7.2384996, -0.8376, 3.2340999, 7.279, -0.84639996, 3.1383998, 7.1798997, -1.1517, 3.2340999, 7.279, -0.84639996, 3.0963, 7.1966996, -1.1441, 3.0963, 7.1966996, -1.1441, 3.2340999, 7.279, -0.84639996, 3.1915, 7.2956996, -0.843, 3.0963, 7.1966996, -1.1441, 3.1915, 7.2956996, -0.843, 3.0572999, 7.1798997, -1.1265, 3.0572999, 7.1798997, -1.1265, 3.1915, 7.2956996, -0.843, 3.151, 7.279, -0.82919997, 3.0572999, 7.1798997, -1.1265, 3.151, 7.279, -0.82919997, 3.0442998, 7.1394997, -1.1092, 3.0442998, 7.1394997, -1.1092, 3.151, 7.279, -0.82919997, 3.1364, 7.2384996, -0.8132, 3.1364, 7.2384996, -0.8132, 3.1996999, 7.3374996, -0.5097, 3.1562, 7.198, -0.80429995, 3.1562, 7.198, -0.80429995, 3.1996999, 7.3374996, -0.5097, 3.2186, 7.297, -0.49899998, 3.1562, 7.198, -0.80429995, 3.2186, 7.297, -0.49899998, 3.1987998, 7.1812, -0.8078, 3.1987998, 7.1812, -0.8078, 3.2186, 7.297, -0.49899998, 3.2612998, 7.2802, -0.49839997, 3.1987998, 7.1812, -0.8078, 3.2612998, 7.2802, -0.49839997, 3.2391999, 7.198, -0.82159996, 3.2391999, 7.198, -0.82159996, 3.2612998, 7.2802, -0.49839997, 3.3028998, 7.297, -0.5082, 3.2391999, 7.198, -0.82159996, 3.3028998, 7.297, -0.5082, 3.2538998, 7.2384996, -0.8376, 3.2538998, 7.2384996, -0.8376, 3.3028998, 7.297, -0.5082, 3.319, 7.3374996, -0.52279997, 3.2538998, 7.2384996, -0.8376, 3.319, 7.3374996, -0.52279997, 3.2340999, 7.279, -0.84639996, 3.2340999, 7.279, -0.84639996, 3.319, 7.3374996, -0.52279997, 3.3002, 7.378, -0.5335, 3.2340999, 7.279, -0.84639996, 3.3002, 7.378, -0.5335, 3.1915, 7.2956996, -0.843, 3.1915, 7.2956996, -0.843, 3.3002, 7.378, -0.5335, 3.2574, 7.3947997, -0.5341, 3.1915, 7.2956996, -0.843, 3.2574, 7.3947997, -0.5341, 3.151, 7.279, -0.82919997, 3.151, 7.279, -0.82919997, 3.2574, 7.3947997, -0.5341, 3.2157998, 7.378, -0.52419996, 3.151, 7.279, -0.82919997, 3.2157998, 7.378, -0.52419996, 3.1364, 7.2384996, -0.8132, 3.1364, 7.2384996, -0.8132, 3.2157998, 7.378, -0.52419996, 3.1996999, 7.3374996, -0.5097)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_06k1l"]
+_surfaces = [{
+"aabb": AABB(0, 0, 0, 7, 15, 20),
+"format": 34359738375,
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 486,
+"vertex_data": PackedByteArray("AAAAAAAAQD8AAAAAAADgQAAAQD8AAAAAAAAAAAAAQD8AAIA/AADgQAAAQD8AAIA/AAAAAAAAQD8AAIA/AADgQAAAQD8AAAAAAADgQAAAAAAAAAAAAADgQAAAQD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAQD8AAAAAAAAAAAAAAAAAAAAAAADgQAAAQD8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAQD8AAAAAAAAAAAAAAAAAAIA/AAAAAAAAQD8AAIA/AAAAAAAAAAAAAIA/AAAAAAAAQD8AAAAAAADgQAAAAAAAAIA/AADgQAAAQD8AAIA/AADgQAAAAAAAAAAAAADgQAAAQD8AAAAAAADgQAAAAAAAAAAAAADgQAAAQD8AAIA/AAAAAAAAwD8AAIA/AADgQAAAwD8AAIA/AAAAAAAAwD8AAABAAADgQAAAwD8AAABAAAAAAAAAwD8AAABAAADgQAAAwD8AAIA/AADgQAAAQD8AAIA/AADgQAAAwD8AAIA/AAAAAAAAQD8AAIA/AAAAAAAAwD8AAIA/AAAAAAAAQD8AAIA/AADgQAAAwD8AAIA/AAAAAAAAAAAAAIA/AAAAAAAAwD8AAIA/AAAAAAAAAAAAAABAAAAAAAAAwD8AAABAAAAAAAAAAAAAAABAAAAAAAAAwD8AAIA/AADgQAAAAAAAAABAAADgQAAAwD8AAABAAADgQAAAAAAAAIA/AADgQAAAwD8AAIA/AADgQAAAAAAAAIA/AADgQAAAwD8AAABAAAAAAAAAEEAAAABAAADgQAAAEEAAAABAAAAAAAAAEEAAAEBAAADgQAAAEEAAAEBAAAAAAAAAEEAAAEBAAADgQAAAEEAAAABAAADgQAAAwD8AAABAAADgQAAAEEAAAABAAAAAAAAAwD8AAABAAAAAAAAAEEAAAABAAAAAAAAAwD8AAABAAADgQAAAEEAAAABAAAAAAAAAAAAAAABAAAAAAAAAEEAAAABAAAAAAAAAAAAAAEBAAAAAAAAAEEAAAEBAAAAAAAAAAAAAAEBAAAAAAAAAEEAAAABAAADgQAAAAAAAAEBAAADgQAAAEEAAAEBAAADgQAAAAAAAAABAAADgQAAAEEAAAABAAADgQAAAAAAAAABAAADgQAAAEEAAAEBAAAAAAAAAQEAAAEBAAADgQAAAQEAAAEBAAAAAAAAAQEAAAIBAAADgQAAAQEAAAIBAAAAAAAAAQEAAAIBAAADgQAAAQEAAAEBAAADgQAAAEEAAAEBAAADgQAAAQEAAAEBAAAAAAAAAEEAAAEBAAAAAAAAAQEAAAEBAAAAAAAAAEEAAAEBAAADgQAAAQEAAAEBAAAAAAAAAAAAAAEBAAAAAAAAAQEAAAEBAAAAAAAAAAAAAAIBAAAAAAAAAQEAAAIBAAAAAAAAAAAAAAIBAAAAAAAAAQEAAAEBAAADgQAAAAAAAAIBAAADgQAAAQEAAAIBAAADgQAAAAAAAAEBAAADgQAAAQEAAAEBAAADgQAAAAAAAAEBAAADgQAAAQEAAAIBAAAAAAAAAcEAAAIBAAADgQAAAcEAAAIBAAAAAAAAAcEAAAKBAAADgQAAAcEAAAKBAAAAAAAAAcEAAAKBAAADgQAAAcEAAAIBAAADgQAAAQEAAAIBAAADgQAAAcEAAAIBAAAAAAAAAQEAAAIBAAAAAAAAAcEAAAIBAAAAAAAAAQEAAAIBAAADgQAAAcEAAAIBAAAAAAAAAAAAAAIBAAAAAAAAAcEAAAIBAAAAAAAAAAAAAAKBAAAAAAAAAcEAAAKBAAAAAAAAAAAAAAKBAAAAAAAAAcEAAAIBAAADgQAAAAAAAAKBAAADgQAAAcEAAAKBAAADgQAAAAAAAAIBAAADgQAAAcEAAAIBAAADgQAAAAAAAAIBAAADgQAAAcEAAAKBAAAAAAAAAkEAAAKBAAADgQAAAkEAAAKBAAAAAAAAAkEAAAMBAAADgQAAAkEAAAMBAAAAAAAAAkEAAAMBAAADgQAAAkEAAAKBAAADgQAAAcEAAAKBAAADgQAAAkEAAAKBAAAAAAAAAcEAAAKBAAAAAAAAAkEAAAKBAAAAAAAAAcEAAAKBAAADgQAAAkEAAAKBAAAAAAAAAAAAAAKBAAAAAAAAAkEAAAKBAAAAAAAAAAAAAAMBAAAAAAAAAkEAAAMBAAAAAAAAAAAAAAMBAAAAAAAAAkEAAAKBAAADgQAAAAAAAAMBAAADgQAAAkEAAAMBAAADgQAAAAAAAAKBAAADgQAAAkEAAAKBAAADgQAAAAAAAAKBAAADgQAAAkEAAAMBAAAAAAAAAqEAAAMBAAADgQAAAqEAAAMBAAAAAAAAAqEAAAOBAAADgQAAAqEAAAOBAAAAAAAAAqEAAAOBAAADgQAAAqEAAAMBAAADgQAAAkEAAAMBAAADgQAAAqEAAAMBAAAAAAAAAkEAAAMBAAAAAAAAAqEAAAMBAAAAAAAAAkEAAAMBAAADgQAAAqEAAAMBAAAAAAAAAAAAAAMBAAAAAAAAAqEAAAMBAAAAAAAAAAAAAAOBAAAAAAAAAqEAAAOBAAAAAAAAAAAAAAOBAAAAAAAAAqEAAAMBAAADgQAAAAAAAAOBAAADgQAAAqEAAAOBAAADgQAAAAAAAAMBAAADgQAAAqEAAAMBAAADgQAAAAAAAAMBAAADgQAAAqEAAAOBAAAAAAAAAwEAAAOBAAADgQAAAwEAAAOBAAAAAAAAAwEAAAABBAADgQAAAwEAAAABBAAAAAAAAwEAAAABBAADgQAAAwEAAAOBAAADgQAAAqEAAAOBAAADgQAAAwEAAAOBAAAAAAAAAqEAAAOBAAAAAAAAAwEAAAOBAAAAAAAAAqEAAAOBAAADgQAAAwEAAAOBAAAAAAAAAAAAAAOBAAAAAAAAAwEAAAOBAAAAAAAAAAAAAAABBAAAAAAAAwEAAAABBAAAAAAAAAAAAAABBAAAAAAAAwEAAAOBAAADgQAAAAAAAAABBAADgQAAAwEAAAABBAADgQAAAAAAAAOBAAADgQAAAwEAAAOBAAADgQAAAAAAAAOBAAADgQAAAwEAAAABBAAAAAAAA2EAAAABBAADgQAAA2EAAAABBAAAAAAAA2EAAABBBAADgQAAA2EAAABBBAAAAAAAA2EAAABBBAADgQAAA2EAAAABBAADgQAAAwEAAAABBAADgQAAA2EAAAABBAAAAAAAAwEAAAABBAAAAAAAA2EAAAABBAAAAAAAAwEAAAABBAADgQAAA2EAAAABBAAAAAAAAAAAAAABBAAAAAAAA2EAAAABBAAAAAAAAAAAAABBBAAAAAAAA2EAAABBBAAAAAAAAAAAAABBBAAAAAAAA2EAAAABBAADgQAAAAAAAABBBAADgQAAA2EAAABBBAADgQAAAAAAAAABBAADgQAAA2EAAAABBAADgQAAAAAAAAABBAADgQAAA2EAAABBBAAAAAAAA8EAAABBBAADgQAAA8EAAABBBAAAAAAAA8EAAACBBAADgQAAA8EAAACBBAAAAAAAA8EAAACBBAADgQAAA8EAAABBBAADgQAAA2EAAABBBAADgQAAA8EAAABBBAAAAAAAA2EAAABBBAAAAAAAA8EAAABBBAAAAAAAA2EAAABBBAADgQAAA8EAAABBBAAAAAAAAAAAAABBBAAAAAAAA8EAAABBBAAAAAAAAAAAAACBBAAAAAAAA8EAAACBBAAAAAAAAAAAAACBBAAAAAAAA8EAAABBBAADgQAAAAAAAACBBAADgQAAA8EAAACBBAADgQAAAAAAAABBBAADgQAAA8EAAABBBAADgQAAAAAAAABBBAADgQAAA8EAAACBBAAAAAAAABEEAACBBAADgQAAABEEAACBBAAAAAAAABEEAADBBAADgQAAABEEAADBBAAAAAAAABEEAADBBAADgQAAABEEAACBBAADgQAAA8EAAACBBAADgQAAABEEAACBBAAAAAAAA8EAAACBBAAAAAAAABEEAACBBAAAAAAAA8EAAACBBAADgQAAABEEAACBBAAAAAAAAAAAAACBBAAAAAAAABEEAACBBAAAAAAAAAAAAADBBAAAAAAAABEEAADBBAAAAAAAAAAAAADBBAAAAAAAABEEAACBBAADgQAAAAAAAADBBAADgQAAABEEAADBBAADgQAAAAAAAACBBAADgQAAABEEAACBBAADgQAAAAAAAACBBAADgQAAABEEAADBBAAAAAAAAEEEAADBBAADgQAAAEEEAADBBAAAAAAAAEEEAAEBBAADgQAAAEEEAAEBBAAAAAAAAEEEAAEBBAADgQAAAEEEAADBBAADgQAAABEEAADBBAADgQAAAEEEAADBBAAAAAAAABEEAADBBAAAAAAAAEEEAADBBAAAAAAAABEEAADBBAADgQAAAEEEAADBBAAAAAAAAAAAAADBBAAAAAAAAEEEAADBBAAAAAAAAAAAAAEBBAAAAAAAAEEEAAEBBAAAAAAAAAAAAAEBBAAAAAAAAEEEAADBBAADgQAAAAAAAAEBBAADgQAAAEEEAAEBBAADgQAAAAAAAADBBAADgQAAAEEEAADBBAADgQAAAAAAAADBBAADgQAAAEEEAAEBBAAAAAAAAHEEAAEBBAADgQAAAHEEAAEBBAAAAAAAAHEEAAFBBAADgQAAAHEEAAFBBAAAAAAAAHEEAAFBBAADgQAAAHEEAAEBBAADgQAAAEEEAAEBBAADgQAAAHEEAAEBBAAAAAAAAEEEAAEBBAAAAAAAAHEEAAEBBAAAAAAAAEEEAAEBBAADgQAAAHEEAAEBBAAAAAAAAAAAAAEBBAAAAAAAAHEEAAEBBAAAAAAAAAAAAAFBBAAAAAAAAHEEAAFBBAAAAAAAAAAAAAFBBAAAAAAAAHEEAAEBBAADgQAAAAAAAAFBBAADgQAAAHEEAAFBBAADgQAAAAAAAAEBBAADgQAAAHEEAAEBBAADgQAAAAAAAAEBBAADgQAAAHEEAAFBBAAAAAAAAKEEAAFBBAADgQAAAKEEAAFBBAAAAAAAAKEEAAGBBAADgQAAAKEEAAGBBAAAAAAAAKEEAAGBBAADgQAAAKEEAAFBBAADgQAAAHEEAAFBBAADgQAAAKEEAAFBBAAAAAAAAHEEAAFBBAAAAAAAAKEEAAFBBAAAAAAAAHEEAAFBBAADgQAAAKEEAAFBBAAAAAAAAAAAAAFBBAAAAAAAAKEEAAFBBAAAAAAAAAAAAAGBBAAAAAAAAKEEAAGBBAAAAAAAAAAAAAGBBAAAAAAAAKEEAAFBBAADgQAAAAAAAAGBBAADgQAAAKEEAAGBBAADgQAAAAAAAAFBBAADgQAAAKEEAAFBBAADgQAAAAAAAAFBBAADgQAAAKEEAAGBBAAAAAAAANEEAAGBBAADgQAAANEEAAGBBAAAAAAAANEEAAHBBAADgQAAANEEAAHBBAAAAAAAANEEAAHBBAADgQAAANEEAAGBBAADgQAAAKEEAAGBBAADgQAAANEEAAGBBAAAAAAAAKEEAAGBBAAAAAAAANEEAAGBBAAAAAAAAKEEAAGBBAADgQAAANEEAAGBBAAAAAAAAAAAAAGBBAAAAAAAANEEAAGBBAAAAAAAAAAAAAHBBAAAAAAAANEEAAHBBAAAAAAAAAAAAAHBBAAAAAAAANEEAAGBBAADgQAAAAAAAAHBBAADgQAAANEEAAHBBAADgQAAAAAAAAGBBAADgQAAANEEAAGBBAADgQAAAAAAAAGBBAADgQAAANEEAAHBBAAAAAAAAQEEAAHBBAADgQAAAQEEAAHBBAAAAAAAAQEEAAIBBAADgQAAAQEEAAIBBAAAAAAAAQEEAAIBBAADgQAAAQEEAAHBBAADgQAAANEEAAHBBAADgQAAAQEEAAHBBAAAAAAAANEEAAHBBAAAAAAAAQEEAAHBBAAAAAAAANEEAAHBBAADgQAAAQEEAAHBBAAAAAAAAAAAAAHBBAAAAAAAAQEEAAHBBAAAAAAAAAAAAAIBBAAAAAAAAQEEAAIBBAAAAAAAAAAAAAIBBAAAAAAAAQEEAAHBBAADgQAAAAAAAAIBBAADgQAAAQEEAAIBBAADgQAAAAAAAAHBBAADgQAAAQEEAAHBBAADgQAAAAAAAAHBBAADgQAAAQEEAAIBBAAAAAAAATEEAAIBBAADgQAAATEEAAIBBAAAAAAAATEEAAIhBAADgQAAATEEAAIhBAAAAAAAATEEAAIhBAADgQAAATEEAAIBBAADgQAAAQEEAAIBBAADgQAAATEEAAIBBAAAAAAAAQEEAAIBBAAAAAAAATEEAAIBBAAAAAAAAQEEAAIBBAADgQAAATEEAAIBBAAAAAAAAAAAAAIBBAAAAAAAATEEAAIBBAAAAAAAAAAAAAIhBAAAAAAAATEEAAIhBAAAAAAAAAAAAAIhBAAAAAAAATEEAAIBBAADgQAAAAAAAAIhBAADgQAAATEEAAIhBAADgQAAAAAAAAIBBAADgQAAATEEAAIBBAADgQAAAAAAAAIBBAADgQAAATEEAAIhBAAAAAAAAWEEAAIhBAADgQAAAWEEAAIhBAAAAAAAAWEEAAJBBAADgQAAAWEEAAJBBAAAAAAAAWEEAAJBBAADgQAAAWEEAAIhBAADgQAAATEEAAIhBAADgQAAAWEEAAIhBAAAAAAAATEEAAIhBAAAAAAAAWEEAAIhBAAAAAAAATEEAAIhBAADgQAAAWEEAAIhBAAAAAAAAAAAAAIhBAAAAAAAAWEEAAIhBAAAAAAAAAAAAAJBBAAAAAAAAWEEAAJBBAAAAAAAAAAAAAJBBAAAAAAAAWEEAAIhBAADgQAAAAAAAAJBBAADgQAAAWEEAAJBBAADgQAAAAAAAAIhBAADgQAAAWEEAAIhBAADgQAAAAAAAAIhBAADgQAAAWEEAAJBBAAAAAAAAZEEAAJBBAADgQAAAZEEAAJBBAAAAAAAAZEEAAJhBAADgQAAAZEEAAJhBAAAAAAAAZEEAAJhBAADgQAAAZEEAAJBBAADgQAAAWEEAAJBBAADgQAAAZEEAAJBBAAAAAAAAWEEAAJBBAAAAAAAAZEEAAJBBAAAAAAAAWEEAAJBBAADgQAAAZEEAAJBBAAAAAAAAAAAAAJBBAAAAAAAAZEEAAJBBAAAAAAAAAAAAAJhBAAAAAAAAZEEAAJhBAAAAAAAAAAAAAJhBAAAAAAAAZEEAAJBBAADgQAAAAAAAAJhBAADgQAAAZEEAAJhBAADgQAAAAAAAAJBBAADgQAAAZEEAAJBBAADgQAAAAAAAAJBBAADgQAAAZEEAAJhBAAAAAAAAcEEAAJhBAADgQAAAcEEAAJhBAAAAAAAAcEEAAKBBAADgQAAAcEEAAKBBAAAAAAAAcEEAAKBBAADgQAAAcEEAAJhBAADgQAAAAAAAAJhBAADgQAAAcEEAAJhBAAAAAAAAAAAAAJhBAAAAAAAAcEEAAJhBAAAAAAAAAAAAAJhBAADgQAAAcEEAAJhBAAAAAAAAAAAAAKBBAAAAAAAAcEEAAKBBAADgQAAAAAAAAKBBAADgQAAAcEEAAKBBAADgQAAAAAAAAKBBAAAAAAAAcEEAAKBBAAAAAAAAAAAAAJhBAAAAAAAAcEEAAJhBAAAAAAAAAAAAAKBBAAAAAAAAcEEAAKBBAAAAAAAAAAAAAKBBAAAAAAAAcEEAAJhBAADgQAAAAAAAAKBBAADgQAAAcEEAAKBBAADgQAAAAAAAAJhBAADgQAAAcEEAAJhBAADgQAAAAAAAAJhBAADgQAAAcEEAAKBB/3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+//3///wAA/7//f///AAD/v/9///8AAP+//3///wAA/7//f///AAD/v/9///8AAP+///////9/AID//////38AgP//////fwCA//////9/AID//////38AgP//////fwCA/3//f/9/AID/f/9//38AgP9//3//fwCA/3//f/9/AID/f/9//38AgP9//3//fwCAAAD/f/9//78AAP9//3//vwAA/3//f/+/AAD/f/9//78AAP9//3//vwAA/3//f/+/////f/9//7////9//3//v////3//f/+/////f/9//7////9//3//v////3//f/+/")
+}]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_d8fr4"]
+
+[node name="World" type="Node" unique_id=297930392]
+
+[node name="OmniLight3D3" type="OmniLight3D" parent="." unique_id=740233650]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -18.123528, 19.015713, -28.794287)
+visible = false
+light_color = Color(0, 0.42900008, 0.99, 1)
+shadow_enabled = true
+omni_range = 49.10116
+omni_attenuation = 0.677
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1174154973]
+transform = Transform3D(-0.21091028, -0.67930883, 0.7028915, 0.30136672, 0.63885194, 0.70784616, -0.92988974, 0.3611201, 0.06998056, 0, 0, 0)
+visible = false
+shadow_enabled = true
+shadow_bias = 0.0
+shadow_normal_bias = 0.0
+shadow_reverse_cull_face = true
+directional_shadow_split_2 = 0.443
+directional_shadow_split_3 = 0.748
+directional_shadow_fade_start = 0.9
+directional_shadow_max_distance = 260.7
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1621021257]
+environment = SubResource("Environment_3f78f")
+
+[node name="Player" parent="." unique_id=1765428193 instance=ExtResource("1_62w18")]
+transform = Transform3D(-0.9967663, 0, 0.0803549, 0, 1, 0, -0.0803549, 0, -0.9967663, 0, 0.74881554, 0)
+
+[node name="Level" type="Node3D" parent="." unique_id=1844865616]
+
+[node name="Node3D" parent="Level" unique_id=1230471476 instance=ExtResource("3_k8do8")]
+transform = Transform3D(-0.5859517, 0, -0.8103461, 0, 1, 0, 0.8103461, 0, -0.5859517, 10.207886, 1.0361738, -44.938698)
+step_count = 40
+total_height = 6.5
+step_width = 3.0
+railing = false
+
+[node name="StepMesh0" type="MeshInstance3D" parent="Level/Node3D" unique_id=643357063]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 1.8, 0.08125, 0)
+mesh = SubResource("BoxMesh_eidgh")
+
+[node name="StepMesh1" type="MeshInstance3D" parent="Level/Node3D" unique_id=1848684309]
+transform = Transform3D(0.15643449, 0, 0.98768836, 0, 1, 0, -0.98768836, 0, 0.15643449, 1.7778391, 0.24375, 0.28158203)
+mesh = SubResource("BoxMesh_oe8m4")
+
+[node name="StepMesh2" type="MeshInstance3D" parent="Level/Node3D" unique_id=2143178359]
+transform = Transform3D(0.30901697, 0, 0.95105654, 0, 1, 0, -0.95105654, 0, 0.30901697, 1.7119018, 0.40625, 0.5562306)
+mesh = SubResource("BoxMesh_w47uh")
+
+[node name="StepMesh3" type="MeshInstance3D" parent="Level/Node3D" unique_id=404301577]
+transform = Transform3D(0.45399052, 0, 0.8910065, 0, 1, 0, -0.8910065, 0, 0.45399052, 1.6038117, 0.56875, 0.8171829)
+mesh = SubResource("BoxMesh_lo5ox")
+
+[node name="StepMesh4" type="MeshInstance3D" parent="Level/Node3D" unique_id=1955983839]
+transform = Transform3D(0.58778524, 0, 0.809017, 0, 1, 0, -0.809017, 0, 0.58778524, 1.4562306, 0.73125, 1.0580134)
+mesh = SubResource("BoxMesh_h2aik")
+
+[node name="StepMesh5" type="MeshInstance3D" parent="Level/Node3D" unique_id=782045889]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, 1.2727922, 0.89375, 1.2727922)
+mesh = SubResource("BoxMesh_0wqet")
+
+[node name="StepMesh6" type="MeshInstance3D" parent="Level/Node3D" unique_id=1440251923]
+transform = Transform3D(0.809017, 0, 0.58778524, 0, 1, 0, -0.58778524, 0, 0.809017, 1.0580134, 1.05625, 1.4562306)
+mesh = SubResource("BoxMesh_awrha")
+
+[node name="StepMesh7" type="MeshInstance3D" parent="Level/Node3D" unique_id=1644387068]
+transform = Transform3D(0.8910065, 0, 0.45399052, 0, 1, 0, -0.45399052, 0, 0.8910065, 0.8171829, 1.21875, 1.6038117)
+mesh = SubResource("BoxMesh_f23eu")
+
+[node name="StepMesh8" type="MeshInstance3D" parent="Level/Node3D" unique_id=1695000237]
+transform = Transform3D(0.95105654, 0, 0.309017, 0, 1, 0, -0.309017, 0, 0.95105654, 0.5562306, 1.38125, 1.7119018)
+mesh = SubResource("BoxMesh_oeat8")
+
+[node name="StepMesh9" type="MeshInstance3D" parent="Level/Node3D" unique_id=1282282907]
+transform = Transform3D(0.98768836, 0, 0.15643448, 0, 1, 0, -0.15643448, 0, 0.98768836, 0.28158203, 1.54375, 1.7778391)
+mesh = SubResource("BoxMesh_5xkvv")
+
+[node name="StepMesh10" type="MeshInstance3D" parent="Level/Node3D" unique_id=1184549214]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1021457e-16, 1.70625, 1.8)
+mesh = SubResource("BoxMesh_kcyjf")
+
+[node name="StepMesh11" type="MeshInstance3D" parent="Level/Node3D" unique_id=517345541]
+transform = Transform3D(0.98768836, 0, -0.15643448, 0, 1, 0, 0.15643448, 0, 0.98768836, -0.28158203, 1.86875, 1.7778391)
+mesh = SubResource("BoxMesh_xw5lg")
+
+[node name="StepMesh12" type="MeshInstance3D" parent="Level/Node3D" unique_id=44935124]
+transform = Transform3D(0.95105654, 0, -0.309017, 0, 1, 0, 0.309017, 0, 0.95105654, -0.5562306, 2.03125, 1.7119018)
+mesh = SubResource("BoxMesh_0lysu")
+
+[node name="StepMesh13" type="MeshInstance3D" parent="Level/Node3D" unique_id=572200273]
+transform = Transform3D(0.8910065, 0, -0.45399052, 0, 1, 0, 0.45399052, 0, 0.8910065, -0.8171829, 2.19375, 1.6038117)
+mesh = SubResource("BoxMesh_26uyv")
+
+[node name="StepMesh14" type="MeshInstance3D" parent="Level/Node3D" unique_id=1673131712]
+transform = Transform3D(0.809017, 0, -0.58778524, 0, 1, 0, 0.58778524, 0, 0.809017, -1.0580134, 2.35625, 1.4562306)
+mesh = SubResource("BoxMesh_dqu5g")
+
+[node name="StepMesh15" type="MeshInstance3D" parent="Level/Node3D" unique_id=1593422748]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -1.2727922, 2.51875, 1.2727922)
+mesh = SubResource("BoxMesh_o6lw0")
+
+[node name="StepMesh16" type="MeshInstance3D" parent="Level/Node3D" unique_id=276290043]
+transform = Transform3D(0.58778524, 0, -0.809017, 0, 1, 0, 0.809017, 0, 0.58778524, -1.4562306, 2.68125, 1.0580134)
+mesh = SubResource("BoxMesh_x0pyu")
+
+[node name="StepMesh17" type="MeshInstance3D" parent="Level/Node3D" unique_id=975113506]
+transform = Transform3D(0.45399052, 0, -0.8910065, 0, 1, 0, 0.8910065, 0, 0.45399052, -1.6038117, 2.84375, 0.8171829)
+mesh = SubResource("BoxMesh_dg1ng")
+
+[node name="StepMesh18" type="MeshInstance3D" parent="Level/Node3D" unique_id=1097295018]
+transform = Transform3D(0.30901697, 0, -0.95105654, 0, 1, 0, 0.95105654, 0, 0.30901697, -1.7119018, 3.00625, 0.5562306)
+mesh = SubResource("BoxMesh_yfuda")
+
+[node name="StepMesh19" type="MeshInstance3D" parent="Level/Node3D" unique_id=1187917908]
+transform = Transform3D(0.15643449, 0, -0.98768836, 0, 1, 0, 0.98768836, 0, 0.15643449, -1.7778391, 3.16875, 0.28158203)
+mesh = SubResource("BoxMesh_i8dl0")
+
+[node name="@MeshInstance3D@107794" type="MeshInstance3D" parent="Level/Node3D" unique_id=335135720]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1.8, 3.33125, 2.2042914e-16)
+mesh = SubResource("BoxMesh_jf64p")
+
+[node name="@MeshInstance3D@107795" type="MeshInstance3D" parent="Level/Node3D" unique_id=1554262771]
+transform = Transform3D(-0.15643445, 0, -0.98768836, 0, 1, 0, 0.98768836, 0, -0.15643445, -1.7778391, 3.49375, -0.28158203)
+mesh = SubResource("BoxMesh_rw02v")
+
+[node name="@MeshInstance3D@107796" type="MeshInstance3D" parent="Level/Node3D" unique_id=782766809]
+transform = Transform3D(-0.30901703, 0, -0.9510565, 0, 1, 0, 0.9510565, 0, -0.30901703, -1.7119018, 3.65625, -0.5562306)
+mesh = SubResource("BoxMesh_3sd22")
+
+[node name="@MeshInstance3D@107797" type="MeshInstance3D" parent="Level/Node3D" unique_id=109969194]
+transform = Transform3D(-0.4539906, 0, -0.89100647, 0, 1, 0, 0.89100647, 0, -0.4539906, -1.6038117, 3.81875, -0.8171829)
+mesh = SubResource("BoxMesh_s5a7k")
+
+[node name="@MeshInstance3D@107798" type="MeshInstance3D" parent="Level/Node3D" unique_id=768583070]
+transform = Transform3D(-0.5877852, 0, -0.809017, 0, 1, 0, 0.809017, 0, -0.5877852, -1.4562306, 3.98125, -1.0580134)
+mesh = SubResource("BoxMesh_koyeq")
+
+[node name="@MeshInstance3D@107799" type="MeshInstance3D" parent="Level/Node3D" unique_id=1594395655]
+transform = Transform3D(-0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, -0.70710677, -1.2727922, 4.14375, -1.2727922)
+mesh = SubResource("BoxMesh_3ql07")
+
+[node name="@MeshInstance3D@107800" type="MeshInstance3D" parent="Level/Node3D" unique_id=1705303294]
+transform = Transform3D(-0.80901706, 0, -0.5877852, 0, 1, 0, 0.5877852, 0, -0.80901706, -1.0580134, 4.30625, -1.4562306)
+mesh = SubResource("BoxMesh_w08tj")
+
+[node name="@MeshInstance3D@107801" type="MeshInstance3D" parent="Level/Node3D" unique_id=214189264]
+transform = Transform3D(-0.89100647, 0, -0.45399058, 0, 1, 0, 0.45399058, 0, -0.89100647, -0.8171829, 4.46875, -1.6038117)
+mesh = SubResource("BoxMesh_spf4h")
+
+[node name="@MeshInstance3D@107802" type="MeshInstance3D" parent="Level/Node3D" unique_id=1528319361]
+transform = Transform3D(-0.9510565, 0, -0.30901703, 0, 1, 0, 0.30901703, 0, -0.9510565, -0.5562306, 4.63125, -1.7119018)
+mesh = SubResource("BoxMesh_or3hn")
+
+[node name="@MeshInstance3D@107803" type="MeshInstance3D" parent="Level/Node3D" unique_id=1529641487]
+transform = Transform3D(-0.98768836, 0, -0.15643445, 0, 1, 0, 0.15643445, 0, -0.98768836, -0.28158203, 4.79375, -1.7778391)
+mesh = SubResource("BoxMesh_6gebr")
+
+[node name="@MeshInstance3D@107804" type="MeshInstance3D" parent="Level/Node3D" unique_id=927997520]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -3.306437e-16, 4.95625, -1.8)
+mesh = SubResource("BoxMesh_84yts")
+
+[node name="@MeshInstance3D@107805" type="MeshInstance3D" parent="Level/Node3D" unique_id=696626530]
+transform = Transform3D(-0.98768836, 0, 0.15643437, 0, 1, 0, -0.15643437, 0, -0.98768836, 0.28158203, 5.11875, -1.7778391)
+mesh = SubResource("BoxMesh_15i7j")
+
+[node name="@MeshInstance3D@107806" type="MeshInstance3D" parent="Level/Node3D" unique_id=419677638]
+transform = Transform3D(-0.95105654, 0, 0.30901697, 0, 1, 0, -0.30901697, 0, -0.95105654, 0.5562306, 5.28125, -1.7119018)
+mesh = SubResource("BoxMesh_yxuth")
+
+[node name="@MeshInstance3D@107807" type="MeshInstance3D" parent="Level/Node3D" unique_id=2127788490]
+transform = Transform3D(-0.8910065, 0, 0.45399055, 0, 1, 0, -0.45399055, 0, -0.8910065, 0.8171829, 5.44375, -1.6038117)
+mesh = SubResource("BoxMesh_05jqx")
+
+[node name="@MeshInstance3D@107808" type="MeshInstance3D" parent="Level/Node3D" unique_id=1956494414]
+transform = Transform3D(-0.80901694, 0, 0.58778536, 0, 1, 0, -0.58778536, 0, -0.80901694, 1.0580134, 5.60625, -1.4562306)
+mesh = SubResource("BoxMesh_s5cut")
+
+[node name="@MeshInstance3D@107809" type="MeshInstance3D" parent="Level/Node3D" unique_id=1634514391]
+transform = Transform3D(-0.7071068, 0, 0.7071067, 0, 1, 0, -0.7071067, 0, -0.7071068, 1.2727922, 5.76875, -1.2727922)
+mesh = SubResource("BoxMesh_it66m")
+
+[node name="@MeshInstance3D@107810" type="MeshInstance3D" parent="Level/Node3D" unique_id=476757957]
+transform = Transform3D(-0.58778507, 0, 0.8090171, 0, 1, 0, -0.8090171, 0, -0.58778507, 1.4562306, 5.93125, -1.0580134)
+mesh = SubResource("BoxMesh_wm6hh")
+
+[node name="@MeshInstance3D@107811" type="MeshInstance3D" parent="Level/Node3D" unique_id=1467341748]
+transform = Transform3D(-0.45399067, 0, 0.89100647, 0, 1, 0, -0.89100647, 0, -0.45399067, 1.6038117, 6.09375, -0.8171829)
+mesh = SubResource("BoxMesh_8kjm2")
+
+[node name="@MeshInstance3D@107812" type="MeshInstance3D" parent="Level/Node3D" unique_id=1028866335]
+transform = Transform3D(-0.3090171, 0, 0.9510565, 0, 1, 0, -0.9510565, 0, -0.3090171, 1.7119018, 6.25625, -0.5562306)
+mesh = SubResource("BoxMesh_i52kj")
+
+[node name="@MeshInstance3D@107813" type="MeshInstance3D" parent="Level/Node3D" unique_id=1981264009]
+transform = Transform3D(-0.15643452, 0, 0.9876883, 0, 1, 0, -0.9876883, 0, -0.15643452, 1.7778391, 6.41875, -0.28158203)
+mesh = SubResource("BoxMesh_y4tau")
+
+[node name="StairRampCollision" type="StaticBody3D" parent="Level/Node3D" unique_id=2088093639]
+
+[node name="@CollisionShape3D@107814" type="CollisionShape3D" parent="Level/Node3D/StairRampCollision" unique_id=1910883545]
+shape = SubResource("ConcavePolygonShape3D_n40p1")
+
+[node name="Post0" type="StaticBody3D" parent="Level/Node3D" unique_id=183732698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.3, 0.55, 0)
+
+[node name="PostMesh0" type="MeshInstance3D" parent="Level/Node3D/Post0" unique_id=1650706659]
+mesh = SubResource("CylinderMesh_dlis5")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post0" unique_id=255165797]
+shape = SubResource("CylinderShape3D_h4hkh")
+
+[node name="Post1" type="StaticBody3D" parent="Level/Node3D" unique_id=942433087]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2593715, 0.7125, 0.51623374)
+
+[node name="PostMesh1" type="MeshInstance3D" parent="Level/Node3D/Post1" unique_id=1662011660]
+mesh = SubResource("CylinderMesh_xu702")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post1" unique_id=994461363]
+shape = SubResource("CylinderShape3D_i363k")
+
+[node name="Post2" type="StaticBody3D" parent="Level/Node3D" unique_id=307514274]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1384864, 0.875, 1.0197561)
+
+[node name="PostMesh2" type="MeshInstance3D" parent="Level/Node3D/Post2" unique_id=1627642335]
+mesh = SubResource("CylinderMesh_o2cvn")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post2" unique_id=1225068385]
+shape = SubResource("CylinderShape3D_4giqt")
+
+[node name="Post3" type="StaticBody3D" parent="Level/Node3D" unique_id=663469966]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9403214, 1.0375, 1.4981687)
+
+[node name="PostMesh3" type="MeshInstance3D" parent="Level/Node3D/Post3" unique_id=1397944470]
+mesh = SubResource("CylinderMesh_8iv6r")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post3" unique_id=1130970583]
+shape = SubResource("CylinderShape3D_3gnva")
+
+[node name="Post4" type="StaticBody3D" parent="Level/Node3D" unique_id=693021034]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6697562, 1.2, 1.9396913)
+
+[node name="PostMesh4" type="MeshInstance3D" parent="Level/Node3D/Post4" unique_id=1461881877]
+mesh = SubResource("CylinderMesh_i5ake")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post4" unique_id=402880100]
+shape = SubResource("CylinderShape3D_dmovf")
+
+[node name="Post5" type="StaticBody3D" parent="Level/Node3D" unique_id=2090182933]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3334525, 1.3625, 2.3334525)
+
+[node name="PostMesh5" type="MeshInstance3D" parent="Level/Node3D/Post5" unique_id=1324011839]
+mesh = SubResource("CylinderMesh_m1472")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post5" unique_id=1036255631]
+shape = SubResource("CylinderShape3D_eyejc")
+
+[node name="Post6" type="StaticBody3D" parent="Level/Node3D" unique_id=1138329367]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9396913, 1.525, 2.6697562)
+
+[node name="PostMesh6" type="MeshInstance3D" parent="Level/Node3D/Post6" unique_id=481640274]
+mesh = SubResource("CylinderMesh_l3fwa")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post6" unique_id=1697467681]
+shape = SubResource("CylinderShape3D_3i426")
+
+[node name="Post7" type="StaticBody3D" parent="Level/Node3D" unique_id=2081346817]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4981687, 1.6875, 2.9403214)
+
+[node name="PostMesh7" type="MeshInstance3D" parent="Level/Node3D/Post7" unique_id=1326910049]
+mesh = SubResource("CylinderMesh_1ex6t")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post7" unique_id=1002751118]
+shape = SubResource("CylinderShape3D_32rkg")
+
+[node name="Post8" type="StaticBody3D" parent="Level/Node3D" unique_id=1803321180]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0197561, 1.85, 3.1384864)
+
+[node name="PostMesh8" type="MeshInstance3D" parent="Level/Node3D/Post8" unique_id=679880647]
+mesh = SubResource("CylinderMesh_a5wjk")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post8" unique_id=1311838972]
+shape = SubResource("CylinderShape3D_oyb3p")
+
+[node name="Post9" type="StaticBody3D" parent="Level/Node3D" unique_id=1753205621]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.51623374, 2.0125, 3.2593715)
+
+[node name="PostMesh9" type="MeshInstance3D" parent="Level/Node3D/Post9" unique_id=793117939]
+mesh = SubResource("CylinderMesh_2hrtt")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post9" unique_id=42683885]
+shape = SubResource("CylinderShape3D_g3lo7")
+
+[node name="Post10" type="StaticBody3D" parent="Level/Node3D" unique_id=899296448]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0206005e-16, 2.175, 3.3)
+
+[node name="PostMesh10" type="MeshInstance3D" parent="Level/Node3D/Post10" unique_id=715640585]
+mesh = SubResource("CylinderMesh_5aim4")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post10" unique_id=383222515]
+shape = SubResource("CylinderShape3D_h4nnu")
+
+[node name="Post11" type="StaticBody3D" parent="Level/Node3D" unique_id=1550666822]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.51623374, 2.3375, 3.2593715)
+
+[node name="PostMesh11" type="MeshInstance3D" parent="Level/Node3D/Post11" unique_id=683390146]
+mesh = SubResource("CylinderMesh_houwb")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post11" unique_id=511756814]
+shape = SubResource("CylinderShape3D_o8btu")
+
+[node name="Post12" type="StaticBody3D" parent="Level/Node3D" unique_id=281132050]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0197561, 2.5, 3.1384864)
+
+[node name="PostMesh12" type="MeshInstance3D" parent="Level/Node3D/Post12" unique_id=563713687]
+mesh = SubResource("CylinderMesh_2j1j3")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post12" unique_id=1939540078]
+shape = SubResource("CylinderShape3D_12w7i")
+
+[node name="Post13" type="StaticBody3D" parent="Level/Node3D" unique_id=1145927594]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4981687, 2.6625, 2.9403214)
+
+[node name="PostMesh13" type="MeshInstance3D" parent="Level/Node3D/Post13" unique_id=1861396063]
+mesh = SubResource("CylinderMesh_xmbla")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post13" unique_id=2026968273]
+shape = SubResource("CylinderShape3D_ngrok")
+
+[node name="Post14" type="StaticBody3D" parent="Level/Node3D" unique_id=1662208868]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9396913, 2.825, 2.6697562)
+
+[node name="PostMesh14" type="MeshInstance3D" parent="Level/Node3D/Post14" unique_id=1370174842]
+mesh = SubResource("CylinderMesh_isdyu")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post14" unique_id=45265452]
+shape = SubResource("CylinderShape3D_8tc7i")
+
+[node name="Post15" type="StaticBody3D" parent="Level/Node3D" unique_id=424526498]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3334525, 2.9875, 2.3334525)
+
+[node name="PostMesh15" type="MeshInstance3D" parent="Level/Node3D/Post15" unique_id=1615459549]
+mesh = SubResource("CylinderMesh_c4deb")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post15" unique_id=825466992]
+shape = SubResource("CylinderShape3D_sw2vp")
+
+[node name="Post16" type="StaticBody3D" parent="Level/Node3D" unique_id=2099579691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6697562, 3.15, 1.9396913)
+
+[node name="PostMesh16" type="MeshInstance3D" parent="Level/Node3D/Post16" unique_id=1360010408]
+mesh = SubResource("CylinderMesh_jdjvx")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post16" unique_id=1224590064]
+shape = SubResource("CylinderShape3D_8g8aq")
+
+[node name="Post17" type="StaticBody3D" parent="Level/Node3D" unique_id=878696752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9403214, 3.3125, 1.4981687)
+
+[node name="PostMesh17" type="MeshInstance3D" parent="Level/Node3D/Post17" unique_id=1830275380]
+mesh = SubResource("CylinderMesh_fl40u")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post17" unique_id=1513198689]
+shape = SubResource("CylinderShape3D_6agqs")
+
+[node name="Post18" type="StaticBody3D" parent="Level/Node3D" unique_id=527883576]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1384864, 3.475, 1.0197561)
+
+[node name="PostMesh18" type="MeshInstance3D" parent="Level/Node3D/Post18" unique_id=1370703706]
+mesh = SubResource("CylinderMesh_of366")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post18" unique_id=689643203]
+shape = SubResource("CylinderShape3D_lspjd")
+
+[node name="Post19" type="StaticBody3D" parent="Level/Node3D" unique_id=1413729104]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2593715, 3.6375, 0.51623374)
+
+[node name="PostMesh19" type="MeshInstance3D" parent="Level/Node3D/Post19" unique_id=1507410797]
+mesh = SubResource("CylinderMesh_07sb8")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post19" unique_id=1688746588]
+shape = SubResource("CylinderShape3D_dk2pd")
+
+[node name="Post20" type="StaticBody3D" parent="Level/Node3D" unique_id=1006666834]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.3, 3.8, 4.041201e-16)
+
+[node name="PostMesh20" type="MeshInstance3D" parent="Level/Node3D/Post20" unique_id=1120342518]
+mesh = SubResource("CylinderMesh_a2jdt")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post20" unique_id=1924511887]
+shape = SubResource("CylinderShape3D_0sujd")
+
+[node name="Post21" type="StaticBody3D" parent="Level/Node3D" unique_id=2005687797]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2593715, 3.9625, -0.51623374)
+
+[node name="PostMesh21" type="MeshInstance3D" parent="Level/Node3D/Post21" unique_id=68520543]
+mesh = SubResource("CylinderMesh_cxdgx")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post21" unique_id=2026032222]
+shape = SubResource("CylinderShape3D_m7w2p")
+
+[node name="Post22" type="StaticBody3D" parent="Level/Node3D" unique_id=317676079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.1384864, 4.125, -1.0197561)
+
+[node name="PostMesh22" type="MeshInstance3D" parent="Level/Node3D/Post22" unique_id=1809504993]
+mesh = SubResource("CylinderMesh_5yard")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post22" unique_id=1408648644]
+shape = SubResource("CylinderShape3D_u84s7")
+
+[node name="Post23" type="StaticBody3D" parent="Level/Node3D" unique_id=1215509887]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.9403214, 4.2875, -1.4981687)
+
+[node name="PostMesh23" type="MeshInstance3D" parent="Level/Node3D/Post23" unique_id=2096053812]
+mesh = SubResource("CylinderMesh_33bit")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post23" unique_id=1777468110]
+shape = SubResource("CylinderShape3D_pjvc3")
+
+[node name="Post24" type="StaticBody3D" parent="Level/Node3D" unique_id=518813480]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6697562, 4.45, -1.9396913)
+
+[node name="PostMesh24" type="MeshInstance3D" parent="Level/Node3D/Post24" unique_id=578610209]
+mesh = SubResource("CylinderMesh_vnce2")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post24" unique_id=1521903723]
+shape = SubResource("CylinderShape3D_q37gl")
+
+[node name="Post25" type="StaticBody3D" parent="Level/Node3D" unique_id=1940358146]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3334525, 4.6125, -2.3334525)
+
+[node name="PostMesh25" type="MeshInstance3D" parent="Level/Node3D/Post25" unique_id=1856264302]
+mesh = SubResource("CylinderMesh_hejoe")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post25" unique_id=79626606]
+shape = SubResource("CylinderShape3D_pj0qk")
+
+[node name="Post26" type="StaticBody3D" parent="Level/Node3D" unique_id=2038116889]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9396913, 4.775, -2.6697562)
+
+[node name="PostMesh26" type="MeshInstance3D" parent="Level/Node3D/Post26" unique_id=593664850]
+mesh = SubResource("CylinderMesh_w2jjc")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post26" unique_id=873407923]
+shape = SubResource("CylinderShape3D_aei6u")
+
+[node name="Post27" type="StaticBody3D" parent="Level/Node3D" unique_id=1150189269]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4981687, 4.9375, -2.9403214)
+
+[node name="PostMesh27" type="MeshInstance3D" parent="Level/Node3D/Post27" unique_id=1058356839]
+mesh = SubResource("CylinderMesh_ne13v")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post27" unique_id=368338081]
+shape = SubResource("CylinderShape3D_5l1j7")
+
+[node name="Post28" type="StaticBody3D" parent="Level/Node3D" unique_id=1075285848]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0197561, 5.1, -3.1384864)
+
+[node name="PostMesh28" type="MeshInstance3D" parent="Level/Node3D/Post28" unique_id=1022795452]
+mesh = SubResource("CylinderMesh_hm3sf")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post28" unique_id=1184755698]
+shape = SubResource("CylinderShape3D_7mkwo")
+
+[node name="Post29" type="StaticBody3D" parent="Level/Node3D" unique_id=946388127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.51623374, 5.2625, -3.2593715)
+
+[node name="PostMesh29" type="MeshInstance3D" parent="Level/Node3D/Post29" unique_id=95288739]
+mesh = SubResource("CylinderMesh_flr5a")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post29" unique_id=1810238101]
+shape = SubResource("CylinderShape3D_tdcij")
+
+[node name="Post30" type="StaticBody3D" parent="Level/Node3D" unique_id=226410072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.0618013e-16, 5.425, -3.3)
+
+[node name="PostMesh30" type="MeshInstance3D" parent="Level/Node3D/Post30" unique_id=578105044]
+mesh = SubResource("CylinderMesh_dpog3")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post30" unique_id=1531859555]
+shape = SubResource("CylinderShape3D_0g7xh")
+
+[node name="Post31" type="StaticBody3D" parent="Level/Node3D" unique_id=741527261]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.51623374, 5.5875, -3.2593715)
+
+[node name="PostMesh31" type="MeshInstance3D" parent="Level/Node3D/Post31" unique_id=1691897876]
+mesh = SubResource("CylinderMesh_jjj8k")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post31" unique_id=192413998]
+shape = SubResource("CylinderShape3D_2kojl")
+
+[node name="Post32" type="StaticBody3D" parent="Level/Node3D" unique_id=276544090]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0197561, 5.75, -3.1384864)
+
+[node name="PostMesh32" type="MeshInstance3D" parent="Level/Node3D/Post32" unique_id=1431174745]
+mesh = SubResource("CylinderMesh_xagyi")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post32" unique_id=356032299]
+shape = SubResource("CylinderShape3D_p5g83")
+
+[node name="Post33" type="StaticBody3D" parent="Level/Node3D" unique_id=490884399]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.4981687, 5.9125, -2.9403214)
+
+[node name="PostMesh33" type="MeshInstance3D" parent="Level/Node3D/Post33" unique_id=962705862]
+mesh = SubResource("CylinderMesh_uvivd")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post33" unique_id=1351846688]
+shape = SubResource("CylinderShape3D_f640b")
+
+[node name="Post34" type="StaticBody3D" parent="Level/Node3D" unique_id=467798270]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9396913, 6.075, -2.6697562)
+
+[node name="PostMesh34" type="MeshInstance3D" parent="Level/Node3D/Post34" unique_id=350532514]
+mesh = SubResource("CylinderMesh_v0m6r")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post34" unique_id=1108849943]
+shape = SubResource("CylinderShape3D_vbqip")
+
+[node name="Post35" type="StaticBody3D" parent="Level/Node3D" unique_id=432814112]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3334525, 6.2375, -2.3334525)
+
+[node name="PostMesh35" type="MeshInstance3D" parent="Level/Node3D/Post35" unique_id=907907169]
+mesh = SubResource("CylinderMesh_bkkkw")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post35" unique_id=628848723]
+shape = SubResource("CylinderShape3D_nvytf")
+
+[node name="Post36" type="StaticBody3D" parent="Level/Node3D" unique_id=1543922659]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6697562, 6.4, -1.9396913)
+
+[node name="PostMesh36" type="MeshInstance3D" parent="Level/Node3D/Post36" unique_id=1336825722]
+mesh = SubResource("CylinderMesh_5o6bo")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post36" unique_id=1987528266]
+shape = SubResource("CylinderShape3D_g5m2g")
+
+[node name="Post37" type="StaticBody3D" parent="Level/Node3D" unique_id=703424350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9403214, 6.5625, -1.4981687)
+
+[node name="PostMesh37" type="MeshInstance3D" parent="Level/Node3D/Post37" unique_id=1207424258]
+mesh = SubResource("CylinderMesh_2l32s")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post37" unique_id=2110171755]
+shape = SubResource("CylinderShape3D_t0isk")
+
+[node name="Post38" type="StaticBody3D" parent="Level/Node3D" unique_id=702099302]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.1384864, 6.725, -1.0197561)
+
+[node name="PostMesh38" type="MeshInstance3D" parent="Level/Node3D/Post38" unique_id=524435074]
+mesh = SubResource("CylinderMesh_ultuh")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post38" unique_id=1542697182]
+shape = SubResource("CylinderShape3D_52xp6")
+
+[node name="Post39" type="StaticBody3D" parent="Level/Node3D" unique_id=1683480098]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2593715, 6.8875, -0.51623374)
+
+[node name="PostMesh39" type="MeshInstance3D" parent="Level/Node3D/Post39" unique_id=720042312]
+mesh = SubResource("CylinderMesh_0al1j")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/Post39" unique_id=750362368]
+shape = SubResource("CylinderShape3D_6woqb")
+
+[node name="@StaticBody3D@107815" type="StaticBody3D" parent="Level/Node3D" unique_id=617731014]
+
+[node name="HandrailMesh" type="MeshInstance3D" parent="Level/Node3D/@StaticBody3D@107815" unique_id=81578105]
+mesh = SubResource("ArrayMesh_4ulmp")
+
+[node name="CollisionShape" type="CollisionShape3D" parent="Level/Node3D/@StaticBody3D@107815" unique_id=119885325]
+shape = SubResource("ConcavePolygonShape3D_vvscb")
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Level" unique_id=2056813703]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.91563797, -4.0505524, -12.79483)
+use_collision = true
+size = Vector3(104.48721, 8.249786, 41.470634)
+
+[node name="栅栏" parent="Level" unique_id=1153765703 instance=ExtResource("2_j8job")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.812171, 1.0275391, -20.332596)
+end_point = Vector3(10, 0, 0)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Level" unique_id=62071851]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42199707, 4.034581, -0.32483292)
+use_collision = true
+size = Vector3(8.653076, 8.033325, 9.048767)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Level/CSGBox3D2" unique_id=1021713116]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.09106445, -2.2253418, 1.2291183)
+operation = 2
+size = Vector3(6.67334, 5.4506836, 12.762848)
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="Level/CSGBox3D2" unique_id=165104142]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.08424306, 0.49704218, 1.7909584)
+operation = 2
+radius = 3.321289
+height = 15.247681
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Level" unique_id=537024685]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.684649, 4.784607, 3.2823486)
+use_collision = true
+size = Vector3(11.901611, 10.569214, 11.649658)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Level" unique_id=1556534607]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.053422, 4.784607, 3.1166382)
+use_collision = true
+size = Vector3(12.702759, 10.569214, 11.318237)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Level" unique_id=174212163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.15733, 8.047806, -12.445709)
+use_collision = true
+size = Vector3(9.933716, 17.095612, 43.105774)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="Level" unique_id=1057762623]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -15.768238, 8.047806, -11.91568)
+use_collision = true
+size = Vector3(9.933716, 17.095612, 42.045715)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="Level" unique_id=587536672]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9605961, 10.789589, -44.6491)
+use_collision = true
+size = Vector3(44.859406, 22.579178, 26.351227)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Level/CSGBox3D7" unique_id=635473619]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.044134, -7.043028, 8.2193985)
+operation = 2
+size = Vector3(5.0202637, 5.9198, 11.240967)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Level/CSGBox3D7/CSGBox3D" unique_id=1821351256]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.7221832, 0.30500555, -8.858849)
+size = Vector3(8.414429, 7.5874634, 7.8344727)
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="Level" unique_id=1292677328]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9558105, 0.53617394, -69.16081)
+use_collision = true
+size = Vector3(27.934082, 1, 98.447815)
+
+[node name="栅栏2" parent="Level" unique_id=1329065688 instance=ExtResource("2_j8job")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.607772, 1.0275391, -20.332596)
+end_point = Vector3(10, 0, 0)
+
+[node name="直楼梯" parent="Level" unique_id=1824422265 instance=ExtResource("3_3f78f")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.095659, 1.0346961, -31.473486)
+mesh = SubResource("ArrayMesh_06k1l")
+Order = 20
+StepWidth = 7.0
+heightDifference = 0.75
+
+[node name="栅栏3" parent="Level" unique_id=717724306 instance=ExtResource("2_j8job")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -11.23435, 16.595612, -31.692032)
+end_point = Vector3(0, 0, 40)
+
+[node name="栅栏4" parent="Level" unique_id=763744832 instance=ExtResource("2_j8job")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.617628, 16.595612, -31.692032)
+end_point = Vector3(0, 0, 40)
+
+[node name="Tree" parent="Level" unique_id=1195613782 instance=ExtResource("5_k8do8")]
+transform = Transform3D(0.9476275, 0, 0.31937784, 0, 1, 0, -0.31937784, 0, 0.9476275, -6.7717924, 0.07433939, -14.696931)
+random_seed = 12
+max_levels = 6
+branch_angle = 40.0
+
+[node name="桥" parent="Level" unique_id=1452921210 instance=ExtResource("6_bkhv4")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.5540365, -7.768388, 22.850607)
+bridge_length = 30.0
+bridge_width = 5.0
+deck_height = 7.7
+pillar_count = 3
+rail_height = 1.5
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Level" unique_id=1456418885]
+transform = Transform3D(97.275116, 0, 0, 0, 1, 0, 0, 0, 31.124573, 0, -7.288231, 21.625746)
+mesh = SubResource("PlaneMesh_d8fr4")
+
+[node name="公路" parent="Level" unique_id=1558276874 instance=ExtResource("7_yf0ba")]
+transform = Transform3D(-4.371137e-08, 0, 31.643274, 0, 1, 0, -0.9999996, 0, -1.3831715e-06, 95.74114, -6.102903, 30.059414)
+point_count = 2
+
+[node name="公路2" parent="Level" unique_id=1355813091 instance=ExtResource("7_yf0ba")]
+transform = Transform3D(-4.371137e-08, 0, 31.643274, 0, 1, 0, -0.9999996, 0, -1.3831715e-06, 95.74114, -6.102903, 15.230675)
+point_count = 2
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1048973046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.131681, 4.5514755, -44.96521)
+visible = false
+light_color = Color(0.99, 0, 0, 1)
+shadow_enabled = true
+shadow_bias = 0.0
+shadow_reverse_cull_face = true
+omni_range = 49.10116
+omni_attenuation = 0.1
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=1674121265]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08951712, 5.3595386, 1.2375908)
+visible = false
+light_color = Color(0.99, 0.99, 0.99, 1)
+shadow_enabled = true
+omni_range = 49.10116
+omni_attenuation = 1.486
+
+[node name="Tree" parent="." unique_id=45602775 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.918705, -7.2029266, 22.740108)
+
+[node name="Tree2" parent="." unique_id=652239608 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.642776, -7.2029266, 22.740108)
+random_seed = 11
+
+[node name="Tree3" parent="." unique_id=813886256 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25.934969, -7.2029266, 22.740108)
+random_seed = 16
+
+[node name="Tree4" parent="." unique_id=1699198430 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.62292, -7.2029266, 22.740108)
+random_seed = 16
+
+[node name="Tree5" parent="." unique_id=2107503438 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 43.69273, -7.2029266, 22.740108)
+random_seed = 15348
+
+[node name="Tree6" parent="." unique_id=303816738 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -43.70937, -7.2029266, 22.740108)
+branch_angle = 8.0
+
+[node name="Tree7" parent="." unique_id=118161229 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -34.9853, -7.2029266, 22.740108)
+random_seed = 11
+branch_angle = 8.0
+
+[node name="Tree8" parent="." unique_id=1555619048 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -25.693106, -7.2029266, 22.740108)
+random_seed = 16
+branch_angle = 8.0
+
+[node name="Tree9" parent="." unique_id=27281712 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -17.005154, -7.2029266, 22.740108)
+random_seed = 16
+branch_angle = 8.0
+
+[node name="Tree10" parent="." unique_id=249458057 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.9353447, -7.2029266, 22.740108)
+random_seed = 15348
+branch_angle = 8.0
+
+[node name="Tree11" parent="." unique_id=436919289 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -88.822815, -7.2029266, 22.740108)
+branch_angle = 8.0
+
+[node name="Tree12" parent="." unique_id=458858543 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80.09874, -7.2029266, 22.740108)
+random_seed = 11
+branch_angle = 8.0
+
+[node name="Tree13" parent="." unique_id=146930733 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -70.80655, -7.2029266, 22.740108)
+random_seed = 16
+branch_angle = 8.0
+
+[node name="Tree14" parent="." unique_id=1103871733 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -62.1186, -7.2029266, 22.740108)
+random_seed = 16
+branch_angle = 8.0
+
+[node name="Tree15" parent="." unique_id=344681947 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -53.04879, -7.2029266, 22.740108)
+random_seed = 15348
+branch_angle = 8.0
+
+[node name="Tree16" parent="." unique_id=234541556 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 51.95399, -7.2029266, 22.740108)
+branch_angle = 8.0
+
+[node name="Tree17" parent="." unique_id=846997071 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60.678062, -7.2029266, 22.740108)
+random_seed = 11
+branch_angle = 8.0
+
+[node name="Tree18" parent="." unique_id=350112759 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 69.97025, -7.2029266, 22.740108)
+random_seed = 16
+branch_angle = 8.0
+
+[node name="Tree19" parent="." unique_id=1059711368 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 78.65821, -7.2029266, 22.740108)
+random_seed = 16
+branch_angle = 8.0
+
+[node name="Tree20" parent="." unique_id=1042941616 instance=ExtResource("5_k8do8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 87.72802, -7.2029266, 22.740108)
+random_seed = 15348
+branch_angle = 8.0
+
+[node name="Node3D" parent="." unique_id=1864984087 instance=ExtResource("8_eidgh")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, -158.34581, 0, 54.3842)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=1367342253]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 27.766, -10, 48.36551)
+use_collision = true
+size = Vector3(475.5735, 19.937809, 21.092575)
